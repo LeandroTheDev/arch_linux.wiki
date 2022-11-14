@@ -21,16 +21,7 @@
 
 > The "1" is the disk you want to install arch
 - fdisk /dev/sd1
-> Creating SWAP
-- g
 - o
-- n
-- default
-- default
-- +6G
-- t
-- 1
-- 82
 > Creating Linux
 - n
 - default
@@ -39,22 +30,25 @@
 
 > Save
 - w
-
-> Active swaps on the partition
-- ##mkswap /dev/sda1
-- ##swapon /dev/sda1
 > Active linux on the partition
-- mkfs.ext4 /dev/sda2
-- mount /dev/sda2 /mnt
+- mkfs.ext4 /dev/sda1
+- mount /dev/sda1 /mnt
 
 # Installing Arch Linux
-- pacman -Sy
-- pacman -S archlinux-keyring
+- pacman -Sy archlinux-keyring
+- pacstrap /mnt base-devel base linux linux-firmware vim
 
 > Putting the system in the partition
-- pacstrap /mnt base linux linux-firmware vim base-devel
 - genfstab -U /mnt >> /mnt/etc/fstab
 - arch-chroot /mnt
+
+> Creating Swap
+- fallocate -l 4GB /swapfile
+- chmod 600 /swapfile
+- mkswap /swapfile
+- swapon /swapfile
+- vim /etc/fstab
+- /swapfile none swap defaults 0 0 // add new line
 
 > Changing timezone
 - ln -sf /usr/share/zoneinfo/AMERICA/Sao_Paulo /etc/localtime
@@ -62,7 +56,7 @@
 
 > To use VIM press I to edit, "CTRL O" :wq to save
 - vim /etc/locale.gen
-- "en_US.UTF-8" -> remove the #
+- en_US.UTF-8 -> remove the #
 
 > Install the language
 - locale-gen
@@ -83,7 +77,7 @@
 > Create user password
 - passwd username
 > Give access to user
-- usermod -aG wheel
+- usermod -aG wheel username
 
 > Download sudo for admin actions
 - pacman -S sudo
@@ -97,13 +91,12 @@
 - pacman -S grub dosfstools os-prober mtools ntfs-3g
 
 > Install the detector
+- vim /usr/sbin/update-grub
+- // add
+#!/bin/sh
+set -e
+exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - grub-install /dev/sda
-
-> Edit the Detector
-- sudo vim /usr/sbin/update-grub
-- #!/bin/sh
-- set -e
-- exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 
 > Update settings
 - chown root:root /usr/sbin/update-grub
