@@ -136,5 +136,10 @@
 > For Nvidia Users
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
 
+# Extras
+> Change grub order
+- sudo vim /etc/default/grub
+- GRUB_DEFAULT="2>1"
+
 # Finish
 - Have Fun
