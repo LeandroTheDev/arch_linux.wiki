@@ -93,15 +93,15 @@
 > Install the detector
 - vim /usr/sbin/update-grub
 - // add
-#!/bin/sh
-set -e
-exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
+- #!/bin/sh
+- set -e
+- exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - grub-install /dev/sda
 
 > Update settings
 - chown root:root /usr/sbin/update-grub
 - chmod 755 /usr/sbin/update-grub
-- update-grub /dev/sd1
+- update-grub /dev/sda1
 
 > Install a network manager to use internet
 - pacman -S networkmanager
@@ -122,10 +122,19 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - #Include = /etc/pacman blablablabla
 > Remove the #
 
+> Active multilib
+- sudo vim /etc/pacman.conf
+- #[multilib]
+- #Include = /etc/pacman.d/mirrolist
+- // Remove the #
+
 > Install drivers for monitor and processors
 - lspci -v | grep -A1 -e VGA -e 3D
 - sudo pacman -Sy xorg
-> Note: this is a driver for intel, if you have other processor you need to find by yourself
+> For intel Users
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
+> For Nvidia Users
+- sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
 
-# Finish Instalation
+# Finish
+- Have Fun
