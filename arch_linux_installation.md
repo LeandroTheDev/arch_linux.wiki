@@ -137,7 +137,7 @@
 > For Nvidia Users
 > Nvidia Arch Drivers
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
-> Nvidia official site
+> Nvidia official site // If you use a desktop install desktop first
 - [Nvidia](https://www.nvidia.com.br/Download/index.aspx?lang=br)
 - sudo pacman -S linux-headers
 - sudo ./DRIVERNAME
