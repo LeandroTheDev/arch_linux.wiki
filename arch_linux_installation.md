@@ -135,12 +135,21 @@
 > For intel Users
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
 > For Nvidia Users
+> Nvidia Arch Drivers
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
+> Nvidia official site
+- [Nvidia](https://www.nvidia.com.br/Download/index.aspx?lang=br)
+- sudo pacman -S linux-headers
+- sudo ./DRIVERNAME
 
 # Extras
 > Change grub order
 - sudo vim /etc/default/grub
 - GRUB_DEFAULT="2>1"
+> Show Windows in grub
+- sudo vim /etc/default/grub
+- #GRUB_DISABLE_OS_PROBER=false
+- // delete #
 
 # Finish
 - Have Fun
