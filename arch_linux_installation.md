@@ -145,10 +145,14 @@
 # Extras
 > Change grub order
 - sudo vim /etc/default/grub
-- GRUB_DEFAULT="2>1"
+- GRUB_DEFAULT="2"
+
+- update-grub
 > Show Windows in grub
 - sudo vim /etc/default/grub
 - #GRUB_DISABLE_OS_PROBER=false
+
+- update-grub
 - // delete #
 
 # Finish
