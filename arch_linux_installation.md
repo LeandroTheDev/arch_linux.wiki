@@ -155,5 +155,10 @@
 - update-grub
 - // delete #
 
+> Give permissions to a disk
+- cd /directoryDisk
+- sudo chown -R Person *
+- sudo chgrp -R Person *
+
 # Finish
 - Have Fun
