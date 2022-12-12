@@ -18,8 +18,15 @@ systemctl enable mysqld
 
 # Configure users
 > First
-- mysql
+- sudo mysql
 
+> Create a user
+- CREATE USER 'username'@'%' IDENTIFIED BY 'password';
+- > "%" means that all ip's is allowed to login with this credentials
+> Create a database
+- CREATE DATABASE 'yourDB';
+> Give privilegies to that database
+- GRANT ALL PRIVILEGES ON yourDB.* TO 'username'@'%' IDENTIFIED BY 'password' WITH GRANT OPTION;
 > To a specific ip
 - "GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.0.0.1' IDENTIFIED BY 'password' WITH GRANT OPTION;"
 > To all ips
