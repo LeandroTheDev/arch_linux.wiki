@@ -5,3 +5,5 @@ Welcome to the arch_linux wiki!
 [MySQL Installation](https://github.com/LeandroTheDev/arch_linux/wiki/mysql_installation)
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
+
+[Wine Prefixes](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
