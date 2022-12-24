@@ -6,4 +6,4 @@ Welcome to the arch_linux wiki!
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
 
-[Wine Prefixes](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
+[Wine Prefixes Configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
