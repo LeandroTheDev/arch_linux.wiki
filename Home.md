@@ -6,4 +6,6 @@ Welcome to the arch_linux wiki!
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
 
+[SSH Connection](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
+
 [Wine Prefixes Configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
