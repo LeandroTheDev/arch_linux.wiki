@@ -155,7 +155,7 @@
 - update-grub
 - // delete #
 
-> Give permissions to a disk
+> Give folder permissions
 - chmod o=rwx *
 > Give folder owner
 - sudo chown -R Person *
