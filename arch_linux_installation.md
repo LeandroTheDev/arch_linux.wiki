@@ -156,7 +156,8 @@
 - // delete #
 
 > Give permissions to a disk
-- cd /directoryDisk
+- chmod o=rwx *
+> Give folder owner
 - sudo chown -R Person *
 - sudo chgrp -R Person *
 
