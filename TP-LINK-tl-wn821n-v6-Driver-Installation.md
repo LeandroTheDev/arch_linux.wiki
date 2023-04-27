@@ -1,4 +1,3 @@
-# Driver TP LINK tl-wn821n v6
 > Downloading the driver
 - sudo pacman -S git dkms
 - git clone https://github.com/Mange/rtl8192eu-linux-driver.git
