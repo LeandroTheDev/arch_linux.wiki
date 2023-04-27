@@ -1,6 +1,8 @@
 # Commands
 > Uncompress
 - tar -xvf
+> Packages Installations
+- makepkg -sic
 
 # Give folder permissions
 - chmod o=rwx *
