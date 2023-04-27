@@ -19,8 +19,8 @@
 > Select the one you want install arch
 - fdisk -l
 
-> The "1" is the disk you want to install arch
-- fdisk /dev/sd1
+> The "?" is the disk you want to install arch
+- fdisk /dev/sd?
 - o
 > Creating Linux
 - n
@@ -31,7 +31,7 @@
 > Save
 - w
 > Active linux on the partition
-- mkfs.ext4 /dev/sda1
+- mkfs.ext4 /dev/sd?1
 - mount /dev/sda1 /mnt
 
 # Installing Arch Linux
@@ -54,7 +54,7 @@
 - ln -sf /usr/share/zoneinfo/AMERICA/Sao_Paulo /etc/localtime
 - hwclock --systohc
 
-> To use VIM press I to edit, "CTRL O" :wq to save
+> Language
 - vim /etc/locale.gen
 - en_US.UTF-8 -> remove the #
 
@@ -90,7 +90,7 @@
 > Download the detectors of S.O
 - pacman -S grub dosfstools os-prober mtools ntfs-3g
 
-> Install the detector
+> Install the boot loader
 - vim /usr/sbin/update-grub
 - // add
 - #!/bin/sh
@@ -123,53 +123,23 @@
 - #Include = /etc/pacman blablablabla
 > Remove the #
 
-> Active multilib
-- sudo vim /etc/pacman.conf
-- #[multilib]
-- #Include = /etc/pacman.d/mirrolist
-- // Remove the #
-
-> Install drivers for monitor and processors
+# Drivers
+> For old processor for monitor and processors if needed
 - lspci -v | grep -A1 -e VGA -e 3D
-- sudo pacman -Sy xorg
-> For intel Users
+> For Intel Users
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
 > For Nvidia Users
-> Nvidia Arch Drivers
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
-> Nvidia official site // If you use a desktop install desktop first
-- [Nvidia](https://www.nvidia.com.br/Download/index.aspx?lang=br)
+> Nvidia official site // If you use a desktop install desktop first and Steam for max compatibility
+- [Nvidia](https://www.nvidia.com.br/Download/
 - sudo pacman -S linux-headers
-- sudo ./DRIVERNAME
-
-# Extras
-> Change grub order
-- sudo vim /etc/default/grub
-- GRUB_DEFAULT="2"
-
-- update-grub
-> Show Windows in grub
-- sudo vim /etc/default/grub
-- #GRUB_DISABLE_OS_PROBER=false
-
-- update-grub
-- // delete #
-
-> Give folder permissions
-- chmod o=rwx *
-> Give folder owner
-- sudo chown -R Person *
-- sudo chgrp -R Person *
-
-> Install Driver TP LINK tl-wn821n v6
-- sudo pacman -S git dkms
-- git clone https://github.com/Mange/rtl8192eu-linux-driver.git
-- cd rtl8192eu-linux-driver
-- sudo dkms add .
-- sudo dkms install rtl8192eu/1.0
-- echo "blacklist rtl8xxxu" | sudo tee /etc/modprobe.d/rtl8xxxu.conf
-- echo -e "8192eu\n\nloop" | sudo tee /etc/modules
-- echo "options 8192eu rtw_power_mgnt=0 rtw_enusbss=0" | sudo tee /etc/modprobe.d/8192eu.conf
+- sudo vim /etc/modprobe.d/nouveau.conf
+- //add
+- blacklist nouveau
+- mkinitcpio -p linux
+- reboot
+- chmod +x NVIDIA-DRIVER...
+- sudo ./NVIDIA-DRIVER...
 
 # Finish
 - Have Fun
