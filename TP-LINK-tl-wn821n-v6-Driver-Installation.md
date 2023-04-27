@@ -1,7 +1,6 @@
 # Downloading the driver
 - sudo pacman -S git dkms
 - git clone https://github.com/Mange/rtl8192eu-linux-driver.git
-# Downloaded folder
 - cd rtl8192eu-linux-driver
 # Installation process
 - sudo dkms add .
