@@ -1,9 +1,9 @@
-> Downloading the driver
+# Downloading the driver
 - sudo pacman -S git dkms
 - git clone https://github.com/Mange/rtl8192eu-linux-driver.git
-> Go to downloaded folder
+# Downloaded folder
 - cd rtl8192eu-linux-driver
-> Installation process
+# Installation process
 - sudo dkms add .
 - sudo dkms install rtl8192eu/1.0
 - echo "blacklist rtl8xxxu" | sudo tee /etc/modprobe.d/rtl8xxxu.conf
