@@ -10,6 +10,8 @@
 
 [SSH Configuration & Installation](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
 
+[Google Fonts Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Google-Fonts-Installation)
+
 
 
 # Configurations
