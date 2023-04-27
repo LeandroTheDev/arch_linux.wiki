@@ -4,7 +4,7 @@
 
 [Arch Linux Installation](https://github.com/LeandroTheDev/arch_linux/wiki/arch_linux_installation)
 
-[MySQL Installation](https://github.com/LeandroTheDev/arch_linux/wiki/mysql_installation)
+[MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
 
