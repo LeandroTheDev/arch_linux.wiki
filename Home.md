@@ -2,7 +2,7 @@
 
 # Installations
 
-[Arch Linux Installation](https://github.com/LeandroTheDev/arch_linux/wiki/arch_linux_installation)
+[Arch Linux Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation)
 
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
