@@ -25,3 +25,17 @@
 - tar -xvf discord.tar.gz
 - sudo cp -r Discord/* /opt/discord/
 - chmod +rwx /opt/discord/discord.desktop
+
+# Formating a disk
+> List the disks
+- fdisk -l
+> Select the disk you want to format
+- fdisk /dev/sd?
+- o, n, default...
+> Save
+- w
+> Add signature to linux read
+- sudo mkfs.ext4 /dev/sdb?
+> Give Permissions
+- sudo chown -R person /run/media/person/diskID
+- sudo chgrp -R person /run/media/person/diskID
