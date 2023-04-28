@@ -24,7 +24,7 @@
 > Download the update
 - tar -xvf discord.tar.gz
 - sudo cp -r Discord/* /opt/discord/
-- chmod +rwx /opt/discord/discord.desktop
+- sudo chmod +rwx /opt/discord/discord.desktop
 
 # Formating a disk
 > List the disks
