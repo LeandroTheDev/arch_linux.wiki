@@ -9,6 +9,7 @@
 > sddm
 - sudo pacman -S sddm
 - systemctl enable sddm
+- reboot
 
 > lightdm
 - sudo pacman -S lightdm lightdm-slick-greeter numlockx
@@ -18,7 +19,6 @@
 - #greeter-session=lightdm-yourgreeter-greeter
 - #greeter-setup-script=/usr/bin/numlockx on
 - //remove the # and change the final
-
 - reboot
 
 # Finish
