@@ -62,10 +62,10 @@
 - locale-gen
 
 > Naming the machine
-- sudo vim /etc/hostname
+- vim /etc/hostname
 
 > Configuring localhost
-- sudo vim /etc/hosts
+- vim /etc/hosts
 - 127.0.0.1	  localhost
 - ::1         localhost
 - 127.0.1.1	  machinename.localdomain	machinename
@@ -90,7 +90,7 @@
 > Download the detectors of S.O
 - pacman -S grub dosfstools os-prober mtools ntfs-3g
 
-> Install the boot loader
+> Script for updating grub
 - vim /usr/sbin/update-grub
 - // add
 - #!/bin/sh
@@ -102,7 +102,7 @@
 > Update settings
 - chown root:root /usr/sbin/update-grub
 - chmod 755 /usr/sbin/update-grub
-- update-grub /dev/sda1
+- update-grub
 
 > Install a network manager to use internet
 - pacman -S networkmanager
