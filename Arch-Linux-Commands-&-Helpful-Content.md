@@ -4,6 +4,15 @@
 > Packages Installations
 - makepkg -sic
 
+# Programs
+> Image View
+- gwenview
+> Image Editor
+- inkscape
+> Text Editor
+- notepadqq
+- vscode
+
 # Give folder permissions
 - chmod o=rwx *
 > Give folder owner
