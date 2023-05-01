@@ -38,7 +38,7 @@
 - pacman -Sy archlinux-keyring
 - pacstrap /mnt base-devel base linux linux-firmware vim
 
-> Putting the system in the partition
+> Installing System Detection boot
 - genfstab -U /mnt >> /mnt/etc/fstab
 - arch-chroot /mnt
 
