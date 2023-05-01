@@ -8,7 +8,7 @@
 > Use that command in each folder you downloaded
 - makepkg -sic
 > Download and install from official libraries
-- sudo pacman -S noto-fonts-extra ttf-fira-sans ttf-fira-mono ttf-ubuntu-font-family ttf-croscore ttf-roboto ttf-inconsolata ttf-opensans
+- sudo pacman -S noto-fonts-extra ttf-fira-sans ttf-fira-mono ttf-ubuntu-font-family ttf-croscore ttf-roboto ttf-inconsolata ttf-opensans noto-fonts-emoji
 # Installing Google Fonts
 - auracle clone ttf-google-fonts-git
 - makepkg -sic
