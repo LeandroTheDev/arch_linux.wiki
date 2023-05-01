@@ -1,10 +1,17 @@
 # Downloads
 > Desktop
 - sudo pacman -S plasma konsole dolphin 
-> Display Manager
-- sudo pacman -S lightdm lightdm-slick-greeter numlockx
 
-# Configuring start
+# Display
+> Select one displaymanager
+
+
+> sddm
+- sudo pacman -S sddm
+- systemctl enable sddm
+
+> lightdm
+- sudo pacman -S lightdm lightdm-slick-greeter numlockx
 - sudo systemctl enable lightdm.service
 - sudo vim /etc/lightdm/lightdm.conf
 - [Seat:*]
