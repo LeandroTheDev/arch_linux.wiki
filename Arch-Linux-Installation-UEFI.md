@@ -30,6 +30,7 @@
 - Default / Linux filesystem
 > Save
 - write
+- quit
 
 > The ? means the disk letter you formated, the number is the partition
 > Active the UEFI boot partition
@@ -43,7 +44,7 @@
 
 > Downloading linux
 - pacman -Sy archlinux-keyring
-- pacstrap -i /mnt base linux linux-firmware sudo nano vim
+- pacstrap -i /mnt base linux linux-firmware vim
 
 > Installing System Detection boot
 - genfstab -U /mnt >> /mnt/etc/fstab
@@ -60,8 +61,11 @@
 > Install the language
 - locale-gen
 
+> Naming the machine
+- vim /etc/hostname
+
 > Configuring localhost
-- sudo vim /etc/hosts
+- vim /etc/hosts
 - 127.0.0.1	  localhost
 - ::1         localhost
 - 127.0.1.1	  machinename.localdomain	machinename
@@ -91,6 +95,20 @@
 - grub-install --target=x86_64-efi --bootloader-id=grub_uefi --recheck
 - cp /usr/share/locale/en\@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
 - grub-mkconfig -o /boot/grub/grub.cfg
+
+> Script for updating grub
+- vim /usr/sbin/update-grub
+- // add
+- #!/bin/sh
+- set -e
+- exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
+> Run script
+- grub-install /dev/sda
+
+> Update settings
+- chown root:root /usr/sbin/update-grub
+- chmod 755 /usr/sbin/update-grub
+- update-grub
 
 > Install a network manager to use internet
 - pacman -S networkmanager
