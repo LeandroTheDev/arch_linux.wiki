@@ -2,7 +2,9 @@
 
 # Installations
 
-[Arch Linux Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation)
+[Arch Linux Installation UEFI](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI)
+
+[Arch Linux Installation LEGACY](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
