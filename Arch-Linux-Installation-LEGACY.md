@@ -131,7 +131,7 @@
 > For Nvidia Users
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
 > Nvidia official site // If you use a desktop install desktop first and Steam for max compatibility
-- [Nvidia](https://www.nvidia.com.br/Download/
+- [Nvidia](https://www.nvidia.com.br/Download/)
 - sudo pacman -S linux-headers
 - sudo vim /etc/modprobe.d/nouveau.conf
 - //add
