@@ -141,7 +141,7 @@
 - sudo vim /etc/modprobe.d/nouveau.conf
 - //add
 - blacklist nouveau
-- mkinitcpio -p linux
+- sudo mkinitcpio -p linux
 - reboot
 - chmod +x NVIDIA-DRIVER...
 - sudo ./NVIDIA-DRIVER...
