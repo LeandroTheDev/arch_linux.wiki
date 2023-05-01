@@ -44,7 +44,7 @@
 
 > Downloading linux
 - pacman -Sy archlinux-keyring
-- pacstrap -i /mnt base linux linux-firmware vim
+- pacstrap -i /mnt base-devel base linux linux-firmware vim
 
 > Installing System Detection boot
 - genfstab -U /mnt >> /mnt/etc/fstab
