@@ -14,6 +14,8 @@
 
 [Google Fonts Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Google-Fonts-Installation)
 
+[Bluetooth Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Bluetooth-Installation)
+
 
 
 # Configurations
