@@ -15,9 +15,8 @@
 # Partitions
 
 > Creating the partition
-> fdisk -l will show the hard disks connected
+> lsblk will show the hard disks connected
 > Select the one you want install arch
-- fdisk -l
 
 > The "?" is the disk you want to install arch
 - fdisk /dev/sd?
