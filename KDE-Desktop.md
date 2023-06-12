@@ -1,8 +1,22 @@
-# Downloads
+# Download
 > Desktop
 - sudo pacman -S plasma-desktop konsole dolphin
 
-# Display
+# Drivers
+> Display driver
+- kscreen
+> Sound driver
+- pipewire-jack
+- lib32-pipewire-jack
+- pulseaudio-jack
+- plasma-pa
+- reboot
+
+# Utils
+> Sound Manager
+- kmix
+
+# Display Manager
 > Select one displaymanager
 
 
