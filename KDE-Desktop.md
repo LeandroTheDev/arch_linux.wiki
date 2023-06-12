@@ -1,6 +1,6 @@
 # Downloads
 > Desktop
-- sudo pacman -S plasma konsole dolphin 
+- sudo pacman -S plasma-desktop konsole dolphin
 
 # Display
 > Select one displaymanager
