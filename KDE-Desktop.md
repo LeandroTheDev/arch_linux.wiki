@@ -16,10 +16,19 @@
 
 ### System Monitor
 - plasma-systemmonitor
+- htop
 
 ### Images, Videos
 - vlc
 - gwenview
+
+### File Manager
+- index-fm-git ``araucle``
+
+### World
+
+- kwrite ``text editor``
+- calligra ``excel, powerpoint, word``
 
 # Display Manager
 
