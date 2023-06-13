@@ -17,6 +17,7 @@
 ### System Monitor
 - plasma-systemmonitor
 - htop
+- partitionmanager
 
 ### Images, Videos
 - vlc
@@ -26,7 +27,7 @@
 - index-fm-git ``araucle``
 
 ### World
-
+- toad ``araucle`` ``sticky notes``
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
 
