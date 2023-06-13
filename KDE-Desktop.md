@@ -13,22 +13,27 @@
 - reboot
 
 # Display Manager
-> Select one displaymanager
 
+### sddm
 
-> sddm
+- > Download
 - sudo pacman -S sddm
+- > Load on boot
 - systemctl enable sddm
 - reboot
 
-> lightdm
+### lightdm
+
+- > Download
 - sudo pacman -S lightdm lightdm-slick-greeter numlockx
+- > Load on boot
 - sudo systemctl enable lightdm.service
+- > Add the theme
 - sudo vim /etc/lightdm/lightdm.conf
-- [Seat:*]
-- #greeter-session=lightdm-yourgreeter-greeter
+- #greeter-session=lightdm-slick-greeter
+- > And the numlock script
 - #greeter-setup-script=/usr/bin/numlockx on
-- //remove the # and change the final
+
 - reboot
 
 # Finish
