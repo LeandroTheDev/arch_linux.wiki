@@ -12,14 +12,25 @@
 - plasma-pa
 - reboot
 
+# Utils
+
+### System Monitor
+- plasma-systemmonitor
+
+### Images, Videos
+- vlc
+- gwenview
+
 # Display Manager
 
 ### sddm
 
 - > Download
 - sudo pacman -S sddm
+
 - > Load on boot
 - systemctl enable sddm
+
 - reboot
 
 ### lightdm
