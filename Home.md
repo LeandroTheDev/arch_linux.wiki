@@ -16,6 +16,8 @@
 
 [Bluetooth Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Bluetooth-Installation)
 
+[League of Legends Installation](https://github.com/LeandroTheDev/arch_linux/wiki/League-of-Legends-Installation)
+
 
 
 # Configurations
