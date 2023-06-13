@@ -3,9 +3,9 @@
 - sudo pacman -S plasma-desktop konsole dolphin
 
 # Drivers
-> Display driver
+### Display driver
 - kscreen
-> Sound driver
+### Sound driver
 - pipewire-jack
 - lib32-pipewire-jack
 - pulseaudio-jack
