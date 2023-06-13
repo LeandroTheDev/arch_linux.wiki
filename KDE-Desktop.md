@@ -12,10 +12,6 @@
 - plasma-pa
 - reboot
 
-# Utils
-> Sound Manager
-- kmix
-
 # Display Manager
 > Select one displaymanager
 
