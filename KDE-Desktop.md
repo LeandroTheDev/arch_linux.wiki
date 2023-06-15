@@ -12,6 +12,9 @@
 - plasma-pa
 - reboot
 
+### Theme Configurations
+- kde-gtk-config
+
 # Utils
 
 ### System Monitor
