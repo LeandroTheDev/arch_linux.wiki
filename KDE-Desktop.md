@@ -14,6 +14,7 @@
 
 ### Theme Configurations
 - kde-gtk-config
+- > Enable in Startup and Shutdown -> Background Services -> GNOME/GTK...
 
 # Utils
 
