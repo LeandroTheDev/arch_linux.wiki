@@ -13,6 +13,7 @@
 - wireplumber 
 - xdg-desktop-portal-gnome
 - plasma-pa
+- systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
 - reboot
 
 ### Theme Configurations
