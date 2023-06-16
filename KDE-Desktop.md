@@ -6,9 +6,12 @@
 ### Display driver
 - kscreen
 ### Sound driver
+- pipewire
 - pipewire-jack
+- pipewire-pulse
 - lib32-pipewire-jack
-- pulseaudio-jack
+- wireplumber 
+- xdg-desktop-portal-gnome
 - plasma-pa
 - reboot
 
