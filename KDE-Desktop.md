@@ -44,7 +44,7 @@
 ### sddm
 
 - > Download
-- sudo pacman -S sddm
+- sudo pacman -S sddm sddm-kcm
 
 - > Load on boot
 - systemctl enable sddm
