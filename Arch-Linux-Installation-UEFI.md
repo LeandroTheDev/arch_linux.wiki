@@ -146,5 +146,12 @@
 - chmod +x NVIDIA-DRIVER...
 - sudo ./NVIDIA-DRIVER...
 
+> Freezes and improvements workaround
+- sudo pacman -S microcode earlyoom
+- sudo update-grub
+> add to startup command
+- earlyoom -m 5,5
+- reboot
+
 # Finish
 - Have Fun
