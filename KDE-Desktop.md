@@ -50,6 +50,11 @@
 ### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
 
+### Compress
+- ark
+- zip
+- unzip
+
 # Display Manager 
 
 ### sddm
