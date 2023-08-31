@@ -27,19 +27,29 @@
 - htop
 - partitionmanager
 
+### Night Vision
+- redshift
+- > Add in KDE Startup: redshift -P -O 3500
+
 ### Images, Videos
 - vlc
 - gwenview
 
 ### File Manager
-- index-fm-git ``araucle``
+- index-fm-git ``auracle``
 
 ### World
-- toad ``araucle`` ``sticky notes``
+- toad ``auracle`` ``sticky notes``
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
 
-# Display Manager
+# Auracle
+- https://aur.archlinux.org/auracle-git.git
+
+# Internet Explorer
+- microsoft-edge-stable-bin ``auracle``
+
+# Display Manager 
 
 ### sddm
 
