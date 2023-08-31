@@ -5,22 +5,17 @@
 # Drivers
 ### Display driver
 - kscreen
-### Sound driver Pipewire
+### Sound driver
 > Pipewire is for better sound but less compatibility
 - pipewire
 - pipewire-jack
 - pipewire-pulse
 - lib32-pipewire-jack
 - wireplumber 
-- xdg-desktop-portal-gnome
 - plasma-pa
 - systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
+- xdg-desktop-portal-gnome > Probably unnecessary
 - reboot
-
-### Sound Driver Jack
-> Normal audio driver
-- jack2
-- plasma-pa
 
 ### Theme Configurations
 - kde-gtk-config
