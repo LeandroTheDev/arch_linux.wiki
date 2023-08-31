@@ -43,10 +43,10 @@
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
 
-# Auracle
+### Auracle
 - https://aur.archlinux.org/auracle-git.git
 
-# Internet Explorer
+### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
 
 # Display Manager 
