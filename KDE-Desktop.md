@@ -44,7 +44,7 @@
 - calligra ``excel, powerpoint, word``
 
 ### Auracle
-- https://aur.archlinux.org/auracle-git.git
+- git clone https://aur.archlinux.org/auracle-git.git
 
 ### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
