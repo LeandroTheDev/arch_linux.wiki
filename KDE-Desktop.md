@@ -6,7 +6,7 @@
 ### Display driver
 - kscreen
 ### Sound driver Pipewire
-> Pipewire is for better sound but less compatibily
+> Pipewire is for better sound but less compatibility
 - pipewire
 - pipewire-jack
 - pipewire-pulse
@@ -18,6 +18,7 @@
 - reboot
 
 ### Sound Driver Jack
+> Normal audio driver
 - jack2
 - plasma-pa
 
