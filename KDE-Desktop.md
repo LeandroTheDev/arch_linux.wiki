@@ -5,7 +5,8 @@
 # Drivers
 ### Display driver
 - kscreen
-### Sound driver
+### Sound driver Pipewire
+> Pipewire is for better sound but less compatibily
 - pipewire
 - pipewire-jack
 - pipewire-pulse
@@ -15,6 +16,10 @@
 - plasma-pa
 - systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
 - reboot
+
+### Sound Driver Jack
+- jack2
+- plasma-pa
 
 ### Theme Configurations
 - kde-gtk-config
