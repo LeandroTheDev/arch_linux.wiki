@@ -27,6 +27,8 @@
 - plasma-systemmonitor
 - htop
 - partitionmanager
+- lm_sensors
+- plasma5-applets-thermal-monitor
 
 ### Night Vision
 - redshift
