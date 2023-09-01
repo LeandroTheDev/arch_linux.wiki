@@ -146,12 +146,14 @@
 - chmod +x NVIDIA-DRIVER...
 - sudo ./NVIDIA-DRIVER...
 
-> Freezes and improvements workaround
+> Freezes and Improvements Workaround
 - sudo pacman -S microcode earlyoom
 - sudo update-grub
 > add to startup command
 - earlyoom -m 5,5
 - reboot
+> CPU Improvements
+- linux-cachyos-bore ``auracle``
 
 # Finish
 - Have Fun
