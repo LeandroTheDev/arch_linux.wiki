@@ -154,6 +154,7 @@
 - reboot
 > CPU Improvements
 - linux-cachyos-bore ``auracle``
+- > Only for terminal uses
 - ananicy-git ``auracle``
 
 # Finish
