@@ -10,6 +10,7 @@
 - pipewire
 - pipewire-jack
 - pipewire-pulse
+- pipewire-alsa
 - lib32-pipewire-jack
 - wireplumber 
 - plasma-pa
