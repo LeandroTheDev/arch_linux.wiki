@@ -147,7 +147,7 @@
 - sudo ./NVIDIA-DRIVER...
 
 > Freezes and Improvements Workaround
-- sudo pacman -S microcode earlyoom
+- sudo pacman -S amd-ucode earlyoom
 - sudo update-grub
 > add to startup command
 - earlyoom -m 5,5
