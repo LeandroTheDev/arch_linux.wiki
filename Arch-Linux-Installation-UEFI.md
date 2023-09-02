@@ -156,6 +156,9 @@
 - linux-cachyos-bore ``auracle``
 - > Only for terminal uses
 - ananicy-git ``auracle``
+- > systemctl enable ananicy.service
+- cfs-zen-tweaks ``auracle``
+- > systemctl enable set-cfs-tweaks.service
 
 # Finish
 - Have Fun
