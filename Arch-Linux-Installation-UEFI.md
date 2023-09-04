@@ -81,9 +81,13 @@
 
 > Configuring localhost
 - vim /etc/hosts
-- 127.0.0.1	  localhost
-- ::1         localhost
-- 127.0.1.1	  machinename.localdomain	machinename
+
+``Rembember to use Tab Spaces``
+```
+127.0.0.1         localhost
+::1               localhost
+127.0.1.1	  machinename.localdomain	machinename
+```
 
 > Change root password
 - passwd
@@ -99,8 +103,11 @@
 
 > Edit visudo to grant previleges to users
 - visudo
-> Remove the #
-- #%wheel ALL=(ALL) ALL
+
+``Remove the #``
+```
+#%wheel ALL=(ALL) ALL
+```
 
 > Download the grub for boot manager
 - pacman -S grub efibootmgr dosfstools os-prober mtools ntfs-3g
@@ -113,10 +120,13 @@
 
 > Script for updating grub
 - vim /usr/sbin/update-grub
-> Add
-- #!/bin/sh
-- set -e
-- exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
+
+``Add``
+```
+#!/bin/sh
+set -e
+exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
+```
 > Run script
 - grub-install /dev/sd?
 
@@ -139,9 +149,12 @@
 
 > Active some Librarys for pacman
 - sudo vim /etc/pacman.conf
-- #[multilib]
-- #Include = /etc/pacman blablablabla
-> Remove the #
+
+``Remove the #``
+```
+#[multilib]
+#Include = /etc/pacman blablablabla
+```
 
 # Drivers
 > For Intel Users
@@ -159,11 +172,12 @@
 - sudo ./NVIDIA-DRIVER...
 
 > Freezes and Improvements Workaround
+
 > AMD Users
 - sudo pacman -S amd-ucode earlyoom
 > Intel Users
 - sudo pacman -S intel-ucode earlyoom
-> Add to startup command
+> Add to [Startup Command](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content#run-program-after-boot)
 - earlyoom -m 5,5
 > Update Grub to run amd-ucode
 - sudo update-grub
