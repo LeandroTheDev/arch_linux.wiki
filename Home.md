@@ -26,5 +26,7 @@
 
 [Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
 
+[Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
+
 # Drivers
 [TP LINK tl wn821n v6 Driver Installation](https://github.com/LeandroTheDev/arch_linux/wiki/TP-LINK-tl-wn821n-v6-Driver-Installation)
