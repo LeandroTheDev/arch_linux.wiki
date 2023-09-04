@@ -145,7 +145,7 @@
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
 > For Nvidia Users
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
-- [Nvidia](https://www.nvidia.com/Download/index.aspx?lang=en)
+- Download the [Nvidia](https://www.nvidia.com/Download/index.aspx?lang=en) Driver
 - sudo pacman -S linux-headers
 - sudo vim /etc/modprobe.d/nouveau.conf
 > Add
