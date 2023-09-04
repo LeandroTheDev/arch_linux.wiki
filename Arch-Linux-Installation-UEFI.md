@@ -1,3 +1,6 @@
+### Load keyboard language
+- loadkeys br-abnt2
+
 # Connect to the internet
 - iwctl
 - device list
