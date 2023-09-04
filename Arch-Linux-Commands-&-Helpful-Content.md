@@ -4,6 +4,18 @@
 > Packages Installations
 - makepkg -sic
 
+# Run program after boot
+- sudo vim /etc/systemd/system/myscript.service/
+```
+[Unit]
+Description=This will run after Boot
+
+[Service]
+Type=simple
+ExecStart=``program location``
+```
+- systemctl enable myscript.service
+
 # Give folder permissions
 - chmod o=rwx *
 > Give folder owner
