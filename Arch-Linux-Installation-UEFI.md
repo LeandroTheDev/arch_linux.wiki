@@ -8,6 +8,7 @@
 
 > Test internet connectivity
 - ping google.com
+
 > Update time date
 - timedatectl set-ntp true
 - timedatectl status
@@ -20,12 +21,15 @@
 - fdisk -l
 
 > Opens partition
-- cfdisk
+- cfdisk /dev/sd?
 > Select the disk you wanted
 > The first partition needs 300 MB is the EFI system partition
 - 300M / EFI System
-> Swap partition recommended 4GB 
+> ``Alternative 1 Swap Partition``
+
+> Swap partition recommended 4GB
 - 4GB / Linux swap
+
 > Linux system
 - Default / Linux filesystem
 > Save
@@ -33,11 +37,18 @@
 - quit
 
 > The ? means the disk letter you formated, the number is the partition
+
 > Active the UEFI boot partition
 - mkfs.fat -F32 /dev/sd?1
+
+> ``Alternative 1 Swap Partition``
+
 > Active de swap on the partition
 - mkswap /dev/sd?2
 - swapon /dev/sd?2
+
+> Obs: if you use the Alternative 2 in Swap then probably you partition number is 2
+
 > Active linux partition
 - mkfs.ext4 /dev/sd?3
 - mount /dev/sd?3 /mnt
@@ -46,8 +57,9 @@
 - pacman -Sy archlinux-keyring
 - pacstrap -i /mnt base-devel base linux linux-firmware vim
 
-> Installing System Detection boot
+> Enabling mount system
 - genfstab -U /mnt >> /mnt/etc/fstab
+> Entering in root user on the system
 - arch-chroot /mnt
 
 > Changing timezone
@@ -79,7 +91,7 @@
 > Give access to user
 - usermod -aG wheel username
 
-> Download sudo for admin actions
+> Download sudo for root actions
 - pacman -S sudo
 
 > Edit visudo to grant previleges to users
@@ -98,12 +110,12 @@
 
 > Script for updating grub
 - vim /usr/sbin/update-grub
-- // add
+> Add
 - #!/bin/sh
 - set -e
 - exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 > Run script
-- grub-install /dev/sda
+- grub-install /dev/sd?
 
 > Update settings
 - chown root:root /usr/sbin/update-grub
@@ -129,17 +141,14 @@
 > Remove the #
 
 # Drivers
-> For old processor for monitor and processors if needed
-- lspci -v | grep -A1 -e VGA -e 3D
 > For Intel Users
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
 > For Nvidia Users
 - sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
-> Nvidia official site // If you use a desktop install desktop first and Steam for max compatibility
 - [Nvidia](https://www.nvidia.com/Download/index.aspx?lang=en)
 - sudo pacman -S linux-headers
 - sudo vim /etc/modprobe.d/nouveau.conf
-- //add
+> Add
 - blacklist nouveau
 - sudo mkinitcpio -p linux
 - reboot
@@ -147,14 +156,20 @@
 - sudo ./NVIDIA-DRIVER...
 
 > Freezes and Improvements Workaround
+> AMD Users
 - sudo pacman -S amd-ucode earlyoom
-- sudo update-grub
-> add to startup command
+> Intel Users
+- sudo pacman -S intel-ucode earlyoom
+> Add to startup command
 - earlyoom -m 5,5
+> Update Grub to run amd-ucode
+- sudo update-grub
 - reboot
-> CPU Improvements
+
+> CPU Improvements not Recomended
 - linux-cachyos-bore ``auracle``
 - > Only for terminal uses
+
 - ananicy-git ``auracle``
 - > systemctl enable ananicy.service
 - cfs-zen-tweaks ``auracle``
