@@ -12,7 +12,7 @@ Description=This will run after Boot
 
 [Service]
 Type=simple
-ExecStart=``program location``
+ExecStart=[program location]
 ```
 - systemctl enable myscript.service
 
