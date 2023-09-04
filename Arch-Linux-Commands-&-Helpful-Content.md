@@ -35,7 +35,7 @@
 > Save
 - w
 > Add signature to linux read
-- sudo mkfs.ext4 /dev/sdb?
+- sudo mkfs.ext4 /dev/sd??
 > Give Permissions
 - sudo chown -R person /run/media/person/diskID
 - sudo chgrp -R person /run/media/person/diskID
