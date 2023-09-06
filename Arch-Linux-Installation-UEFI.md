@@ -156,6 +156,7 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - swapon /swapfile
 > Add any Entry for Swap File
 - sudo vim /etc/fstab
+
 ``Add``
 ````
 /swapfile none swap defaults 0 0
