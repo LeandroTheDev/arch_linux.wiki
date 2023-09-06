@@ -144,6 +144,22 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - reboot
 
 # Configuring Arch Linux
+> ``Alternative 2 Swap File``
+
+> Use dd to create a swap file recommended 8 GB
+- dd if=/dev/zero of=/swapfile bs=1M count=8k status=progress
+> Give Permissions
+- chmod 0600 /swapfile
+> Format to Swap File
+- mkswap -U clear /swapfile
+> Active Swap
+- swapon /swapfile
+> Add any Entry for Swap File
+- sudo vim /etc/fstab
+``Add``
+````
+/swapfile none swap defaults 0 0
+````
 > Connect to the internet
 - sudo nmcli device wifi connect "INTRNETNAME" password "password"
 
