@@ -4,6 +4,16 @@
 > Packages Installations
 - makepkg -sic
 
+# Pacman
+> Show a list of non official packages
+- pacman -Qm 
+> Reinstall all the packages of main repository
+- pacman -Qqn
+> List of usseless dependencies
+- pacman -Qdtq
+> Clear Cache
+- pacman -Scc
+
 # Run program after boot
 - sudo vim /etc/systemd/system/myscript.service/
 ```
