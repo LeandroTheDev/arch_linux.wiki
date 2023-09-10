@@ -16,17 +16,19 @@
 
 [Bluetooth Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Bluetooth-Installation)
 
-[League of Legends Installation](https://github.com/LeandroTheDev/arch_linux/wiki/League-of-Legends-Installation)
-
 
 
 # Configurations
 
 [Wine Prefixes Configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
 
-[Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
+# Drivers
+[TP LINK tl wn821n v6 Driver Installation](https://github.com/LeandroTheDev/arch_linux/wiki/TP-LINK-tl-wn821n-v6-Driver-Installation)
+
+# Utils
 
 [Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
 
-# Drivers
-[TP LINK tl wn821n v6 Driver Installation](https://github.com/LeandroTheDev/arch_linux/wiki/TP-LINK-tl-wn821n-v6-Driver-Installation)
+[Games](https://github.com/LeandroTheDev/arch_linux/wiki/Games)
+
+[Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
