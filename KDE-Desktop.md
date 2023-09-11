@@ -3,12 +3,12 @@
 - sudo pacman -S plasma-desktop konsole dolphin
 
 # Drivers
-### Display driver
+### Display drivers
 - kscreen
 - kde-gtk-config
 - > Enable in Startup and Shutdown -> Background Services -> GNOME/GTK...
 
-### Sound driver
+### Sound Drivers
 - pipewire
 - pipewire-jack
 - pipewire-pulse
@@ -18,6 +18,16 @@
 - plasma-pa
 - systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
 - reboot
+
+### KDE Drivers
+- kwallet-pam
+- breeze-gtk
+- bluedevil
+- > If you are using the bluetooth
+- plasma-nm
+- plasma-vault
+- qt5-webview
+- vulkan-tools
 
 # Display Manager 
 
