@@ -28,6 +28,7 @@
 - plasma-vault
 - qt5-webview
 - vulkan-tools
+- noto-fonts-emoji
 
 # Display Manager 
 
