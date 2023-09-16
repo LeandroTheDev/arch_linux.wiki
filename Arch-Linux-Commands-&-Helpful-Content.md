@@ -14,6 +14,9 @@
 > Clear Cache
 - pacman -Scc
 
+> Force Installing
+- sudo pacman -S package --overwrite \*
+
 # Run program after boot
 - sudo vim /etc/systemd/system/myscript.service/
 ```
