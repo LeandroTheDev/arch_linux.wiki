@@ -1,3 +1,10 @@
+
+
+
+# Locations
+> sddm theme location
+- /usr/share/sddm/themes/
+
 # Commands
 > Uncompress
 - tar -xvf
