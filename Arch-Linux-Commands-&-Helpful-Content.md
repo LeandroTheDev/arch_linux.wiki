@@ -10,6 +10,10 @@
 - tar -xvf
 > Packages Installations
 - makepkg -sic
+> View Folder Size
+- du -ah --max-depth 1
+> View disk available
+- df -h
 
 # Pacman
 > Show a list of non official packages
