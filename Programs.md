@@ -22,6 +22,7 @@
 
 ### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
+- thorium-browser-bin ``auracle``
 
 ### System Monitor
 - plasma-systemmonitor
@@ -29,4 +30,4 @@
 - partitionmanager
 
 ### Utils
-- git clone https://aur.archlinux.org/auracle-git.git
+- ``Auracle`` git clone https://aur.archlinux.org/auracle-git.git
