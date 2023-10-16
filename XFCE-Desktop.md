@@ -64,3 +64,15 @@ QT_QPA_PLATFORMTHEME=gtk2
 ### Lock on startup
 > Startup
 - xfce4-screensaver-command --lock
+### Disable Mouse Acceleration
+> Add
+- sudo vim /etc/X11/xorg.conf.d/50-mouse-acceleration.conf
+```
+Section "InputClass"
+	Identifier "My Mouse"
+	MatchIsPointer "yes"
+	Option "AccelerationProfile" "-1"
+	Option "AccelerationScheme" "none"
+	Option "AccelSpeed" "-1"
+EndSection
+```
