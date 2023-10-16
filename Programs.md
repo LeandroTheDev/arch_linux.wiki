@@ -12,9 +12,11 @@
 - thunar
 
 ### Text
-- kwrite ``text editor``
-- calligra ``excel, powerpoint, word``
+> ``text editor``
+- kwrite
 - notepadpp ``auracle``
+> ``excel, powerpoint, word``
+- calligra
 
 ### Compress
 - ark
