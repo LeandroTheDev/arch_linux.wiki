@@ -60,7 +60,7 @@
 
 > Downloading linux
 - pacman -Sy archlinux-keyring
-- pacstrap -i /mnt base-devel base linux linux-firmware vim
+- pacstrap -i /mnt base-devel base ``linux or linux-zen`` linux-firmware vim
 
 > Enabling mount system
 - genfstab -U /mnt >> /mnt/etc/fstab
@@ -179,9 +179,12 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 > For Intel Users
 - sudo pacman -Sy xf86-video-intel mesa lib32-mesa
 > For Nvidia Users
-- sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils
+- ``linux = nvidia, linux-zen = nvidia-dkms``
+- sudo pacman -Sy ``nvidia/nvidia-dkms`` nvidia-utils lib32-nvidia-utils
 - Download the [Nvidia](https://www.nvidia.com/Download/index.aspx?lang=en) Driver
 - sudo pacman -S linux-headers
+- ``Download too if you using linux-zen``
+- sudo pacman -S linux-zen-headers
 - sudo vim /etc/modprobe.d/nouveau.conf
 > Add
 - blacklist nouveau
