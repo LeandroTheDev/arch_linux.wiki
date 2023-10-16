@@ -4,6 +4,8 @@
 # Locations
 > sddm theme location
 - /usr/share/sddm/themes/
+> xfce theme location
+- ~/.themes/
 
 # Commands
 > Uncompress
