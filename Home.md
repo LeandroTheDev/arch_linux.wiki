@@ -10,6 +10,8 @@
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
 
+[XFCE Desktop installation](https://github.com/LeandroTheDev/arch_linux/wiki/XFCE-Desktop)
+
 [SSH Configuration & Installation](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
 
 [Google Fonts Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Google-Fonts-Installation)
