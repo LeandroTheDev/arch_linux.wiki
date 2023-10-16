@@ -12,7 +12,6 @@
 - thunar
 
 ### World
-- toad ``auracle`` ``sticky notes``
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
 
