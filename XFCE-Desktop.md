@@ -76,3 +76,6 @@ Section "InputClass"
 	Option "AccelSpeed" "-1"
 EndSection
 ```
+### Auto Mount Disk
+> Startup
+- udisksctl mount -b /dev/sd??
