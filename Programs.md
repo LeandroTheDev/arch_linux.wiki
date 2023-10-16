@@ -11,7 +11,7 @@
 - dolphin
 - thunar
 
-### Text
+### Editors
 > ``text editor``
 - kwrite
 - notepadpp ``auracle``
