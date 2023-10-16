@@ -26,6 +26,22 @@
 - tumbler
 - ffmpegthumbnailer
 
+# Themes
+### Qt fix
+- vim ~/.config/Trolltech.conf
+- ``Add``
+```
+[Qt]
+style=GTK+
+```
+- qt5-styleplugins ``auracle``
+- vim /etc/environment
+- ``Add``
+```
+QT_QPA_PLATFORMTHEME=gtk2
+```
+
+# Security
 ### Lock on startup
 > Startup
 - xfce4-screensaver-command --lock
