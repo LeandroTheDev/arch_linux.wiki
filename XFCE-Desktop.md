@@ -41,13 +41,23 @@ style=GTK+
 QT_QPA_PLATFORMTHEME=gtk2
 ```
 
-### Full
+### Interface
 - [MarkSparrow-Xfwm4](https://www.xfce-look.org/p/2030057)
 - [MX3-Theme](https://www.xfce-look.org/p/1991912)
 - [XFWaita-dark](Xfwaita-dark)
 - [Inspired Desktheme](https://www.xfce-look.org/p/1585133)
 - [Desert dark](https://www.xfce-look.org/p/1508004)
 - [Xfmw4-breeze](xfwm4-breeze)
+
+### Cursors
+- [Windows 11](https://www.xfce-look.org/p/2053680)
+- [Breeze Dark](https://www.xfce-look.org/p/1538515)
+- [Oreo](https://www.xfce-look.org/p/1360254)
+
+### Icons
+- [Colloide](https://www.xfce-look.org/p/1661983)
+- [Tela Circle](https://www.xfce-look.org/p/1359276)
+- [Reversal](https://www.xfce-look.org/p/1340791)
 
 # Security
 ### Lock on startup
