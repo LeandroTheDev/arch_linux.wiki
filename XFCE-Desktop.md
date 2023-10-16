@@ -12,9 +12,9 @@
 - pulseaudio-jack
 - pulseaudio-lirc
 - pulseaudio-zeroconf
+- xfce4-pulseaudio-plugin
 
 # XFCE Drivers
-- xfce4-pulseaudio-plugin
 - xfce4-screenshooter
 - xfce4-mount-plugin
 - displaycal
