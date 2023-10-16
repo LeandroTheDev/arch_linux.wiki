@@ -30,4 +30,5 @@
 - partitionmanager
 
 ### Utils
-- ``Auracle`` git clone https://aur.archlinux.org/auracle-git.git
+> Auracle
+- git clone https://aur.archlinux.org/auracle-git.git
