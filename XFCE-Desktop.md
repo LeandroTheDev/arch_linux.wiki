@@ -58,6 +58,7 @@ QT_QPA_PLATFORMTHEME=gtk2
 - [Colloide](https://www.xfce-look.org/p/1661983)
 - [Tela Circle](https://www.xfce-look.org/p/1359276)
 - [Reversal](https://www.xfce-look.org/p/1340791)
+- [Kuyen](https://www.xfce-look.org/p/1290492)
 
 # Security
 ### Lock on startup
