@@ -1,4 +1,4 @@
-### Night Vision
+### Eye Care
 - redshift
 - > Add in KDE Startup: redshift -P -O 2700
 - brightness-controller-git ``auracle``
