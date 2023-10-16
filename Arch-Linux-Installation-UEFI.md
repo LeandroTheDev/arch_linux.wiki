@@ -15,7 +15,7 @@
 > Update time date
 - timedatectl set-ntp true
 - timedatectl set-timezone America/Sao_Paulo
-> - Alternativily you can see the timezones with timedatectl list-timezones
+> ``Alternativily you can see the timezones with timedatectl list-timezones``
 - timedatectl status
 
 # Partitions
