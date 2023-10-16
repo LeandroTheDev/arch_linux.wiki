@@ -41,6 +41,14 @@ style=GTK+
 QT_QPA_PLATFORMTHEME=gtk2
 ```
 
+### Full
+- [MarkSparrow-Xfwm4](https://www.xfce-look.org/p/2030057)
+- [MX3-Theme](https://www.xfce-look.org/p/1991912)
+- [XFWaita-dark](Xfwaita-dark)
+- [Inspired Desktheme](https://www.xfce-look.org/p/1585133)
+- [Desert dark](https://www.xfce-look.org/p/1508004)
+- [Xfmw4-breeze](xfwm4-breeze)
+
 # Security
 ### Lock on startup
 > Startup
