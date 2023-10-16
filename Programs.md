@@ -14,6 +14,7 @@
 ### World
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
+- notepadpp ``auracle``
 
 ### Compress
 - ark
