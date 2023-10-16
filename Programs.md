@@ -9,6 +9,7 @@
 ### File Manager
 - index-fm-git ``auracle``
 - dolphin
+- thunar
 
 ### World
 - toad ``auracle`` ``sticky notes``
