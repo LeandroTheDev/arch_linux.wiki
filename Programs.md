@@ -11,7 +11,7 @@
 - dolphin
 - thunar
 
-### World
+### Text
 - kwrite ``text editor``
 - calligra ``excel, powerpoint, word``
 - notepadpp ``auracle``
