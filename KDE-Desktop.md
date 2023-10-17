@@ -67,3 +67,11 @@ User=john
 Session=plasma
 ```
 > You also can find sessions in /usr/share/xsessions/ for ``Xorg`` or /usr/share/wayland-sessions/ for ``Wayland``
+
+### Disable KWallet
+> Everyone hates this
+- vim ~/.config/kwalletrc
+```
+[Wallet]
+Enabled=false
+```
