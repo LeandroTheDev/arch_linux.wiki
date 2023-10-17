@@ -17,7 +17,7 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 - > Enable in Startup and Shutdown -> Background Services -> GNOME/GTK...
 
 ### Sound Drivers
-> ``Choose one of: ``
+> Choose one of:
 - ``Pipewire``
 - pipewire
 - pipewire-jack
@@ -59,7 +59,7 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 ### [Display Managers](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
 
 ### Auto Login
-> ``Recomended to do this with sddm``
+> Recomended to do this with sddm
 - sudo vim /etc/sddm.conf.d/autologin.conf
 ```
 [Autologin]
