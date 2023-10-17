@@ -2,7 +2,7 @@
 - sudo pacman -S bluez bluez-utils
 - systemctl enable bluetooth
 - Reboot
-> // In some cases you need to do a fast reboot to work propertly
+> In some cases you need to do a fast reboot to work propertly
 
 # Xbox Series S/X
 - The xboxs needs to update the controller firmware in windows 10/11 using the xbox acessories
