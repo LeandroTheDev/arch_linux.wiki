@@ -3,7 +3,7 @@
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
 - sudo pacman -S plasma-wayland-session
-- > Nvidia users
+> Wayland nvidia users
 - sudo vim /etc/default/grub
 - ``Edit``
 ```
