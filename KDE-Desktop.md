@@ -1,6 +1,13 @@
 # Download
 > Desktop
 - sudo pacman -S plasma-desktop konsole dolphin
+> Wayland support
+- sudo vim /etc/default/grub
+- ``Edit``
+```
+GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
+```
+- sudo pacman -S plasma-wayland-session
 
 # Drivers
 ### Display drivers
@@ -9,14 +16,33 @@
 - > Enable in Startup and Shutdown -> Background Services -> GNOME/GTK...
 
 ### Sound Drivers
+> ``Choose one of: ``
+- ``Pipewire``
 - pipewire
 - pipewire-jack
 - pipewire-pulse
 - pipewire-alsa
 - lib32-pipewire-jack
+
+
+- ``Jack``
+- jack2
+- lib32-jack2
+- a2jmidid
+
+
+- ``Pulseaudio [Recommended by BoboDev]``
+- pulseaudio-alsa
+- pulseaudio-bluetooth
+- pulseaudio-equalizer
+- pulseaudio-jack
+- pulseaudio-lirc
+- pulseaudio-zeroconf
+
+- ``KDE``
 - wireplumber 
 - plasma-pa
-- systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
+- > systemctl --user enable wireplumber.service pipewire.service pipewire-pulse.service
 - reboot
 
 ### KDE Drivers
@@ -30,7 +56,15 @@
 - vulkan-tools
 - noto-fonts-emoji
 
-# [Display Managers](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
+# Utils
+### [Display Managers](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
 
-# Finish
-- Have Fun
+### Auto Login
+> ``Recomended to do this with sddm``
+- sudo vim /etc/sddm.conf.d/autologin.conf
+```
+[Autologin]
+User=john
+Session=plasma
+```
+> You also can find sessions in /usr/share/xsessions/ for ``Xorg`` or /usr/share/wayland-sessions/ for ``Wayland``
