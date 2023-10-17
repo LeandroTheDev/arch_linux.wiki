@@ -24,12 +24,10 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 - pipewire-alsa
 - lib32-pipewire-jack
 
-
 - ``Jack``
 - jack2
 - lib32-jack2
 - a2jmidid
-
 
 - ``Pulseaudio [Recommended by BoboDev]``
 - pulseaudio-alsa
