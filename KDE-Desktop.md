@@ -45,7 +45,6 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 - reboot
 
 ### KDE Drivers
-- kwallet-pam
 - breeze-gtk
 - bluedevil
 - > If you are using the bluetooth
@@ -61,6 +60,7 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 ### Auto Login
 > Recomended to do this with sddm
 - sudo vim /etc/sddm.conf.d/autologin.conf
+- ``Add``
 ```
 [Autologin]
 User=john
@@ -71,7 +71,13 @@ Session=plasma
 ### Disable KWallet
 > Everyone hates this
 - vim ~/.config/kwalletrc
+- ``Edit``
 ```
 [Wallet]
 Enabled=false
+```
+- sudo vim /usr/share/dbus-1/services/org.kde.kwalletd5.service
+- ``Comment``
+```
+#Exec=/usr/bin/kwalletd5
 ```
