@@ -2,12 +2,13 @@
 > Desktop
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
+- sudo pacman -S plasma-wayland-session
+- > Nvidia users
 - sudo vim /etc/default/grub
 - ``Edit``
 ```
 GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 ```
-- sudo pacman -S plasma-wayland-session
 
 # Drivers
 ### Display drivers
