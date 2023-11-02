@@ -9,7 +9,7 @@ sudo pacman -S mysql
 mariadbd --version
 
 # Install configurations
-mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
+sudo mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
 
 # Configure the system to start, and start on boot
 sudo systemctl start mysqld
