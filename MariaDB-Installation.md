@@ -6,7 +6,7 @@ sudo pacman -S mysql
 > Use the MariaDB
 
 # Verify
-mysqld --version
+mariadbd --version
 
 # Install configurations
 mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
