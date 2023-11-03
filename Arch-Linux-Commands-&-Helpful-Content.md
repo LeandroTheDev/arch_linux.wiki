@@ -78,3 +78,13 @@ ExecStart=[program location]
 > Give Permissions
 - sudo chown -R person /run/media/person/diskID
 - sudo chgrp -R person /run/media/person/diskID
+
+# Disable Lapto/Notebooks Lid Close Suspension
+- sudo vim /etc/systemd/logind.conf
+- ``Remove # and change to "ignore"``
+```
+HandleLidSwitch=ignore
+HandleLidSwitchExternalPower=ignore
+HandleLidSwitchDocked=ignore
+```
+- systemctl restart systemd-logind
