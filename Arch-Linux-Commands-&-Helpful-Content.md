@@ -68,7 +68,7 @@ ExecStart=[program location]
 - sudo cp -r Discord/* /opt/discord/
 > Giving access to you
 - sudo chmod +rwx /opt/discord/discord.desktop
-- Creating a link to default discord shortcuts access
+> Creating a link to default discord shortcuts access
 - sudo ln -s /opt/discord/ /usr/share/
 
 # Formating a disk
