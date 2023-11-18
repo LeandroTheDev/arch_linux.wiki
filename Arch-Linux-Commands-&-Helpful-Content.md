@@ -61,9 +61,15 @@ ExecStart=[program location]
 
 # Updating discord
 > Download the update
+- [Official Site](https://www.discord.com/api/download?platform=linux&format=tar.gz)
+> Uncompress
 - tar -xvf discord.tar.gz
+> Manually installing
 - sudo cp -r Discord/* /opt/discord/
+> Giving access to you
 - sudo chmod +rwx /opt/discord/discord.desktop
+- Creating a link to default discord shortcuts access
+- sudo ln -s /opt/discord/ /usr/share/
 
 # Formating a disk
 > List the disks
