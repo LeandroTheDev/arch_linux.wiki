@@ -105,7 +105,7 @@ HandleLidSwitchDocked=ignore
 workgroup = MYGROUP
 server string = My Server
 server role = standalone server
-smb prots = 7777
+smb ports = 7777
 
 [diskname]
 path = /home/admin/myfolder
