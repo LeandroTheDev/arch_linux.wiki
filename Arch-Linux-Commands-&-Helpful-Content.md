@@ -94,3 +94,27 @@ HandleLidSwitchExternalPower=ignore
 HandleLidSwitchDocked=ignore
 ```
 - systemctl restart systemd-logind
+
+# Sharing Disk through Network
+
+- sudo pacman -S samba
+- sudo vim /etc/samba/smb.conf
+``Add``
+```
+[global]
+workgroup = MYGROUP
+server string = My Server
+server role = standalone server
+smb prots = 7777
+
+[diskname]
+path = /home/admin/myfolder
+valid users = my_user
+read only = no
+browsable = yes
+writable = yes
+```
+
+- sudo smbpasswd -a my_user
+- sudo systemctl start smb
+- sudo systemctl enable smb
