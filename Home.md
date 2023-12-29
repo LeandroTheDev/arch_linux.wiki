@@ -20,6 +20,8 @@
 
 [Bluetooth Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Bluetooth-Installation)
 
+[Samba File Share Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Samba-File-Share-Installation)
+
 
 
 # Configurations
