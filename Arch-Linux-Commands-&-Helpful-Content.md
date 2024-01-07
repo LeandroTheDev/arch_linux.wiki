@@ -7,6 +7,8 @@
 > xfce theme location
 - ~/.local/share/themes ``Theme``
 - ~/.icons ``Icons & Cursor``
+> GRUB config file location
+- /etc/default/grub
 
 # Commands
 > Uncompress
