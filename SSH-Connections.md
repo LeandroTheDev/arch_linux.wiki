@@ -8,16 +8,39 @@
 ## Configuring
 > Open the configurations file
 - sudo vim /etc/ssh/sshd_config
-- Remove the # on all configurations lines.
-- Example:
+- Remove the # on necessary configurations lines.
+- ``Simple Setup:``
+```
+Port
+AddressFamily
+ListenAddress
+```
 
 
 ![image](https://user-images.githubusercontent.com/106118473/209449004-ff9bd5a3-0080-43fe-8c53-f904212838f5.png)
 
-> Open the host configurations file
+# Security using rsa keys
+> Increasing the security is very important so...
+> Create the keypair for the ``CLIENT``
+- ssh-keygen -t rsa -b 2048
+> This will create 2 keys the private and the public (.pub) in your profile ``.ssh/id_rsa`` 
+> In the ``SERVER`` create the ``.ssh`` folder in the profile that you want to login and create this new file
+- vim .ssh/authorized_keys
+> And paste everthing in .pub key to this file
+```
+ssh-rsa AAAAB3NzaC1...
+```
+> Edit some configurations to disable other types of login
 - sudo vim /etc/ssh/sshd_config
-- Remove the # on all configurations lines
-- Example:
 
-![image](https://user-images.githubusercontent.com/106118473/209449097-a2aef014-93db-46cf-8d8f-66ba985f1673.png)
-
+``Uncomment and Change``
+```
+HostKey /etc/ssh/ssh_host_rsa_key
+PermitRootLogin no
+MaxAuthTries 2
+HostbasedAuthentication no
+IgnoreUserKnownHosts yes
+IgnoreRhosts yes
+PasswordAuthentication no
+PermitEmptyPasswords no
+```
