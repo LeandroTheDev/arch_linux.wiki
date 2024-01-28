@@ -22,13 +22,13 @@
 
 # Pacman
 > Show a list of non official packages
-- pacman -Qm 
+- sudo pacman -Qm 
 > Reinstall all the packages of main repository
-- pacman -Qqn
-> List of usseless dependencies
-- pacman -Qdtq
+- sudo pacman -Qqn
+> Remove all usseless dependencies
+- sudo pacman -Qtdq | sudo pacman -Rns -
 > Clear Cache
-- pacman -Scc
+- sudo pacman -Scc
 
 > Force Installing
 - sudo pacman -S package --overwrite \*
