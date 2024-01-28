@@ -57,6 +57,9 @@ GRUB_CMDLINE_LINUX="quiet splash nvidia-drm.modeset=1"
 # Utils
 ### [Display Managers](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
 
+### Reduce shuttering in audio
+renice -n -15 -p $(pgrep pipewire)
+
 ### Auto Login
 > Recomended to do this with sddm
 - sudo vim /etc/sddm.conf.d/autologin.conf
