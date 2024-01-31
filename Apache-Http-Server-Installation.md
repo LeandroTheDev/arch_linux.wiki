@@ -8,3 +8,6 @@
 
 ### Ports
 - also open the ports in your router: default 80
+
+### Start
+- sudo systemctl enable --now httpd
