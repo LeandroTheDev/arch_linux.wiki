@@ -1,0 +1,7 @@
+### Downloading
+- sudo pacman -S apache
+### Configuration File
+- sudo vim /etc/httpd/conf/httpd.conf
+### Default http
+- /srv/http
+- use index.html for creating a page for it
