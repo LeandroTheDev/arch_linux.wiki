@@ -22,6 +22,8 @@
 
 [Samba File Share Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Samba-File-Share-Installation)
 
+[Apache Http Server Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Apache-Http-Server-Installation)
+
 
 
 # Configurations
