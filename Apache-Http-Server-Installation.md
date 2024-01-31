@@ -5,3 +5,6 @@
 ### Default http
 - /srv/http
 - use index.html for creating a page for it
+
+### Ports
+- also open the ports in your router: default 80
