@@ -31,6 +31,8 @@
 - sudo pacman -Qtdq | sudo pacman -Rns -
 > Clear Cache
 - sudo pacman -Scc
+> Force remove package
+- sudo pacman -Rdd
 
 > Force Installing
 - sudo pacman -S package --overwrite \*
