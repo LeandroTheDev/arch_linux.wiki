@@ -19,6 +19,8 @@
 - du -ah --max-depth 1
 > View disk available
 - df -h
+> View public ip from your router
+- curl ipinfo.io/ip
 
 # Pacman
 > Show a list of non official packages
