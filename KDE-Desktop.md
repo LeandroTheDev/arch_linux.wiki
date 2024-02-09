@@ -71,6 +71,11 @@ Session=plasma
 ```
 > You also can find sessions in /usr/share/xsessions/ for ``Xorg`` or /usr/share/wayland-sessions/ for ``Wayland``
 
+### Starting kde with startx command
+- sudo pacman -S xorg-xinit
+- sudo cp /etc/X11/xinit/xinitrc ~/.xinitrc
+- startx
+
 ### Disable KWallet
 > Everyone hates this
 - vim ~/.config/kwalletrc
