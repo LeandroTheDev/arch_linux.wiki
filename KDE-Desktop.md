@@ -84,3 +84,9 @@ Enabled=false
 ```
 #Exec=/usr/bin/kwalletd5
 ```
+
+### Auto Login KWallet
+- sudo pacman -S kwallet-pam
+- Add empty password to kwallet
+- ``Changing password``
+- KWalletManager
