@@ -23,10 +23,12 @@
 - ark
 - zip
 - unzip
+- p7zip
 
 ### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
 - thorium-browser-bin ``auracle``
+- firedragon ``auracle`` ``Recomended by BoboDev``
 
 ### System Monitor
 - plasma-systemmonitor
