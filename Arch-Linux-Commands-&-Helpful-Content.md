@@ -33,6 +33,8 @@
 - sudo pacman -Scc
 > Force remove package
 - sudo pacman -Rdd
+> Remove package with configs/dependencies
+- sudo pacman -Rns
 
 > Force Installing
 - sudo pacman -S package --overwrite \*
