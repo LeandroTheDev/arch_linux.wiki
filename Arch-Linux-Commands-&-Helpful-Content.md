@@ -47,7 +47,10 @@ Description=This will run after Boot
 
 [Service]
 Type=simple
-ExecStart=[program location]
+ExecStart=program/location
+
+[Install]
+WantedBy=multi-user.target
 ```
 - systemctl enable myscript.service
 
