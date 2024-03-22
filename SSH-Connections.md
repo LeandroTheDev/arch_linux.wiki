@@ -44,3 +44,14 @@ IgnoreRhosts yes
 PasswordAuthentication no
 PermitEmptyPasswords no
 ```
+
+### Remote Desktop (Xorg)
+- sudo pacman -S xorg
+- touch ~/.Xauthority
+- chmod 600 ~/.Xauthority
+``Uncoment and Change`
+```
+X11Forwarding yes
+X11DisplayOffset 10
+X11UseLocalhost yes
+```
