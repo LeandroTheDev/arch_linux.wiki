@@ -45,10 +45,13 @@ PasswordAuthentication no
 PermitEmptyPasswords no
 ```
 
-## Remote Desktop (Xorg)
+## Remote Desktop (Xorg) Option 1 (Dont work i dont know why)
+> Downloading xorg
 - sudo pacman -S xorg
+> Creating permission for profile
 - touch ~/.Xauthority
 - chmod 600 ~/.Xauthority
+> Enabling X11 forwarding for ssh connection
 - sudo vim /etc/ssh/sshd_config
 ``Uncoment and Change`
 ```
@@ -57,3 +60,23 @@ X11Forwarding yes
 X11DisplayOffset 10
 X11UseLocalhost yes
 ```
+> Client connection
+- ssh -X user@host
+- Download a desktop and start it
+
+## Remote Desktop (Xorg) Option 2
+> Downloading dependencies
+- sudo pacman -S lsof pwgen sshfs inetutils xorg-fonts-misc perl-dbd-sqlite perl-capture-tiny perl-config-simple perl-file-basedir perl-file-which perl-switch perl-try-tiny
+- auracle clone nxagent
+> Downloading the server
+- auracle clone x2goserver
+> Creating database for the server
+- x2godbadmin --createdb
+> Check if fuse module kernel is on
+- lsmod | grep fuse 
+> Start server
+- systemctl start/enable x2goserver.service
+> Client
+- auracle clone x2goclient
+> Connecting
+- x2goclient --client-ssh-port 22
