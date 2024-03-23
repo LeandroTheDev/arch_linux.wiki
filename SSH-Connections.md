@@ -45,12 +45,14 @@ PasswordAuthentication no
 PermitEmptyPasswords no
 ```
 
-### Remote Desktop (Xorg)
+## Remote Desktop (Xorg)
 - sudo pacman -S xorg
 - touch ~/.Xauthority
 - chmod 600 ~/.Xauthority
+- sudo vim /etc/ssh/sshd_config
 ``Uncoment and Change`
 ```
+AllowTcpForwarding yes
 X11Forwarding yes
 X11DisplayOffset 10
 X11UseLocalhost yes
