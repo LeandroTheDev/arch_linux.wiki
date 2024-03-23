@@ -79,4 +79,4 @@ X11UseLocalhost yes
 > Client
 - auracle clone x2goclient
 > Connecting
-- x2goclient --client-ssh-port 22
+- x2goclient (GUI Interface)
