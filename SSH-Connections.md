@@ -71,7 +71,7 @@ X11UseLocalhost yes
 > Downloading the server
 - auracle clone x2goserver
 > Creating database for the server
-- x2godbadmin --createdb
+- sudo x2godbadmin --createdb
 > Check if fuse module kernel is on
 - lsmod | grep fuse 
 > Start server
