@@ -9,4 +9,4 @@
 - sudo usermod -a -G libvirt $(whoami)
 - sudo systemctl restart libvirtd
 
-- Open Virtual Machine Manager
+# Finish
