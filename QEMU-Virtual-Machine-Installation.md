@@ -15,7 +15,7 @@ Unfortunately to this works you will need a secondary gpu, integrated counts as 
 - go to BIOS in your system
 - enable virtualization
 - enable IOMMU
-> Get the GPU id and GPU audio id, find than and save it
+> Get the GPU id and GPU audio id, find than and save it, this is the gpu used for the main linux
 - lspci -nn / NVIDIA simple: lspci -nn | grep "NVIDIA"
 
 ``ID Example``
@@ -32,11 +32,27 @@ GRUB_CMDLINE_LINUX_DEFAULT="amd/intel_iommu=on vfio-pci.ids=graphicsId,audioId"
 - sudo update-grub
 - reboot
 
-> Now pickup the id from your integrated gpu or secondary gpu
+> Now pickup the id from your integrated gpu or secondary gpu, this is the gpu used for virtual machine
 > Add the ids in vfio
 - sudo vim /etc/modprobe.d/vfio.conf
 ```
 options vfio-pci ids=graphicsId,audioId
+#This is not necessary but if you having problems try this, i dont know what this does
+softdep nvidia pre: vfio-pci
 ```
+> Rebuilt init
+- sudo mkinitcpio -p linux
+- reboot
+
+> Open your virtual manager and check somethings
+- chipset: Q35
+- firmware: UEFI
+> Add new PCI Host device
+
+> Graphics
+- 0000:001:... [NVIDIA]...
+> Audio
+- 0000:002:... [NVIDIA]...
+- have fun
 
 # Finish
