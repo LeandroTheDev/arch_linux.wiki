@@ -37,3 +37,32 @@ java -jar SKlauncher.jar
 ### Reference
 
 https://github.com/kyechou/leagueoflegends
+
+## Vintage Story
+### Dependencies
+- sudo pacman -S dotnet-sdk-7.0
+
+### IDE
+> Download IDE
+- rider ``auracle`` --> makepkg -sic
+
+``or``
+- code --> bobodev recomendation
+> Enable extensions: [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+
+> Enable global path for vintage story
+- vim ~/.bashrc
+
+``Add``
+```
+export VINTAGE_STORY="/home/user/..." <-- path to vintage story
+```
+
+> Download mod template
+- dotnet new install VintageStory.Mod.Templates
+> Creating a mod template
+- dotnet new vsmod --AddSolutionFile -o modname
+> Creating a dll only template
+- dotnet new vsmoddll --AddSolutionFile -o mytestmod
+### Options
+--IncludeVSSurvivalMod --> Include survival mod dependency
