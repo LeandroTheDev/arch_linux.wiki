@@ -56,6 +56,7 @@ https://github.com/kyechou/leagueoflegends
 ```
 export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 ```
+> Consider rebooting the system after that
 
 > Download mod template
 - dotnet new install VintageStory.Mod.Templates
@@ -65,3 +66,16 @@ export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 - dotnet new vsmoddll --AddSolutionFile -o mytestmod
 ### Options
 --IncludeVSSurvivalMod --> Include survival mod dependency
+
+### Issues
+> Vintagestory.API.Common not found
+- The VINTAGE_STORY variable is not set, consider setting in .bashrc and rebotting the system, or you can manually change it in csproj for you mod folder ``modname/modname.csproj`` --> ``<Reference Include="VintageStoryAPI">...`` also change in ``CakeBuild/CakeBuild.csproj``
+> Unable to find package Microsoft.NETCore.App.Host.arch-x64
+- dotnet add package [Microsoft.NETCore.App.Host.linux-x64](https://www.nuget.org/packages/Microsoft.NETCore.App.Host.linux-x64)
+
+``Add this to csproj in CakeBuild and modname csproj``
+```xaml
+<PropertyGroup>
+  <RuntimeIdentifier>linux-x64</RuntimeIdentifier>
+</PropertyGroup>
+```
