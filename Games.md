@@ -38,9 +38,12 @@ java -jar SKlauncher.jar
 
 https://github.com/kyechou/leagueoflegends
 
-## Vintage Story
+## Vintage Story Modding
 ### Dependencies
+> Download the sdk
 - sudo pacman -S dotnet-sdk-7.0
+> Download cake for building the mod
+- dotnet tool install Cake.Tool --global
 
 ### IDE
 > Download IDE
