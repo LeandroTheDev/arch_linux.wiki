@@ -46,11 +46,7 @@ https://github.com/kyechou/leagueoflegends
 - dotnet tool install Cake.Tool --global
 
 ### IDE
-> Download IDE
-- rider ``auracle`` --> makepkg -sic
-
-``or``
-- code --> bobodev recomendation
+- code
 > Enable extensions: [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
 
 > Enable global path for vintage story
