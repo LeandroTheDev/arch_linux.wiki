@@ -47,7 +47,8 @@ https://github.com/kyechou/leagueoflegends
 
 ### IDE
 - code
-> Enable extensions: [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+> Enable extensions: [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
+> If you are geting errors 
 
 > Enable global path for vintage story
 - vim ~/.bashrc
