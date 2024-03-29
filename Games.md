@@ -86,7 +86,7 @@ export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 
 ![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/d0d867b3-0f88-4676-893e-31fad70ffdde)
 
-![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/82c7b1f7-ac3d-41fe-ace0-7cbbf44b574f)
+![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/31eafa9a-b5e8-4a5b-979a-f29e99753312)
 
 > Sometimes will not create the task to run, if not add this to the .vscode/tasks.json
 ```json
