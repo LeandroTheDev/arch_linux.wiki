@@ -88,3 +88,18 @@ export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 
 ![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/82c7b1f7-ac3d-41fe-ace0-7cbbf44b574f)
 
+> Sometimes will not create the task to run, if not add this to the .vscode/tasks.json
+```json
+{
+  "label": "run",
+  "command": "dotnet",
+  "type": "process",
+  "args": [
+    "run",
+    "--project",
+    "${workspaceFolder}/CakeBuild/CakeBuild.csproj"
+  ],
+  "problemMatcher": "$msCompile"
+},
+```
+
