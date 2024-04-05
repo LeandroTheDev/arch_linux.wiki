@@ -92,6 +92,7 @@ exec startplasma-x11/startxfce4/startyourdesktop
 ```
 - vncserver -rfbport 2456 <- server ports
 - > Consider adding it to [boot loader](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content#run-program-after-boot) to open the server everytime you boot the system
+- > Forwarding ports needs to forward the servers ports and + display number for example in a server with display 1 and ports 2456 forward: 2456/2457
 - New 'X' desktop is computer_name:1
 - > You can view by looking the logs file in vim /home/user/.vnc/``computer_name``:``1``.log
 - Connect to it using the turbovnc-viewer
