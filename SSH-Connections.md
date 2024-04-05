@@ -146,5 +146,5 @@ EndSection
 x0vncserver -rfbauth ~/.vnc/passwd &
 ```
 
-> At this point the server is ready to receive connection
+> At this point the server is ready to receive connection use the tigervnc-viewer
 - sudo systemctl start vncserver@1.service
