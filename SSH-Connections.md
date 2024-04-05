@@ -97,3 +97,54 @@ exec startplasma-x11/startxfce4/startyourdesktop
 - Connect to it using the turbovnc-viewer
 - Everytime you open a application with gpu you need to use this command
 - /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
+
+## Remote Desktop (Xorg/Wayland) Option 4
+- sudo pacman -S virtualgl tigervnc
+- vncpasswd
+> Set up password for remote connection
+- sudo vim /etc/tigervnc/vncserver.users
+
+``Add``
+```
+:1=username
+```
+- vim ~/.vnc/config
+
+``Add``
+```
+session=startplasma-x11/startxfce4/startyourdesktop
+geometry=1920x1080
+localhost
+alwaysshared
+```
+
+> Starting the server in boot load
+- sudo systemctl enable vncserver@1.service
+> the number ``1`` is the display number configured in vncserver.users
+
+> Increasing the performance
+- sudo vim /etc/X11/xorg.conf.d/10-vnc.conf
+
+``Add``
+```
+Section "Module"
+Load "vnc"
+EndSection
+
+Section "Screen"
+Identifier "Screen0"
+Option "UserPasswdVerifier" "VncAuth"
+Option "PasswordFile" "/root/.vnc/passwd"
+EndSection
+```
+
+> Controlling the remote connection
+- vim ~/.xprofile
+
+``Add
+```
+x0vncserver -rfbauth ~/.vnc/passwd &
+```
+
+> At this point the server is ready to receive connection
+- sudo systemctl start vncserver@1.service
