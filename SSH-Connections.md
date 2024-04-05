@@ -80,3 +80,19 @@ X11UseLocalhost yes
 - auracle clone x2goclient
 > Connecting
 - x2goclient (GUI Interface)
+
+## Remote Desktop (Xorg/Wayland) Option 3
+- sudo pacman -S virtualgl
+- auracle clone turbovnc
+- sudo vim /usr/bin/xstartup.turbovnc
+
+``Add to final``
+```
+exec startplasma-x11/startxfce4/startyourdesktop
+```
+- vncserver -rfbport 2456 <- server ports
+- New 'X' desktop is computer_name:1
+- > You can view by looking the logs file in vim /home/user/.vnc/``computer_name``:``1``.log
+- Connect to it using the turbovnc-viewer
+- Everytime you open a application you need to use this command
+- /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
