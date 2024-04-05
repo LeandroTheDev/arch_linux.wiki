@@ -119,7 +119,7 @@ alwaysshared
 ```
 
 > Starting the server in boot load
-- sudo systemctl enable vncserver@1.service
+- sudo systemctl enable vncserver@:1.service
 > the number ``1`` is the display number configured in vncserver.users
 
 > Increasing the performance
@@ -147,4 +147,4 @@ x0vncserver -rfbauth ~/.vnc/passwd &
 ```
 
 > At this point the server is ready to receive connection use the tigervnc-viewer
-- sudo systemctl start vncserver@1.service
+- sudo systemctl start vncserver@:1.service
