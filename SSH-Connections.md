@@ -94,5 +94,5 @@ exec startplasma-x11/startxfce4/startyourdesktop
 - New 'X' desktop is computer_name:1
 - > You can view by looking the logs file in vim /home/user/.vnc/``computer_name``:``1``.log
 - Connect to it using the turbovnc-viewer
-- Everytime you open a application you need to use this command
+- Everytime you open a application with gpu you need to use this command
 - /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
