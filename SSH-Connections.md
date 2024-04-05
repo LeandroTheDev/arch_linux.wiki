@@ -91,6 +91,7 @@ X11UseLocalhost yes
 exec startplasma-x11/startxfce4/startyourdesktop
 ```
 - vncserver -rfbport 2456 <- server ports
+- > Consider adding it to [boot loader](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content#run-program-after-boot) to open the server everytime you boot the system
 - New 'X' desktop is computer_name:1
 - > You can view by looking the logs file in vim /home/user/.vnc/``computer_name``:``1``.log
 - Connect to it using the turbovnc-viewer
