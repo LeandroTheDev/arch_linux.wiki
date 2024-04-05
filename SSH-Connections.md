@@ -100,8 +100,8 @@ exec startplasma-x11/startxfce4/startyourdesktop
 
 ## Remote Desktop (Xorg/Wayland) Option 4
 - sudo pacman -S virtualgl tigervnc
-- vncpasswd
 > Set up password for remote connection
+- vncpasswd
 - sudo vim /etc/tigervnc/vncserver.users
 
 ``Add``
@@ -141,7 +141,7 @@ EndSection
 > Controlling the remote connection
 - vim ~/.xprofile
 
-``Add
+``Add``
 ```
 x0vncserver -rfbauth ~/.vnc/passwd &
 ```
