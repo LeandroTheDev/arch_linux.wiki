@@ -112,11 +112,14 @@ exec startplasma-x11/startxfce4/startyourdesktop
 
 ``Add``
 ```
-session=startplasma-x11/startxfce4/startyourdesktop
+session=vglrun startplasma-x11/startxfce4/startyourdesktop
 geometry=1920x1080
 localhost
 alwaysshared
 ```
+
+> press 1, and no to groups and yes to disable XTEST
+- vglserver_config
 
 > Starting the server in boot load
 - sudo systemctl enable vncserver@:1.service
