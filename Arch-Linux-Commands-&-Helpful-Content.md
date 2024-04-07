@@ -1,6 +1,3 @@
-
-
-
 # Locations
 > sddm theme location
 - /usr/share/sddm/themes/
@@ -38,6 +35,9 @@
 
 > Force Installing
 - sudo pacman -S package --overwrite \*
+
+> Updating system
+- sudo pacman -Syu --ignore=nvidia,nvidia-utils,lib32-nvidia-utils
 
 # Run program after boot
 - sudo vim /etc/systemd/system/myscript.service/
