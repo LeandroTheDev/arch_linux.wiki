@@ -21,11 +21,10 @@
 # Partitions
 
 > Creating the partition
-> fdisk -l will show the hard disks connected
 > Select the one you want install arch
-- fdisk -l
+- lsblk
 
-> Opens partition
+> Opens partition, ? means the disk letter
 - cfdisk /dev/sd?
 > Select the disk you wanted
 > The first partition needs 300 MB is the EFI system partition
@@ -37,6 +36,10 @@
 
 > Linux system
 - Default / Linux filesystem
+
+> Home partition #Optionally for formating device without losing data
+- Default / Linux filesystem
+
 > Save
 - write
 - quit
@@ -54,7 +57,7 @@
 
 > Obs: if you use the Alternative 2 in Swap then probably you partition number is 2
 
-> Active linux partition
+> Active linux partition, also for the home directory if exist
 - mkfs.ext4 /dev/sd?3
 - mount /dev/sd?3 /mnt
 
@@ -90,6 +93,9 @@
 ::1               localhost
 127.0.1.1	  machinename.localdomain	machinename
 ```
+
+> Mount the home directory, if you are using the home partition
+- mount /dev/sd?? /home
 
 > Change root password
 - passwd
@@ -140,6 +146,43 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 > Install a network manager to use internet
 - pacman -S networkmanager
 - systemctl enable NetworkManager
+
+> If you are using home partition
+> Create a script for mounting on boot
+- sudo vim /etc/systemd/system/home.service
+
+``Add``
+```
+[Unit]
+Description=Mount home
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/mount /dev/sd?? /home
+
+[Install]
+WantedBy=multi-user.target
+```
+> Umounting in shutdown
+- sudo vim /etc/systemd/system/homeshutdown.service
+
+``Add``
+```
+[Unit]
+Description=Umount home
+Before=shutdown.target reboot.target halt.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/umount /home
+
+[Install]
+WantedBy=multi-user.target
+```
+> Enable the services
+- systemctl enable home
+- systemctl enable homeshutdown
 
 > Finishing installing
 - exit umount -R /mnt
