@@ -43,6 +43,7 @@ IgnoreUserKnownHosts yes
 IgnoreRhosts yes
 PasswordAuthentication no
 PermitEmptyPasswords no
+PubkeyAuthentication yes
 ```
 
 ## Remote Desktop (Xorg) Option 1 (Dont work i dont know why)
