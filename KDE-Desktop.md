@@ -75,6 +75,13 @@ Session=plasma
 ### Starting kde with startx command
 - sudo pacman -S xorg-xinit
 - sudo cp /etc/X11/xinit/xinitrc ~/.xinitrc
+- sudo vim ~/.xinitrc
+- > Desktop Manager: ``startplasma-x11, startxfce4``
+
+``Remove lasts lines and add``
+```
+exec desktop-manager
+```
 - startx
 
 ### Disable KWallet
