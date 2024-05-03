@@ -2,8 +2,7 @@
 > Desktop
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
-- sudo pacman -S plasma-wayland-session
-- sudo pacman -S egl-wayland xorg xorg-xwayland libxcb
+- sudo pacman -S plasma-wayland-session egl-wayland xorg xorg-xwayland libxcb
 > Wayland drm mode
 - sudo vim /etc/default/grub
 
