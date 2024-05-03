@@ -3,6 +3,14 @@
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
 - sudo pacman -S plasma-wayland-session
+- sudo pacman -S egl-wayland xorg xorg-xwayland libxcb
+> Wayland drm mode
+- sudo vim /etc/default/grub
+
+``Implement``
+```
+GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
+```
 > Wayland nvidia users
 - sudo vim /etc/default/grub
 - ``Edit``
