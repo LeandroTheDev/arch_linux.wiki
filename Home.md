@@ -26,6 +26,8 @@
 
 [Apache Http Server Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Apache-Http-Server-Installation)
 
+[Flutter Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Flutter-Installation)
+
 
 
 # Configurations
