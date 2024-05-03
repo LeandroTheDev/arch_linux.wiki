@@ -29,8 +29,9 @@
 - > Edit file
 - vim ~/.xinitrc
 - > Desktop Manager: ``startplasma-x11, startxfce4``
+
+``Remove lasts lines and add``
 ```
-#Remove lasts lines and add
 exec desktop-manager
 ```
 - > Automatic login
