@@ -236,6 +236,18 @@ WantedBy=multi-user.target
 - chmod +x NVIDIA-DRIVER...
 - sudo ./NVIDIA-DRIVER...
 
+> Arch logs when entering
+- sudo vim /etc/default/grub
+
+``Implement``
+```
+GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
+```
+``Get Windows in Grub``
+```
+GRUB_DISABLE_OS_PROBER=false
+```
+
 > Freezes and Improvements Workaround
 
 > AMD Users
