@@ -244,12 +244,14 @@ WantedBy=multi-user.target
 GRUB_CMDLINE_LINUX="loglevel=2 nowatchdog"
 ```
 > Disable Stop Job
+- sudo vim /etc/systemd/system.conf
 
 ``Remove the #``
 ```
 DefaultTimeoutStopSec=1s
 ```
 > Get Windows in Grub
+- sudo vim /etc/default/grub
 
 ``Change``
 ```
