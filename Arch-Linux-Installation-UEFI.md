@@ -241,9 +241,17 @@ WantedBy=multi-user.target
 
 ``Implement``
 ```
-GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
+GRUB_CMDLINE_LINUX="loglevel=2 nowatchdog"
 ```
-``Get Windows in Grub``
+> Disable Stop Job
+
+``Remove the #``
+```
+DefaultTimeoutStopSec=1s
+```
+> Get Windows in Grub
+
+``Change``
 ```
 GRUB_DISABLE_OS_PROBER=false
 ```
