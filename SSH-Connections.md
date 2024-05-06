@@ -27,7 +27,9 @@ Increasing the security is very important so...
 > This will create 2 keys the private ``CLIENT`` and the public (.pub) ``SERVER`` in your profile ``.ssh/id_rsa``, send the public to the server if the server doesn't have any, you can send manually via pendrive or you can create a temporary login to share with ``scp`` command
 
 > If the server already have a pub key you should to add a new line to it
-- vim .ssh/id_ras.pub
+- vim ~/.ssh/authorized_keys
+> otherwise just change the name of id_rsa.pub to authorized_keys
+- mv ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys
 
 ``New Line``
 ```
