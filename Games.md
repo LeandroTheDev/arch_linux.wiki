@@ -81,7 +81,7 @@ export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 </PropertyGroup>
 ```
 
-### Building
+### Building Option 1
 ![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/4df2ebf8-d705-4342-be8c-85ebee4bcd2e)
 
 ![image](https://github.com/LeandroTheDev/arch_linux/assets/106118473/d0d867b3-0f88-4676-893e-31fad70ffdde)
@@ -103,3 +103,6 @@ export VINTAGE_STORY="/home/user/..." <-- path to vintage story
 },
 ```
 
+### Building Option 2
+- chmod +x build.sh
+- ./build.sh
