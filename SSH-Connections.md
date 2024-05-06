@@ -20,7 +20,8 @@ ListenAddress
 ![image](https://user-images.githubusercontent.com/106118473/209449004-ff9bd5a3-0080-43fe-8c53-f904212838f5.png)
 
 # Security using rsa keys
-> Increasing the security is very important so...
+Increasing the security is very important so...
+
 > Create the keypair to share with ``SERVER``
 - ssh-keygen -t rsa -b 2048
 > This will create 2 keys the private ``CLIENT`` and the public (.pub) ``SERVER`` in your profile ``.ssh/id_rsa``, send the public to the server if the server doesn't have any, you can send manually via pendrive or you can create a temporary login to share with ``scp`` command
@@ -48,6 +49,13 @@ PasswordAuthentication no
 PermitEmptyPasswords no
 PubkeyAuthentication yes
 ```
+
+# Port forwarding with ssh security
+> -p = the ports for the ssh connection
+> -T = disables pseudo-tty allocation
+> -N = disables the interactive prompt
+> -D = specifies the local port on which to listen on
+- ssh -p 25 -T -N -D 5900 admin@127.0.0.1
 
 ## Remote Desktop (Xorg) Option 1 (Don't work)
 > Downloading xorg
