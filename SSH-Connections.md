@@ -51,10 +51,15 @@ PubkeyAuthentication yes
 ```
 
 # Port forwarding with ssh security
+You can forward a port by tunnelling in the ssh
 > -p = the ports for the ssh connection
+
 > -T = disables pseudo-tty allocation
+
 > -N = disables the interactive prompt
+
 > -D = specifies the local port on which to listen on
+
 - ssh -p 25 -T -N -D 5900 admin@127.0.0.1
 
 ## Remote Desktop (Xorg) Option 1 (Don't work)
