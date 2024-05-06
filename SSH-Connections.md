@@ -21,7 +21,7 @@ ListenAddress
 
 # Security using rsa keys
 > Increasing the security is very important so...
-> Create the keypair for the ``CLIENT``
+> Create the keypair to share with ``SERVER``
 - ssh-keygen -t rsa -b 2048
 > This will create 2 keys the private and the public (.pub) in your profile ``.ssh/id_rsa`` 
 > In the ``SERVER`` create the ``.ssh`` folder in the profile that you want to login and create this new file
