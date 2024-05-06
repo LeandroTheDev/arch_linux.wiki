@@ -103,6 +103,8 @@ exec startplasma-x11/startxfce4/startyourdesktop
 - /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
 
 ## Remote Desktop (Xorg/Wayland, Best, High Performance) Option 4
+Observations: use this with a different user than you normally use in your computer, the user to be in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
+
 - sudo pacman -S virtualgl tigervnc
 > Set up password for remote connection
 - vncpasswd
@@ -156,5 +158,3 @@ x0vncserver -rfbauth ~/.vnc/passwd &
 
 > At this point the server is ready to receive connection use the tigervnc-viewer
 - sudo systemctl start vncserver@:1.service
-
-- Observations: use this with a different user than you normally use in your computer, the user to be in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
