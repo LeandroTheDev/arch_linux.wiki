@@ -62,6 +62,8 @@ You can forward a port by tunnelling in the ssh
 
 - ssh -p 25 -T -N -D 5900 admin@127.0.0.1
 
+If everthing works no messages will prompt, the port will be forwarded and now you can access freely what you want
+
 ## Remote Desktop (Xorg) Option 1 (Don't work)
 > Downloading xorg
 - sudo pacman -S xorg
