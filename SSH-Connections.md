@@ -49,7 +49,7 @@ PermitEmptyPasswords no
 PubkeyAuthentication yes
 ```
 
-## Remote Desktop (Xorg) Option 1 (Dont work i dont know why)
+## Remote Desktop (Xorg) Option 1 (Don't work)
 > Downloading xorg
 - sudo pacman -S xorg
 > Creating permission for profile
@@ -68,7 +68,7 @@ X11UseLocalhost yes
 - ssh -X user@host
 - Download a desktop and start it
 
-## Remote Desktop (Xorg) Option 2
+## Remote Desktop (Xorg, Low Performance, Easy) Option 2
 > Downloading dependencies
 - sudo pacman -S lsof pwgen sshfs inetutils xorg-fonts-misc perl-dbd-sqlite perl-capture-tiny perl-config-simple perl-file-basedir perl-file-which perl-switch perl-try-tiny
 - auracle clone nxagent
@@ -85,7 +85,7 @@ X11UseLocalhost yes
 > Connecting
 - x2goclient (GUI Interface)
 
-## Remote Desktop (Xorg/Wayland) Option 3
+## Remote Desktop (Xorg/Wayland, Old, Unsuported) Option 3
 - sudo pacman -S virtualgl
 - auracle clone turbovnc
 - sudo vim /usr/bin/xstartup.turbovnc
@@ -102,7 +102,7 @@ exec startplasma-x11/startxfce4/startyourdesktop
 - Everytime you open a application with gpu you need to use this command
 - /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
 
-## Remote Desktop (Xorg/Wayland) Option 4
+## Remote Desktop (Xorg/Wayland, Best, High Performance) Option 4
 - sudo pacman -S virtualgl tigervnc
 > Set up password for remote connection
 - vncpasswd
@@ -156,3 +156,5 @@ x0vncserver -rfbauth ~/.vnc/passwd &
 
 > At this point the server is ready to receive connection use the tigervnc-viewer
 - sudo systemctl start vncserver@:1.service
+
+- Observations: use this with a different user than you normally use in your computer, the user to be in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
