@@ -146,7 +146,7 @@ session=vglrun startplasma-x11/startxfce4/startyourdesktop
 geometry=1920x1080
 localhost
 alwaysshared
-rfbport = 3020
+#rfbport = 3020
 ```
 
 > press 1, and no to groups and yes to disable XTEST
