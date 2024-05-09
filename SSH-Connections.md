@@ -54,15 +54,14 @@ PubkeyAuthentication yes
 
 # Port forwarding with ssh security
 You can forward a port by tunnelling in the ssh
-> -p = the ports for the ssh connection
-
-> -T = disables pseudo-tty allocation
-
-> -N = disables the interactive prompt
-
-> -D = specifies the local port on which to listen on
-
-- ssh -p 25 -T -N -D 5900 admin@127.0.0.1
+- ssh -p P1 -L P2:IP1:P3-N user@IP2
+- P1 = the ports for acessing ssh
+- P2 = the ports for redirect in ``YOUR`` machine
+- P3 = the ports for access in ``SERVER``
+- IP1 = ``YOUR`` machine address
+- IP2 = ``SERVER`` address
+- ssh -p 22 -L 6200:localhost:5900 -N admin@123.123.12.12
+- > If i try to connect into localhost:6200 i will receive the message from the server listening in 123.123.12.12:5900
 
 If everthing works no messages will prompt, the port will be forwarded and now you can access freely what you want
 
