@@ -53,6 +53,14 @@ PubkeyAuthentication yes
 ```
 
 # Port forwarding with ssh security
+- sudo vim /etc/ssh/sshd_config
+
+``Check if this 3 options is marked as yes``
+```
+PermitTunnel yes
+GatewayPorts yes
+AllowTcpForwarding yes
+```
 You can forward a port by tunnelling in the ssh
 - ssh -p P1 -L P2:IP1:P3-N user@IP2
 - P1 = the ports for acessing ssh
