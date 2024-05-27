@@ -22,4 +22,4 @@ If you are using the system you are cloning to actually clone consider cloning t
 - sudo partclone.ext4 -c -s /dev/sda3 -o /backup/home.img
 
 > Safelly umount the usb or disk
-- umount /backup
+- sudo umount /backup
