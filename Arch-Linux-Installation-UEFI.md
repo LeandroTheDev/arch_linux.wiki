@@ -209,6 +209,7 @@ do
     /usr/bin/setleds -D +num < "$tty";
 done
 ```
+- chmod +x /usr/local/bin/numlock
 
 - sudo vim /etc/systemd/system/numlock.service
 
