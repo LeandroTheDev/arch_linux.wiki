@@ -13,4 +13,5 @@
 urxvt &
 exec xmonad && 
 ```
+- > Bobo recomendation, instead of just opening the terminal consider opening with neofetch to be more beutiful: ``urxvt -e sh -c 'neofetch; exec bash' &``
 - startx
