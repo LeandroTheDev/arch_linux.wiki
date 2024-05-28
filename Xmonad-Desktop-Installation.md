@@ -9,5 +9,8 @@
 - sudo vim ~/.xinitrc
 
 ``Remove lasts lines and add``
-```exec xmonad```
+```
+urxvt &
+exec xmonad && 
+```
 - startx
