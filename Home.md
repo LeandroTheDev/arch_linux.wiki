@@ -12,6 +12,8 @@
 
 [XFCE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/XFCE-Desktop)
 
+[Xmonad Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Xmonad-Desktop-Installation)
+
 [Display Manager Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
 
 [SSH Configuration & Installation](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
