@@ -127,7 +127,7 @@ exec startplasma-x11/startxfce4/startyourdesktop
 - /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
 
 ## Remote Desktop (Xorg/Wayland, Best, High Performance) Option 4
-Observations: use this with a different user than you normally use in your computer, the user to be in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
+Observations: use this with a different user than you normally use in your computer, the user in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
 
 - sudo pacman -S virtualgl tigervnc
 > Set up password for remote connection
