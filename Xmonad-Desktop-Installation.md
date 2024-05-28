@@ -3,7 +3,7 @@
 > Also download the terminal
 - sudo pacman -S rxvt-unicode
 
-# Starting kde with startx command (Xorg)
+# Starting xmonad with startx command (Xorg)
 - sudo pacman -S xorg-xinit
 - sudo cp /etc/X11/xinit/xinitrc ~/.xinitrc
 - sudo vim ~/.xinitrc
