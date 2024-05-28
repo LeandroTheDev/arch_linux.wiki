@@ -3,7 +3,7 @@
 > Also download the terminal
 - sudo pacman -S rxvt-unicode
 
-# Starting xmonad with startx command (Xorg)
+# Starting xmonad with startx command
 - sudo pacman -S xorg xorg-xinit
 - sudo cp /etc/X11/xinit/xinitrc ~/.xinitrc
 - sudo vim ~/.xinitrc
