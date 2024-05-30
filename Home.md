@@ -14,6 +14,8 @@
 
 [Xmonad Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Xmonad-Desktop-Installation)
 
+[LXQT Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/LXQT-Desktop-Installation)
+
 [Display Manager Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Display-Managers)
 
 [SSH Configuration & Installation](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
