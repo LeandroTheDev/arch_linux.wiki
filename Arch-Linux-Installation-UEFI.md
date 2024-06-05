@@ -111,6 +111,7 @@
 
 > Edit visudo to grant previleges to users
 - visudo
+> - export EDITOR=nano
 
 ``Remove the #``
 ```
