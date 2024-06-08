@@ -290,6 +290,8 @@ GRUB_CMDLINE_LINUX="loglevel=2 nowatchdog"
 ```
 DefaultTimeoutStopSec=1s
 ```
+> Reload daemon after changing system.conf
+- sudo systemctl daemon-reload
 > Get Windows in Grub
 - sudo vim /etc/default/grub
 
