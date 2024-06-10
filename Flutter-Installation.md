@@ -9,3 +9,6 @@
 ```
 export PATH="$HOME/path/to/extracted/bin:$PATH"
 ```
+
+> Building for linux
+- sudo pacman -S cmake ninja clang
