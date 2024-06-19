@@ -15,7 +15,7 @@ Reference: [PrivateGPT4Linux](https://github.com/MichaelSebero/PrivateGPT4Linux)
 
 > Installing PrivateGPT dependencies
 - poetry install --extras "ui llms-ollama embeddings-ollama vector-stores-qdrant"
-- sudo pacman -S python-tensorflow
+- sudo pacman -S python-tensorflow icu
 
 > Running
 - PGPT_PROFILES=ollama make run
