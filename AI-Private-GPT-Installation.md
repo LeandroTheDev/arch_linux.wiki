@@ -1,4 +1,3 @@
-# Downloading
 Reference: [PrivateGPT4Linux](https://github.com/MichaelSebero/PrivateGPT4Linux)
 
 > Use git to download the PrivateGPT
