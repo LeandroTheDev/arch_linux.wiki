@@ -34,6 +34,8 @@
 
 [Disk Cloning](https://github.com/LeandroTheDev/arch_linux/wiki/Disk-Cloning)
 
+[AI Private GPT Installation](https://github.com/LeandroTheDev/arch_linux/wiki/AI-Private-GPT-Installation)
+
 # Configurations
 
 [Wine Prefixes Configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
