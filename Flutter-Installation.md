@@ -8,7 +8,9 @@
 ``Add``
 ```
 export PATH="$HOME/path/to/extracted/bin:$PATH"
+export CHROME_EXECUTABLE=/usr/bin/chromium
 ```
+- > Chrome users: export CHROME_EXECUTABLE=/usr/bin/google-chrome-stable
 
 > Building for linux
 - sudo pacman -S cmake ninja clang
