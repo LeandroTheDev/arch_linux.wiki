@@ -14,3 +14,6 @@ export CHROME_EXECUTABLE=/usr/bin/chromium
 
 > Building for linux
 - sudo pacman -S cmake ninja clang
+
+> Fixing the goddamn dart length
+- VSCODE: preferences -> settings -> ``dart.lineLength``
