@@ -92,41 +92,7 @@ X11UseLocalhost yes
 - ssh -X user@host
 - Download a desktop and start it
 
-## Remote Desktop (Xorg, Low Performance, Easy) Option 2
-> Downloading dependencies
-- sudo pacman -S lsof pwgen sshfs inetutils xorg-fonts-misc perl-dbd-sqlite perl-capture-tiny perl-config-simple perl-file-basedir perl-file-which perl-switch perl-try-tiny
-- auracle clone nxagent
-> Downloading the server
-- auracle clone x2goserver
-> Creating database for the server
-- sudo x2godbadmin --createdb
-> Check if fuse module kernel is on
-- lsmod | grep fuse 
-> Start server
-- systemctl start/enable x2goserver.service
-> Client
-- auracle clone x2goclient
-> Connecting
-- x2goclient (GUI Interface)
-
-## Remote Desktop (Xorg/Wayland, Old, Unsuported) Option 3
-- sudo pacman -S virtualgl
-- auracle clone turbovnc
-- sudo vim /usr/bin/xstartup.turbovnc
-
-``Add to final``
-```
-exec startplasma-x11/startxfce4/startyourdesktop
-```
-- vncserver -rfbport 2456 <- server ports
-- > Consider adding it to [boot loader](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content#run-program-after-boot) to open the server everytime you boot the system
-- > Forwarding ports needs to forward the servers ports and + display number for example in a server with display 1 and ports 2456 forward: 2456/2457
-- > You can view the log file in vim /home/user/.vnc/``computer_name``:``1``.log
-- Connect to it using the turbovnc-viewer
-- Everytime you open a application with gpu you need to use this command
-- /opt/VirtualGL/bin/vglrun [vglrun options] myapplication {arguments}
-
-## Remote Desktop (Xorg/Wayland, Best, High Performance) Option 4
+## Remote Desktop (Xorg/Wayland) Option 2
 Observations: use this with a different user than you normally use in your computer, the user in the remote share will cannot use the gpu locally, so no display for sessions, only for remote connections.
 
 - sudo pacman -S virtualgl tigervnc
