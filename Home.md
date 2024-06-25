@@ -36,7 +36,7 @@
 
 [AI Private GPT Installation](https://github.com/LeandroTheDev/arch_linux/wiki/AI-Private-GPT-Installation)
 
-[IA Ollama Installation(https://github.com/LeandroTheDev/arch_linux/wiki/IA-Ollama-Installation)
+[IA Ollama Installation](https://github.com/LeandroTheDev/arch_linux/wiki/IA-Ollama-Installation)
 
 # Configurations
 
