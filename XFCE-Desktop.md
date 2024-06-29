@@ -26,6 +26,9 @@
 - tumbler
 - ffmpegthumbnailer
 
+### XFCE Plugin
+- xfce4-docklike-plugin ``auracle``
+
 # Themes
 ### Qt fix
 - vim ~/.config/Trolltech.conf
