@@ -4,8 +4,16 @@
 
 # Drivers
 ### Sound Drivers
+- ``Pipewire``
+- pipewire
+- pipewire-jack
+- pipewire-pulse
+- pipewire-alsa
+- lib32-pipewire-jack
+- Pulseaudio
 - libcanberra
-- pulseaudio
+
+- ``pulseaudio``
 - pulseaudio-alsa
 - pulseaudio-bluetooth
 - pulseaudio-equalizer
