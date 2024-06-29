@@ -22,6 +22,7 @@
 - pulseaudio-lirc
 - pulseaudio-zeroconf
 - xfce4-pulseaudio-plugin
+- pavucontrol
 
 ### XFCE Drivers
 - xfce4-screenshooter
