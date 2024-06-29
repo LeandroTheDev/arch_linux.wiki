@@ -26,9 +26,6 @@
 - tumbler
 - ffmpegthumbnailer
 
-### XFCE Plugin
-- xfce4-docklike-plugin ``auracle``
-
 # Themes
 ### Qt fix
 - vim ~/.config/Trolltech.conf
@@ -43,6 +40,9 @@ style=GTK+
 ```
 QT_QPA_PLATFORMTHEME=gtk2
 ```
+
+### XFCE Plugin
+- xfce4-docklike-plugin ``auracle``
 
 ### Interface
 - [MarkSparrow-Xfwm4](https://www.xfce-look.org/p/2030057)
