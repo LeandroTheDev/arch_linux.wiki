@@ -5,6 +5,9 @@
 # Drivers
 ### Sound Drivers
 - ``Pipewire``
+- libcanberra
+- xfce4-pulseaudio-plugin
+- pavucontrol
 - pipewire
 - pipewire-jack
 - pipewire-pulse
