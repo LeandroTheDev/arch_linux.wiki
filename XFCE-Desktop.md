@@ -10,10 +10,11 @@
 - pipewire-pulse
 - pipewire-alsa
 - lib32-pipewire-jack
-- Pulseaudio
-- libcanberra
 
-- ``pulseaudio``
+
+- ``Pulseaudio``
+- libcanberra
+- pulseaudio
 - pulseaudio-alsa
 - pulseaudio-bluetooth
 - pulseaudio-equalizer
