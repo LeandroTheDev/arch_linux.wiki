@@ -38,3 +38,5 @@
 ### Utils
 > Auracle
 - git clone https://aur.archlinux.org/auracle-git.git
+> Spotify Adblocked
+- spotx-linux ``auracle``
