@@ -6,7 +6,7 @@
 
 ## Minecraft Unofficial
 - [SKLauncher](https://skmedix.pl/downloads)
-- [jre17-openjdk](https://archlinux.org/packages/?name=jre17-openjdk)
+- [jre-openjdk](https://archlinux.org/packages/?name=jre-openjdk)
 > Create a bash script
 ````
 #!/bin/sh
