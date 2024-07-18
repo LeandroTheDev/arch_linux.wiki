@@ -6,6 +6,8 @@
 
 [Arch Linux Installation LEGACY](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
+[NVIDIA Proprietary Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation)
+
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
