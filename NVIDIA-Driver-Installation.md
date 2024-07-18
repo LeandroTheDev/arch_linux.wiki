@@ -35,6 +35,17 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 - sudo chmod +x NVIDIA...
 - sudo ./NVIDIA...
 
+### Refreshing configurations
 - sudo mkinitcpio -p linux
 - sudo update-grub
 - reboot
+
+### Checking if everthing is ok
+- lspci -k | grep -A 2 -E "(VGA|3D)
+
+``Should be like that``
+```
+VGA compatible controller: NVIDIA Corporation GA106 [Geforce RTX 3050] (rev a1)
+        Subsystem: NVIDIA Corporation Device 163d
+        Kernel driver in use: nvidia
+```
