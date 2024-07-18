@@ -258,24 +258,6 @@ WantedBy=multi-user.target
 #Include = /etc/pacman blablablabla
 ```
 
-# Drivers
-> For Intel Users
-- sudo pacman -Sy xf86-video-intel mesa lib32-mesa
-> For Nvidia Users
-- ``linux = nvidia, linux-zen = nvidia-dkms``
-- sudo pacman -Sy ``nvidia/nvidia-dkms`` nvidia-utils lib32-nvidia-utils
-- Download the [Nvidia](https://www.nvidia.com/Download/index.aspx?lang=en) Driver
-- sudo pacman -S linux-headers
-- ``Download too if you using linux-zen``
-- sudo pacman -S linux-zen-headers
-- sudo vim /etc/modprobe.d/nouveau.conf
-> Add
-- blacklist nouveau
-- sudo mkinitcpio -p linux
-- reboot
-- chmod +x NVIDIA-DRIVER...
-- sudo ./NVIDIA-DRIVER...
-
 > Arch logs when entering
 - sudo vim /etc/default/grub
 
