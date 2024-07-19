@@ -20,6 +20,8 @@
 - curl ipinfo.io/ip
 
 # Pacman
+> Show a list of installed packages with that name
+- pacman -Qs
 > Show a list of non official packages
 - sudo pacman -Qm 
 > Reinstall all the packages of main repository
@@ -28,9 +30,9 @@
 - sudo pacman -Qtdq | sudo pacman -Rns -
 > Clear Cache
 - sudo pacman -Scc
-> Force remove package
-- sudo pacman -Rdd
-> Remove package with configs/dependencies
+> Force remove package, without crying about dependencies
+- sudo pacman -Rdds
+> Remove package with configs and dependencies
 - sudo pacman -Rns
 
 > Force Installing
