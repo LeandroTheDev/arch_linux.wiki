@@ -8,6 +8,8 @@
 
 [NVIDIA Proprietary Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation)
 
+[Nouveau Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Nouveau-Drivers-Installation)
+
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
