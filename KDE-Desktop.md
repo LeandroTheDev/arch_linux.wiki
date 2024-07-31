@@ -2,7 +2,7 @@
 > Desktop
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
-- sudo pacman -S plasma-workspace egl-wayland xorg xorg-xwayland libxcb
+- Highly recommend to use [hybrid graphics](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation) if your system supports it, because nvidia is very mess with wayland
 > Wayland drm mode for nvidia users
 - sudo vim /etc/default/grub
 
