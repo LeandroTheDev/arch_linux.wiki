@@ -10,6 +10,8 @@
 
 [Nouveau Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Nouveau-Drivers-Installation)
 
+[NVIDIA Hybrid GPUs](https://github.com/LeandroTheDev/arch_linux/wiki/Nvidia-Hybrid-GPUs)
+
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
