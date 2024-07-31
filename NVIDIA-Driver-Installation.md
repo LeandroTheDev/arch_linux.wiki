@@ -41,7 +41,7 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 - reboot
 
 ### Checking if everthing is ok
-- lspci -k | grep -A 2 -E "(VGA|3D)
+- lspci -k | grep -A 2 -E "(VGA|3D)"
 
 ``Should be like that``
 ```
