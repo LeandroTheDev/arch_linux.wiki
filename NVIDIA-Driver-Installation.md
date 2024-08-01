@@ -50,3 +50,10 @@ VGA compatible controller: NVIDIA Corporation GA106 [Geforce RTX 3050] (rev a1)
         Subsystem: NVIDIA Corporation Device 163d
         Kernel driver in use: nvidia
 ```
+
+# Controlling
+### [Hybrid GPUs with Nvidia](https://github.com/LeandroTheDev/arch_linux/wiki/Nvidia-Hybrid-GPUs)
+
+### Controlling voltage
+- nvidia-smi -pl 160.30
+- > Limiting the nvidia gpu voltage to 160.30W
