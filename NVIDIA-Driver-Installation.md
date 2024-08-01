@@ -10,6 +10,7 @@
 blacklist nouveau
 options nouveau modeset=0
 ```
+# Experimental use with official nvidia site
 
 ### Enabling early load on nvidia
 - sudo vim /etc/mkinitcpio.conf
