@@ -59,4 +59,5 @@ VGA compatible controller: NVIDIA Corporation GA106 [Geforce RTX 3050] (rev a1)
 - > Limiting the nvidia gpu voltage to 160.30W
 
 - nvidia-smi -q
+- nvidia-settings -q GPUPowerSource -t ``Need to test``
 - > Show current voltage used by the GPUs
