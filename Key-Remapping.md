@@ -46,7 +46,7 @@ xkb_symbols "abnt2" {
 };
 ```
 
-### Latin keyboard referece
+### Latin keyboard reference
 AE01-AE10
 
 ![image](https://github.com/user-attachments/assets/623afb1b-a8c5-45a3-a569-07adeee1bb05)
