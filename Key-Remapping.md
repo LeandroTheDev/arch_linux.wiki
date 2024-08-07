@@ -16,6 +16,7 @@ xkb_symbols "abnt2" {
     key <AE06> { [            6, dead_diaeresis,       notsign,       diaeresis ] };
     key <AE12> { [        equal,           plus,       section,     dead_ogonek ] };
 
+    // Overwriting QWE
     key <AD01> { [            q,              Q,         slash,           slash ] };
     key <AD02> { [            w,              W,      question,        question ] };
     key <AD03> { [            e,              E,        degree,          degree ] };
@@ -24,17 +25,19 @@ xkb_symbols "abnt2" {
     key <AD12> { [  bracketleft,      braceleft,   ordfeminine,     dead_macron ] };
     key <BKSL> { [ bracketright,     braceright,     masculine,       masculine ] };
 
+    // Overwriting ASD
     key <AC10> { [     ccedilla,       Ccedilla,    dead_acute,dead_doubleacute ] };
     key <AC11> { [   dead_tilde,dead_circumflex,    asciitilde,     asciicircum ] };
     key <AC01> { [ a, A, backslash, backslash ] };
     key <AC02> { [ s, S, bar, bar ] };
 
+    // Overwriting ZXC
     key <LSGT> { [    backslash,            bar,    dead_caron,      dead_breve ] };
     key <AB03> { [            c,              C,     copyright,       copyright ] };
     key <AB07> { [            m,              M,            mu,              mu ] };
     key <AB10> { [    semicolon,          colon, dead_belowdot,   dead_abovedot ] };
 
-    // The ABNT-2 keyboard has this special key:
+    // Additional key from the right side of the left shift
     key <AB11> { [        slash,       question,        degree,    questiondown ] };
 
     include "kpdl(comma)"
