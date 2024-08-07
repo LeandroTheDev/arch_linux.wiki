@@ -1,6 +1,6 @@
 ### Downloading
 > For lib32 you need to set the multilib
-- sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils linux-headers
+- sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils libva-nvidia-driver linux-headers
 
 ### Disabling Nouveau open source drivers
 - sudo vim /etc/modprobe.d/nouveau.conf
