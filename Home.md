@@ -44,13 +44,6 @@
 
 [IA Ollama Installation](https://github.com/LeandroTheDev/arch_linux/wiki/IA-Ollama-Installation)
 
-# Configurations
-
-[Wine Prefixes Configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Wine-Prefixes)
-
-# Drivers
-[TP LINK tl wn821n v6 Driver Installation](https://github.com/LeandroTheDev/arch_linux/wiki/TP-LINK-tl-wn821n-v6-Driver-Installation)
-
 # Utils
 
 [Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
