@@ -34,7 +34,7 @@
 ```
 exec desktop-manager
 ```
-- > Automatic login
+### Automatic login
 - sudo mkdir /etc/systemd/system/getty@tty1.service.d
 - sudo vim /etc/systemd/system/getty@tty1.service.d/autologin.conf
 - > Add, remember to change username
