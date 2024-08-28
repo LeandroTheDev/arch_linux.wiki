@@ -83,6 +83,9 @@ exec startplasma-x11
 ```
 - startx
 
+### Locked when loggin in
+- Add this command to the startup commands: ``loginctl lock-session``
+
 ###
 
 ### Disable KWallet
