@@ -16,6 +16,46 @@ AddressFamily
 ListenAddress
 ```
 
+### My honest configuration for using ssh with RSA plus port fowarding
+```
+Include /etc/ssh/sshd_config.d/*.conf
+
+Port 2920
+AddressFamily any
+ListenAddress 0.0.0.0
+ListenAddress ::
+
+HostKey /etc/ssh/ssh_host_rsa_key
+LogLevel INFO
+
+LoginGraceTime 2m
+PermitRootLogin no
+StrictModes yes
+MaxAuthTries 2
+MaxSessions 10
+
+PubkeyAuthentication yes
+AuthorizedKeysFile	.ssh/authorized_keys
+HostbasedAuthentication no
+IgnoreUserKnownHosts yes
+IgnoreRhosts yes
+
+PasswordAuthentication no
+PermitEmptyPasswords no
+
+AllowAgentForwarding yes
+AllowTcpForwarding yes
+GatewayPorts yes
+X11Forwarding yes
+PermitTTY yes
+PrintLastLog yes
+TCPKeepAlive yes
+PermitUserEnvironment yes
+PermitTunnel yes
+
+Subsystem	sftp	/usr/lib/ssh/sftp-server
+```
+
 
 ![image](https://user-images.githubusercontent.com/106118473/209449004-ff9bd5a3-0080-43fe-8c53-f904212838f5.png)
 
