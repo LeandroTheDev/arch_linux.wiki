@@ -36,7 +36,7 @@
 - sudo pacman -Rns
 
 > Force Installing
-- sudo pacman -S package --overwrite \*
+- ``sudo pacman -S package --overwrite \*``
 
 > Updating system
 - sudo pacman -Syu --ignore=nvidia,nvidia-utils,lib32-nvidia-utils
