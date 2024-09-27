@@ -3,7 +3,7 @@
 - sudo pacman -S plasma-desktop konsole dolphin
 > Wayland support
 - Highly recommend to use [hybrid graphics](https://github.com/LeandroTheDev/arch_linux/wiki/Nvidia-Hybrid-GPUs) if your system supports it, because nvidia is very mess with wayland
-> Wayland drm mode for nvidia users
+> Wayland drm mode for nvidia users (if you are using nvidia to display wayland)
 - sudo vim /etc/default/grub
 
 ``Implement``
@@ -19,7 +19,7 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 
 ### Sound Drivers
 > Choose one of:
-- ``Pipewire``
+- ``Pipewire [Recommended by BoboDev]``
 - pipewire
 - pipewire-jack
 - pipewire-pulse
@@ -31,7 +31,7 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 - lib32-jack2
 - a2jmidid
 
-- ``Pulseaudio [Recommended by BoboDev]``
+- ``Pulseaudio``
 - pulseaudio-alsa
 - pulseaudio-bluetooth
 - pulseaudio-equalizer
