@@ -30,6 +30,7 @@
 - microsoft-edge-stable-bin ``auracle``
 - thorium-browser-bin ``auracle``
 - firedragon ``auracle`` ``Recomended by BoboDev``
+- google-chrome ``auracle`` ``I use but i not recommend xd``
 
 ### System Monitor
 - plasma-systemmonitor
