@@ -51,7 +51,7 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 - > If you are using the bluetooth
 - plasma-nm
 - plasma-vault
-- qt5-webview
+- qt6-webview
 - vulkan-tools
 - noto-fonts-emoji
 
