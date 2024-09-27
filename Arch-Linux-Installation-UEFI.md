@@ -264,6 +264,9 @@ WantedBy=multi-user.target
 ``Implement``
 ```
 GRUB_CMDLINE_LINUX="loglevel=2 nowatchdog"
+
+# Remove the hashtag
+GRUB_DISABLE_OS_PROBER=false
 ```
 > Disable Stop Job
 - sudo vim /etc/systemd/system.conf
@@ -276,11 +279,6 @@ DefaultTimeoutStopSec=1s
 - sudo systemctl daemon-reload
 > Get Windows in Grub
 - sudo vim /etc/default/grub
-
-``Change``
-```
-GRUB_DISABLE_OS_PROBER=false
-```
 
 > Freezes and Improvements Workaround
 
