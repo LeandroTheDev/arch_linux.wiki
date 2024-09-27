@@ -61,8 +61,7 @@ GRUB_CMDLINE_LINUX="nvidia_drm.modeset=1"
 ### Reduce shuttering in audio
 - renice -n -15 -p $(pgrep pipewire)
 
-### Auto Login
-> Recomended to do this with sddm
+### Auto Login [SDDM]
 - sudo vim /etc/sddm.conf.d/autologin.conf
 - ``Add``
 ```
@@ -71,6 +70,17 @@ User=john
 Session=plasma
 ```
 > You also can find sessions in /usr/share/xsessions/ for ``Xorg`` or /usr/share/wayland-sessions/ for ``Wayland``
+
+### Auto Login [Terminal]
+- sudo mkdir /etc/systemd/system/getty@tty1.service.d
+- sudo vim /etc/systemd/system/getty@tty1.service.d/autologin.conf
+
+``Add``
+```
+[Service]
+ExecStart=
+ExecStart=-/sbin/agetty -o '-p -f -- \\u' --noclear --autologin YOURUSERNAMEHERE %I $TERM
+```
 
 ### Starting kde with startx command (Xorg)
 - sudo pacman -S xorg-xinit
@@ -85,6 +95,17 @@ exec startplasma-x11
 
 ### Locked when loggin in
 - Add this command to the startup commands: ``loginctl lock-session``
+
+### Starting kde when logging in (Wayland)
+- vim ~/.bashrc
+
+``Insert``
+```
+# Start kde when logging in tty1
+if [[ $(tty) == /dev/tty1 ]]; then
+    startplasma-wayland
+fi
+```
 
 ###
 
