@@ -24,6 +24,7 @@
 - zip
 - unzip
 - p7zip
+- unrar
 
 ### Internet Explorer
 - microsoft-edge-stable-bin ``auracle``
