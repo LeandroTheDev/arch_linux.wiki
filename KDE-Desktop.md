@@ -128,3 +128,32 @@ Enabled=false
 - Add empty password to kwallet
 - ``Changing password``
 - KWalletManager
+
+### Integrated Wallpaper Engine
+You need to have wallpaper engine installed in your steam to this work
+
+> Download C compilers
+- sudo pacman -S cmake extra-cmake-modules
+> Compiling wallpaper engine libraries
+- git clone https://github.com/catsout/wallpaper-engine-kde-plugin.git
+- cd wallpaper-engine-kde-plugin
+- git submodule update --init --force --recursive
+- cmake -B build -S . -GNinja -DUSE_PLASMAPKG=ON
+- cmake --build build
+- sudo cmake --install build
+- cmake --build build --target install_pkg
+> KDE dependencies
+- sudo pacman -S qt6-webchannel qt6-webengine gstreamer-vaapi gst-plugin-pipewire gst-plugins-bad-libs gst-plugins-good gst-plugins-ugly mpv python-websockets
+> Installing the Plugin
+- Go to wallpaper sections and click get new plugins
+
+![image](https://github.com/user-attachments/assets/038300f1-21e6-4d5f-bcf9-dec97334ec88)
+
+- Find for ``Wallpaper Engine``
+
+![image](https://github.com/user-attachments/assets/d8bee716-e55c-4c50-9837-a185ca7702dd)
+
+- Install it and reboot
+- Go to wallpaper again and select 
+
+![image](https://github.com/user-attachments/assets/b98b94b6-d409-4824-9ca1-8a5557c02bed)
