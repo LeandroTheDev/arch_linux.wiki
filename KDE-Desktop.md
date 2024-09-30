@@ -168,4 +168,4 @@ You need to have wallpaper engine installed in your steam to this work
 - cmake --build . -j
 - sudo make install
 - sh ../tools/load.sh
-- Go to System Settings -> Desktop Effects 
+- Go to System Settings -> Desktop Effects -> Rounded Corners
