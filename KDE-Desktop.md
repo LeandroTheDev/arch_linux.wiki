@@ -157,3 +157,15 @@ You need to have wallpaper engine installed in your steam to this work
 - Go to wallpaper again and select 
 
 ![image](https://github.com/user-attachments/assets/b98b94b6-d409-4824-9ca1-8a5557c02bed)
+
+# Beutiful
+### Rounded Corners
+- git clone https://github.com/matinlotfali/KDE-Rounded-Corners
+- cd KDE-Rounded-Corners
+- mkdir build
+- cd build
+- cmake ..
+- cmake --build . -j
+- sudo make install
+- sh ../tools/load.sh
+- Go to System Settings -> Desktop Effects 
