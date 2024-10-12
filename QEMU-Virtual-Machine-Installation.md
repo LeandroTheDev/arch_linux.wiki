@@ -37,7 +37,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="amd/intel_iommu=on vfio-pci.ids=graphicsId,audioId"
 - sudo vim /etc/modprobe.d/vfio.conf
 ```
 options vfio-pci ids=graphicsId,audioId
-#This is not necessary but if you having problems try this, i dont know what this does
+#This is not necessary but if you having problems try this, i dont know what this does but maybe your games outside the VM stop working
 softdep nvidia pre: vfio-pci
 ```
 > Rebuilt init
