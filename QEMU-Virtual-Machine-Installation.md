@@ -1,6 +1,5 @@
 # Downloading
-- sudo pacman -S qemu-full virt-manager virt-viewer dnsmasq vde2 bridge-utils openbsd-netcat
-- sudo pacman -S ebtables iptables
+- sudo pacman -S qemu-full virt-manager virt-viewer dnsmasq vde2 bridge-utils openbsd-netcat ebtables iptables
 > Confirm overwrite
 - sudo pacman -S libguestfs
 # Enabling
