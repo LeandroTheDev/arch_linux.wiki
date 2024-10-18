@@ -14,6 +14,8 @@
 
 [MariaDB Installation](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation)
 
+[Microsoft SQL Server installation](https://github.com/LeandroTheDev/arch_linux/wiki/Microsoft-SQL-Server-Installation)
+
 [KDE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/KDE-Desktop)
 
 [XFCE Desktop Installation](https://github.com/LeandroTheDev/arch_linux/wiki/XFCE-Desktop)
