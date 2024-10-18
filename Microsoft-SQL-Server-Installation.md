@@ -23,3 +23,31 @@ tcpport=3308
 ### Using
 - auracle clone msodbcsql
 - sqlcmd -S localhost,3308 -U sa -P 'passwordyousetpreviously' -C
+
+### Creating database
+```
+CREATE DATABASE MYDATABASE;
+GO
+```
+
+### View all databases
+```
+SELECT name FROM sys.databases;
+GO
+```
+
+### Creating user
+```
+CREATE LOGIN username 
+WITH PASSWORD = 'secretpassword';
+GO
+
+USE MYDATABASE;
+GO
+
+CREATE USER username FOR LOGIN username;
+GO
+
+EXEC sp_addrolemember 'db_owner', 'username';
+GO
+```
