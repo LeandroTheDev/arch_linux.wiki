@@ -4,7 +4,9 @@
 
 [Arch Linux Installation UEFI ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI-ext4)
 
-[Arch Linux Installation LEGACY](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
+[Arch Linux Installation UEFI btrfs](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI-ext4)
+
+[Arch Linux Installation LEGACY ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
 [NVIDIA Proprietary Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation)
 
