@@ -4,7 +4,7 @@
 
 [Arch Linux Installation UEFI ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI-ext4)
 
-[Arch Linux Installation UEFI btrfs](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI-ext4)
+[Arch Linux Installation UEFI btrfs](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-btrfs-ext4)
 
 [Arch Linux Installation LEGACY ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
