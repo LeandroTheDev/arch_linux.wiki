@@ -108,9 +108,6 @@
 127.0.1.1	  machinename.localdomain	machinename
 ```
 
-> Mount the home directory, if you are using the home partition
-- mount /dev/sd?? /home
-
 > Change root password
 - passwd
 > Create user
@@ -163,8 +160,12 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 
 # Creating a snapshot from your system for recovery
 - > I recommend creating a snapshot in the fresh install so you can go back to it later if you want to reinstall the system without doing everthing again
-- sudo snapper create-config /@
-- sudo snapper -c @ create -d "Fresh Install"
+- sudo snapper create-config /
+- sudo snapper -c root create -d "Fresh Install"
+> View snapshots
+- sudo snapper -c root list
+> Update grub with the latest snapshot
+- sudo update-grub
 
 # Configuring Arch Linux
 > Permanent loadkeys for terminal
