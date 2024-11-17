@@ -120,12 +120,9 @@
 > Give access to user
 - usermod -aG wheel username
 
-> Download sudo for root actions
-- pacman -S sudo
-
 > Edit visudo to grant previleges to users
 - visudo
-> - export EDITOR=nano
+> - export EDITOR=vim
 
 ``Remove the #``
 ```
@@ -133,12 +130,11 @@
 ```
 
 > Download the grub for boot manager
-- pacman -S grub efibootmgr dosfstools os-prober mtools ntfs-3g
+- pacman -S btrfs-progs grub grub-btrfs efibootmgr dosfstools os-prober mtools ntfs-3g snapper
 - mkdir /boot/EFI
 - mount /dev/sd?1 /boot/EFI
 > Installing
 - grub-install --target=x86_64-efi --bootloader-id=grub_uefi --recheck
-- cp /usr/share/locale/en\@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
 - grub-mkconfig -o /boot/grub/grub.cfg
 
 > Script for updating grub
@@ -150,13 +146,12 @@
 set -e
 exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 ```
-> Run script
-- grub-install /dev/sd?
 
 > Update settings
 - chown root:root /usr/sbin/update-grub
 - chmod 755 /usr/sbin/update-grub
 - update-grub
+- > Not necessary because you already updated the grub before, buuuut... why not?
 
 > Install a network manager to use internet
 - pacman -S networkmanager
@@ -165,6 +160,9 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 > Finishing installing
 - exit umount -R /mnt
 - reboot
+
+# Creating a snapshot from your system for recovery
+- sudo snapper create-config /@
 
 # Configuring Arch Linux
 > Permanent loadkeys for terminal
