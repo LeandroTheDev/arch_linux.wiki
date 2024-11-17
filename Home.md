@@ -2,7 +2,7 @@
 
 # Installations
 
-[Arch Linux Installation UEFI ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI)
+[Arch Linux Installation UEFI ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-UEFI-ext4)
 
 [Arch Linux Installation LEGACY](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
