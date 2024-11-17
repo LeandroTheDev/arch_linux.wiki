@@ -162,7 +162,9 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 - reboot
 
 # Creating a snapshot from your system for recovery
+- > I recommend creating a snapshot in the fresh install so you can go back to it later if you want to reinstall the system without doing everthing again
 - sudo snapper create-config /@
+- sudo snapper -c @ create -d "Fresh Install"
 
 # Configuring Arch Linux
 > Permanent loadkeys for terminal
