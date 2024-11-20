@@ -31,9 +31,6 @@
 - 300M / EFI System
 > ``Alternative 1 Swap Partition``
 
-> Swap partition recommended 4GB
-- 4GB / Linux swap
-
 > Linux system
 - Default / Linux filesystem
 
@@ -49,17 +46,9 @@
 > Active the UEFI boot partition
 - mkfs.fat -F32 /dev/sd?1
 
-> ``Alternative 1 Swap Partition``
-
-> Active de swap on the partition
-- mkswap /dev/sd?2
-- swapon /dev/sd?2
-
-> Obs: if you use the Alternative 2 in Swap then probably you partition number is 2
-
 > Active linux partition, also for the home directory if exist
-- mkfs.btrfs  /dev/sd?3
-- mount /dev/sd?3 /mnt
+- mkfs.btrfs  /dev/sd?2
+- mount /dev/sd?2 /mnt
 
 > Creating the root and home modules for snapshoting
 - btrfs subvolume create /mnt/@
@@ -67,9 +56,9 @@
 - umount /mnt
 
 > Enabling zstd compression
-- mount -o compress=zstd,subvol=@ /dev/sd?3 /mnt
+- mount -o compress=zstd,subvol=@ /dev/sd?2 /mnt
 - mkdir -p /mnt/home
-- mount -o compress=zstd,subvol=@home /dev/sd?3 /mnt/home
+- mount -o compress=zstd,subvol=@home /dev/sd?2 /mnt/home
 
 > Downloading linux
 - pacman -Sy archlinux-keyring
