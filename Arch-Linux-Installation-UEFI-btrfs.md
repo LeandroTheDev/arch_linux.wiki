@@ -71,10 +71,6 @@
 - mkdir -p /mnt/home
 - mount -o compress=zstd,subvol=@home /dev/sd?3 /mnt/home
 
-> Creating the boot
-- mkdir -p /mnt/efi
-- mount /dev/sd?1 /mnt/efi
-
 > Downloading linux
 - pacman -Sy archlinux-keyring
 - pacstrap -i /mnt base-devel base ``linux or linux-zen`` linux-firmware vim
