@@ -42,3 +42,5 @@
 - git clone https://aur.archlinux.org/auracle-git.git
 > Spotify Adblocked
 - spotify-adblock ``auracle``
+> Discord but works
+- vesktop-bin ``auracle``
