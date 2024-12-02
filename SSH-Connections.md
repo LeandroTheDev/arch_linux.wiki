@@ -55,7 +55,7 @@ PermitTunnel yes
 
 Subsystem	sftp	/usr/lib/ssh/sftp-server
 ```
-
+- > Enable Login to a user only: ``AllowUsers username``
 
 ![image](https://user-images.githubusercontent.com/106118473/209449004-ff9bd5a3-0080-43fe-8c53-f904212838f5.png)
 
