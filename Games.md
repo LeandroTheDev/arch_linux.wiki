@@ -10,7 +10,7 @@
 > Create a bash script
 ````
 #!/bin/sh
-java -jar SKlauncher.jar
+java -jar SKlauncher.jar --workDir /path/to/
 ````
 
 ## League of Legends
