@@ -1,5 +1,5 @@
 # KDE Layouts
-- vim /usr/share/X11/xkb/symbols/yourkeyboard
+- sudo vim /usr/share/X11/xkb/symbols/yourkeyboard
 ```c
 xkb_symbols "abnt2" {
     // This is the base keyboard laguage from reference
