@@ -28,6 +28,8 @@ guest ok = no
 - > If exist then add the group for existing user ``sudo usermod -aG mydiskgroup myuser``
 > Add a password for the user to login in samba
 - sudo smbpasswd -a myuser
+> You can remove a user later using:
+- sudo smbpasswd -x myuser
 
 ### Configuring the folder
 > Creating the samba folder
