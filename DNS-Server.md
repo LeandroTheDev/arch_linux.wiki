@@ -1,3 +1,8 @@
+- Open the ports 53 on your internet provider: ``Only if your DNS Server is for external porpuses``
+- Download the ``BIND`` package: ``sudo pacman -S bind``
+
+- Create the zone configuration:
+- sudo vim /var/named/db.mydomain.custom
 ```
 $ORIGIN mydomain.custom.
 $TTL 2h
@@ -20,3 +25,4 @@ mail            A       127.0.0.1
 imap            CNAME   mail
 smtp            CNAME   mail
 ```
+
