@@ -1,3 +1,4 @@
+```
 $ORIGIN mydomain.custom.
 $TTL 2h
 
@@ -18,3 +19,4 @@ ns1             A       127.0.0.1
 mail            A       127.0.0.1
 imap            CNAME   mail
 smtp            CNAME   mail
+```
