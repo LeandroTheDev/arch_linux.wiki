@@ -26,3 +26,6 @@
 - > To open a full android screen
 - app launch com.android.calculator2
 - > To launch a specific application
+
+### Wifi not working
+- Restart the system
