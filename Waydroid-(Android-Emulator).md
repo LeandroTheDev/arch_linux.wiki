@@ -10,7 +10,7 @@
 
 ### Configuration
 - sudo systemctl enable waydroid-container.service --now
-- waydroid init -s GAPPS
+- sudo waydroid init
 - > Android with google playstore support
 - waydroid session start
 - waydroid prop set persist.waydroid.multi_windows true
