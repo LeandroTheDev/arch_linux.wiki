@@ -25,6 +25,7 @@
 - > To open a full android screen
 - app launch com.android.calculator2
 - > To launch a specific application
+- > You can get the application id in ``App Info`` -> Advanced
 
 ### Wifi not working
 - Restart the system
