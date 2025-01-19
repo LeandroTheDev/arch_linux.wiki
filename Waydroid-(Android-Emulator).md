@@ -35,5 +35,10 @@
 - sudo waydroid container stop
 
 ### ARM Packages compatible
-- python3 main.py install libndk 
-- python3 main.py install libhoudini
+- [script helper](https://github.com/casualsnek/waydroid_script)
+- ![image](https://github.com/user-attachments/assets/8449a227-f5d1-4a20-8739-9333aa60c337)
+- ![image](https://github.com/user-attachments/assets/029dd04c-bc07-4d3c-a152-9e3443988d57)
+- ![image](https://github.com/user-attachments/assets/0a2d0f11-44b7-4b88-8a0e-3fca5dbfc1b1)
+
+
+ 
