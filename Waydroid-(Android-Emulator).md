@@ -34,10 +34,13 @@
 - sudo waydroid container stop
 
 ### ARM Packages compatible
-- [script helper](https://github.com/casualsnek/waydroid_script)
-- ![image](https://github.com/user-attachments/assets/8449a227-f5d1-4a20-8739-9333aa60c337)
-- ![image](https://github.com/user-attachments/assets/029dd04c-bc07-4d3c-a152-9e3443988d57)
-- ![image](https://github.com/user-attachments/assets/0a2d0f11-44b7-4b88-8a0e-3fca5dbfc1b1)
+This script will help you to install dependencies to run almost all games and applications from playstore
 
+- [script helper](https://github.com/casualsnek/waydroid_script)
+- ![image](https://github.com/user-attachments/assets/64f23cb5-f8fd-47ef-869f-1e879e64af3a)
+
+### Uninstall containerr
+- sudo rm -rf /var/lib/waydroid/
+- > You need to go back to [configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-(Android-Emulator)#configuration) section
 
  
