@@ -29,3 +29,11 @@
 
 ### Wifi not working
 - Restart the system
+
+### Stop waydroid
+- sudo waydroid session stop
+- sudo waydroid container stop
+
+### ARM Packages compatible
+- python3 main.py install libndk 
+- python3 main.py install libhoudini
