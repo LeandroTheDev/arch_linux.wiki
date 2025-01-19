@@ -21,4 +21,8 @@
 - go to [android uncertified](https://www.google.com/android/uncertified)
 - place your android id there and wait a fell minutes to update
 
-- Now you can use it
+### Using
+- waydroid show-full-ui
+- > To open a full android screen
+- app launch com.android.calculator2
+- > To launch a specific application
