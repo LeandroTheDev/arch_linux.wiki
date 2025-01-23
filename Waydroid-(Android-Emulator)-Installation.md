@@ -27,6 +27,10 @@
 - > To launch a specific application
 - > You can get the application id in ``App Info`` -> Advanced
 
+### Change window size
+- waydroid prop set persist.waydroid.width 576
+- waydroid prop set persist.waydroid.height 1024
+
 ### Wifi not working
 - Restart the system
 
@@ -40,7 +44,7 @@ This script will help you to install dependencies to run almost all games and ap
 - [script helper](https://github.com/casualsnek/waydroid_script)
 - ![image](https://github.com/user-attachments/assets/64f23cb5-f8fd-47ef-869f-1e879e64af3a)
 
-### Uninstall containerr
+### Uninstall container
 - sudo rm -rf /var/lib/waydroid/
 - > You need to go back to [configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-(Android-Emulator)#configuration) section
 
