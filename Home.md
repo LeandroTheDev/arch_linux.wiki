@@ -48,6 +48,8 @@
 
 [IA Ollama Installation](https://github.com/LeandroTheDev/arch_linux/wiki/IA-Ollama-Installation)
 
+[Waydroid Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-(Android-Emulator)-Installation)
+
 # Utils
 
 [Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
