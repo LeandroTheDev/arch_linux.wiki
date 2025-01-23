@@ -46,6 +46,6 @@ This script will help you to install dependencies to run almost all games and ap
 
 ### Uninstall container
 - sudo rm -rf /var/lib/waydroid/
-- > You need to go back to [configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-(Android-Emulator)#configuration) section
+- > You need to go back to [configuration](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-%28Android-Emulator%29-Installation/_edit#configuration)#configuration) section
 
  
