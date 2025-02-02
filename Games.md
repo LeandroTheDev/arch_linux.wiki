@@ -1,3 +1,6 @@
+# DXVK launch parameters "NVIDIA"
+- __GL_SHADER_DISK_CACHE=1 __GL_SHADER_DISK_CACHE_SKIP_CLEANUP=1 DXVK_HUD=compiler mangohud gamemoderun %command%
+
 ## Wakfu/Dofus/Ankama Games
 - [ankama-launcher](https://aur.archlinux.org/pkgbase/ankama-launcher) ```auracle```
 
