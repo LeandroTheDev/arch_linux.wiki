@@ -50,6 +50,8 @@
 
 [Waydroid Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Waydroid-(Android-Emulator)-Installation)
 
+[DNS Server](https://github.com/LeandroTheDev/arch_linux/wiki/DNS-Server)
+
 # Utils
 
 [Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
@@ -59,3 +61,7 @@
 [Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
 
 [Key Remapping](https://github.com/LeandroTheDev/arch_linux/wiki/Key-Remapping)
+
+[Formatting Disk](https://github.com/LeandroTheDev/arch_linux/wiki/Formatting-Disk)
+
+[Intel CPU Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Intel-CPU-Helpful-Content)
