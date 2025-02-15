@@ -136,8 +136,6 @@
 set -e
 exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 ```
-> Run script
-- grub-install /dev/sd?
 
 > Update settings
 - chown root:root /usr/sbin/update-grub
