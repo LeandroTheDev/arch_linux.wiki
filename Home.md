@@ -52,6 +52,8 @@
 
 [DNS Server](https://github.com/LeandroTheDev/arch_linux/wiki/DNS-Server)
 
+[Flatpak Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Flatpak-Installation)
+
 # Utils
 
 [Programs](https://github.com/LeandroTheDev/arch_linux/wiki/Programs)
