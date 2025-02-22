@@ -67,3 +67,5 @@
 [Formatting Disk](https://github.com/LeandroTheDev/arch_linux/wiki/Formatting-Disk)
 
 [Intel CPU Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Intel-CPU-Helpful-Content)
+
+[Stress](https://github.com/LeandroTheDev/arch_linux/wiki/System-Stress-Test)
