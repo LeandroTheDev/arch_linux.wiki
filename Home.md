@@ -69,3 +69,5 @@
 [Intel CPU Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Intel-CPU-Helpful-Content)
 
 [System Stress Test](https://github.com/LeandroTheDev/arch_linux/wiki/System-Stress-Test)
+
+[Security and Encrpytion](https://github.com/LeandroTheDev/arch_linux/wiki/Security-and-Encrpytion)
