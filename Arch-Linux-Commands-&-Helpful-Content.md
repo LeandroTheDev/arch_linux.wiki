@@ -56,11 +56,13 @@ WantedBy=multi-user.target
 ```
 - systemctl enable myscript.service
 
-# Give folder permissions
-- chmod o=rwx *
-> Give folder owner
-- sudo chown -R Person *
-- sudo chgrp -R Person *
+# Permissions
+- > Permissions to all in currently directory
+- chmod +x+r+w -R *
+- > Default file permissioning for specific group
+- setfacl -d -m g:group_name:rw /path/to/directory
+- > Change ownership
+- chown username:usergroup /path/to/directory
 
 # Change grub order
 - sudo vim /etc/default/grub
