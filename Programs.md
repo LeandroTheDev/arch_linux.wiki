@@ -44,3 +44,5 @@
 - spotify-adblock ``auracle``
 > Discord but works
 - vesktop-bin ``auracle``
+> Movies
+- stremio ``auracle``
