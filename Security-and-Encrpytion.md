@@ -1,3 +1,23 @@
+# Genereta rsa keys
+- ssh-keygen -t rsa -b 4096
+
+# Git Deploy Keys
+> Genereta the keys
+- ssh-keygen -t rsa -b 4096
+- Copy the keys generated in /home/user/.ssh/id_rsa... to a location that you prefer
+- Go to the git website that you are hosting your repository and find for deploy keys
+- Use the id_rsa.pub contents in the website, and allow write access
+- Now go to the repository and open your terminal and type:
+```
+git remove -v
+git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
+```
+``EXAMPLE:``
+```
+git remove -v
+git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
+```
+
 # Local 2Factor
 - sudo pacman -S keepassxc
 - keepassxc
