@@ -9,7 +9,7 @@
 - Use the id_rsa.pub contents in the website, and allow write access
 - Now go to the repository and open your terminal and type:
 ```sh
-git remove -v
+git remote -v
 git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```
 ``EXAMPLE:``
