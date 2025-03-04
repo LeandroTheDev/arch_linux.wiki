@@ -8,19 +8,22 @@
 - Go to the git website that you are hosting your repository and find for deploy keys
 - Use the id_rsa.pub contents in the website, and allow write access
 - Now go to the repository and open your terminal and type:
-```
+```sh
 git remove -v
 git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```
 ``EXAMPLE:``
-```
+```sh
 git remove -v
 git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
 ```
 
 ### Custom location for deploy keys
 - move the keys generated to your desired location
-- ssh-add /path/to/desired/location/id_rsa
+```sh
+eval $(ssh-agent -s)
+ssh-add /path/to/desired/location/id_rsa
+```
 - > This needs to be called every system reset, so add it to .bashrc or whatever system you use
 
 # Local 2Factor
