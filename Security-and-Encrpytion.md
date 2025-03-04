@@ -14,7 +14,7 @@ git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```
 ``EXAMPLE:``
 ```sh
-git remove -v
+git remote -v
 git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
 ```
 
