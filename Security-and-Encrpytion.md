@@ -18,6 +18,11 @@ git remove -v
 git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
 ```
 
+### Custom location for deploy keys
+- move the keys generated to your desired location
+- ssh-add /path/to/desired/location/id_rsa
+- > This needs to be called every system reset, so add it to .bashrc or whatever system you use
+
 # Local 2Factor
 - sudo pacman -S keepassxc
 - keepassxc
