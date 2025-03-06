@@ -60,6 +60,8 @@
 
 [Games](https://github.com/LeandroTheDev/arch_linux/wiki/Games)
 
+[Games Servers](https://github.com/LeandroTheDev/arch_linux/wiki/Gaming-Servers)
+
 [Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
 
 [Key Remapping](https://github.com/LeandroTheDev/arch_linux/wiki/Key-Remapping)
