@@ -1,6 +1,6 @@
 # No More Room in Hell
 ### Changing cvars
-If you need to change ``sv_bash_cost_per_sec`` or any variable, you can simple create a ruleset inside ``nmrih/rulesets/mutators/myconfig.txt
+If you need to change ``sv_bash_cost_per_sec`` or any variable, you can simple create a ruleset inside ``nmrih/rulesets/mutators/myconfig.txt``
 ```
 "Rulesset"
 {
