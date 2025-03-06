@@ -62,6 +62,8 @@
 
 [Games Servers](https://github.com/LeandroTheDev/arch_linux/wiki/Gaming-Servers)
 
+[TMUX in Systemctl](https://github.com/LeandroTheDev/arch_linux/wiki/TMUX-in-Systemctl)
+
 [Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
 
 [Key Remapping](https://github.com/LeandroTheDev/arch_linux/wiki/Key-Remapping)
