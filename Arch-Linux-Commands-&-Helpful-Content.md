@@ -109,3 +109,20 @@ HandleLidSwitchExternalPower=ignore
 HandleLidSwitchDocked=ignore
 ```
 - systemctl restart systemd-logind
+
+# Script to Auto Get IP
+```sh
+#!/bin/sh
+
+public_ip=""
+
+while true
+do
+   current_ip="$(curl -s ipinfo.io/ip)"
+   if [ "$public_ip" != "$current_ip"]; then
+      public_ip=$current_ip
+      curl -k "https://www.provider/?ip=$public_ip
+   fi
+   sleep 3600
+done
+```
