@@ -46,3 +46,5 @@
 - vesktop-bin ``auracle``
 > Movies
 - stremio ``auracle``
+> Traffic analyze
+- nethogs -> (sudo nethogs)
