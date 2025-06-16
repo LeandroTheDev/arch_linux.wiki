@@ -7,6 +7,10 @@
 - vlc
 - gwenview
 
+### Download Videos
+- ytp-dlp
+- > Music download command: ``.\yt-dlp.exe -f bestaudio* --cookies-from-browser firefox --extractor-args "youtube:player-client=default,-tv,web_safari,web_embedded" --extract-audio --audio-format m4a "https://music.youtube.com/playlist?list=...."``
+
 ### File Manager
 - index-fm-git ``auracle``
 - dolphin
