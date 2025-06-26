@@ -1,7 +1,7 @@
 ### Load keyboard language
 - loadkeys br-abnt2
 
-# Connect to the internet
+# Connect to the internet (wifi)
 - iwctl
 - device list
 - station wlan0 scan
@@ -12,16 +12,14 @@
 > Test internet connectivity
 - ping google.com
 
-> Update time date
+> Update time date (fix inconsistence with online packages and certificates)
 - timedatectl set-ntp true
 - timedatectl set-timezone America/Sao_Paulo
-> ``Alternativily you can see the timezones with timedatectl list-timezones``
-- timedatectl status
 
 # Partitions
 
 > Creating the partition
-> Select the one you want install arch
+> Show a list of available devices
 - lsblk
 
 > Opens partition, ? means the disk letter
@@ -29,50 +27,33 @@
 > Select the disk you wanted
 > The first partition needs 300 MB is the EFI system partition
 - 300M / EFI System
-> ``Alternative 1 Swap Partition``
 
-> Swap partition recommended 4GB
-- 4GB / Linux swap
-
-> Linux system
-- Default / Linux filesystem
-
-> Home partition #Optionally for formating device without losing data
+> The other partition should be the Linux system
 - Default / Linux filesystem
 
 > Save
 - write
 - quit
 
-> The ? means the disk letter you formated, the number is the partition
-
-> Active the UEFI boot partition
+> Active the UEFI boot partition (EFI System)
 - mkfs.fat -F32 /dev/sd?1
 
-> ``Alternative 1 Swap Partition``
+> Active linux partition (Linux System)
+- mkfs.ext4 /dev/sd?2
 
-> Active de swap on the partition
-- mkswap /dev/sd?2
-- swapon /dev/sd?2
+> Mount the Linux System to install linux inside
+- mount /dev/sd?2 /mnt
 
-> Obs: if you use the Alternative 2 in Swap then probably you partition number is 2
-
-> Active linux partition, also for the home directory if exist
-- mkfs.ext4 /dev/sd?3
-- mount /dev/sd?3 /mnt
-
-> Downloading linux
+> Download keyring to safely download packages from the repository
 - pacman -Sy archlinux-keyring
+> Use pacstrap command to automatically install inside the /mnt (/dev/sd?2)
 - pacstrap -i /mnt base-devel base ``linux or linux-zen`` linux-firmware vim
 
-> Enabling mount system
+> Generating file systems table for the Linux System
 - genfstab -U /mnt >> /mnt/etc/fstab
-> Entering in root user on the system
-- arch-chroot /mnt
 
-> Changing timezone
-- ln -sf /usr/share/zoneinfo/AMERICA/Sao_Paulo /etc/localtime
-- hwclock --systohc
+> Linux should be installed, now you need to login inside as root
+- arch-chroot /mnt
 
 > Language
 - vim /etc/locale.gen
@@ -84,7 +65,7 @@
 > Naming the machine
 - vim /etc/hostname
 
-> Configuring localhost
+> Configuring localhost (to softwares easily resolve the system name)
 - vim /etc/hosts
 
 ``Rembember to use Tab Spaces``
@@ -93,9 +74,6 @@
 ::1               localhost
 127.0.1.1	  machinename.localdomain	machinename
 ```
-
-> Mount the home directory, if you are using the home partition
-- mount /dev/sd?? /home
 
 > Change root password
 - passwd
@@ -106,25 +84,23 @@
 > Give access to user
 - usermod -aG wheel username
 
-> Download sudo for root actions
-- pacman -S sudo
-
 > Edit visudo to grant previleges to users
 - visudo
-> - export EDITOR=nano
+> - In cases the editor for some reason is not set as ``vim``
+> - export EDITOR=vim
 
 ``Remove the #``
 ```
 #%wheel ALL=(ALL) ALL
 ```
 
-> Download the grub for boot manager
+> Download grub as boot manager
 - pacman -S grub efibootmgr dosfstools os-prober mtools ntfs-3g
 - mkdir /boot/EFI
 - mount /dev/sd?1 /boot/EFI
-> Installing
+> Installing boot loader
 - grub-install --target=x86_64-efi --bootloader-id=grub_uefi --recheck
-- cp /usr/share/locale/en\@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
+> Generating entries
 - grub-mkconfig -o /boot/grub/grub.cfg
 
 > Script for updating grub
@@ -145,43 +121,6 @@ exec grub-mkconfig -o /boot/grub/grub.cfg "$@"
 > Install a network manager to use internet
 - pacman -S networkmanager
 - systemctl enable NetworkManager
-
-> If you are using home partition
-> Create a script for mounting on boot
-- sudo vim /etc/systemd/system/home.service
-
-``Add``
-```
-[Unit]
-Description=Mount home
-After=network.target
-
-[Service]
-Type=oneshot
-ExecStart=/bin/mount /dev/sd?? /home
-
-[Install]
-WantedBy=multi-user.target
-```
-> Umounting in shutdown
-- sudo vim /etc/systemd/system/homeshutdown.service
-
-``Add``
-```
-[Unit]
-Description=Umount home
-Before=shutdown.target reboot.target halt.target
-
-[Service]
-Type=oneshot
-ExecStart=/bin/umount /home
-
-[Install]
-WantedBy=multi-user.target
-```
-> Enable the services
-- systemctl enable home
-- systemctl enable homeshutdown
 
 > Finishing installing
 - exit umount -R /mnt
@@ -227,7 +166,7 @@ WantedBy=multi-user.target
 ```
 - sudo systemctl enable numlock
 
-> ``Alternative 2 Swap File``
+> Creating Swap File
 
 > Use dd to create a swap file recommended 8 GB
 - dd if=/dev/zero of=/swapfile bs=1M count=8k status=progress
@@ -244,7 +183,8 @@ WantedBy=multi-user.target
 ````
 /swapfile none swap defaults 0 0
 ````
-> Connect to the internet
+
+> Connect to the internet (wifi)
 - sudo nmcli device wifi connect "INTRNETNAME" password "password"
 
 > Active some Librarys for pacman
@@ -266,6 +206,7 @@ GRUB_CMDLINE_LINUX="loglevel=2 nowatchdog"
 # Remove the hashtag
 GRUB_DISABLE_OS_PROBER=false
 ```
+
 > Disable Stop Job
 - sudo vim /etc/systemd/system.conf
 
@@ -275,29 +216,20 @@ DefaultTimeoutStopSec=1s
 ```
 > Reload daemon after changing system.conf
 - sudo systemctl daemon-reload
+
 > Get Windows in Grub
 - sudo vim /etc/default/grub
 
 > Freezes and Improvements Workaround
 
 > AMD Users
-- sudo pacman -S amd-ucode earlyoom
+- sudo pacman -S amd-ucode
 > Intel Users
-- sudo pacman -S intel-ucode earlyoom
-> Add to [Startup Command](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content#run-program-after-boot)
-- earlyoom -m 5,5
-> Update Grub to run amd-ucode
+- sudo pacman -S intel-ucode
+
+> Update Grub to run amd-ucode or intel-ucode
 - sudo update-grub
 - reboot
-
-> CPU Improvements not Recomended
-- linux-cachyos-bore ``auracle``
-- > Only for terminal uses
-
-- ananicy-git ``auracle``
-- > systemctl enable ananicy.service
-- cfs-zen-tweaks ``auracle``
-- > systemctl enable set-cfs-tweaks.service
 
 # Finish
 - Have Fun
