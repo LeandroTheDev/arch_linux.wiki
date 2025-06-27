@@ -167,13 +167,7 @@ WantedBy=multi-user.target
 - sudo systemctl enable numlock
 
 > Creating Swap File
-
-> Use dd to create a swap file recommended 8 GB
-- dd if=/dev/zero of=/swapfile bs=1M count=8k status=progress
-> Give Permissions
-- chmod 0600 /swapfile
-> Format to Swap File
-- mkswap -U clear /swapfile
+- mkswap -U clear --size 4G --file /swapfile
 > Active Swap
 - swapon /swapfile
 > Add any Entry for Swap File
