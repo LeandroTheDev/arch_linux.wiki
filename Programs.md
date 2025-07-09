@@ -52,3 +52,5 @@
 - stremio ``auracle``
 > Traffic analyze
 - nethogs -> (sudo nethogs)
+> Hex Editor
+- ghex
