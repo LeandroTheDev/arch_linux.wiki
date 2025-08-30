@@ -25,33 +25,23 @@ AddressFamily any
 ListenAddress 0.0.0.0
 ListenAddress ::
 
-HostKey /etc/ssh/ssh_host_rsa_key
-LogLevel INFO
-
 LoginGraceTime 2m
 PermitRootLogin no
-StrictModes yes
-MaxAuthTries 2
+MaxAuthTries 6
 MaxSessions 10
-
 PubkeyAuthentication yes
-AuthorizedKeysFile	.ssh/authorized_keys
+AuthorizedKeysFile .ssh/authorized_keys
 HostbasedAuthentication no
-IgnoreUserKnownHosts yes
+IgnoreUserKnownHosts no
 IgnoreRhosts yes
-
 PasswordAuthentication no
 PermitEmptyPasswords no
-
-AllowAgentForwarding yes
-AllowTcpForwarding yes
-GatewayPorts yes
-X11Forwarding yes
+ALlowAgentForwarding yes
 PermitTTY yes
-PrintLastLog yes
-TCPKeepAlive yes
-PermitUserEnvironment yes
+PrintMotd yes
 PermitTunnel yes
+GatewayPorts yes
+AllowTcpForwarding yes
 
 Subsystem	sftp	/usr/lib/ssh/sftp-server
 ```
