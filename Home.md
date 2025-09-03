@@ -75,3 +75,5 @@
 [System Stress Test](https://github.com/LeandroTheDev/arch_linux/wiki/System-Stress-Test)
 
 [Security and Encrpytion](https://github.com/LeandroTheDev/arch_linux/wiki/Security-and-Encrpytion)
+
+[Low RAM Servers](https://github.com/LeandroTheDev/arch_linux/wiki/Low-RAM-Servers)
