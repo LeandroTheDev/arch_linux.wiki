@@ -103,6 +103,15 @@ You can forward a port by tunnelling in the ssh
 
 If everthing works no messages will prompt, the port will be forwarded and now you can access freely what you want
 
+# Bypass DNS Block using ssh
+- Connects to your ssh: ``ssh -p 22 -D 1080 admin@your-server-address``
+- Go to your firefox, and type: ``about:config``
+- Find for ``network.proxy.socks_remote_dns`` set to true
+- Go to firefox preferences, find for: Manual Proxy
+- Select SOCKS Domain: ``localhost``, Port: ``1080``
+- > Check if SOCKS v5 is enabled
+- Test it on ``https://www.dnsleaktest.com/``
+
 ## Remote Desktop (Xorg) Option 1 (Don't work)
 > Downloading xorg
 - sudo pacman -S xorg
