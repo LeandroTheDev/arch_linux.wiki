@@ -40,10 +40,19 @@
 ```
 - Don't forget to add the machine name in <nvram> !
 
-# GPU virtualization
-This methods creates a virtual GPU for the VM
+# VirtIO virtualization
+This methods creates a virtual GPU for the VM (slow performance also not support nvidia gpus)
+- Open virt-manager
+- Open your VM
+- Show virtual hardware details
+- Display Spice
+- <img width="331" height="305" alt="image" src="https://github.com/user-attachments/assets/91e71c56-c4d8-40ac-a7d1-6d2608262cc0" />
+- Add Hardware
+- Video
+- Model = Virtio
+- <img width="336" height="157" alt="image" src="https://github.com/user-attachments/assets/a40024d9-269c-4fcd-bf54-2aa3202d149f" />
 
--
+
 
 # PCI GPU passthrough
 This methods completly remove your gpu from the main host machine, and put it on VM
