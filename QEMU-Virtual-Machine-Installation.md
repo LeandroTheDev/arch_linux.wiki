@@ -13,6 +13,16 @@
 - sudo virsh net-autostart default
 
 # TPM (Trusted Platform Module emulation)
+- > TPM Dependency
+- sudo pacman -S swtpm
+- Open virt-manager
+- Open your VM
+- Show virtual hardware details
+- Add Hardware
+- TPM
+- 
+<img width="686" height="643" alt="image" src="https://github.com/user-attachments/assets/2ab78f4f-06c6-45ea-89ff-94e344b43362" />
+
 
 # GPU In Virtual Machine
 Unfortunately to this works you will need a secondary gpu, integrated counts as gpu
