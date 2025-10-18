@@ -26,6 +26,19 @@
 # Secure Boot
 - > Download Fedora available secure boot for linux
 - auracle clone edk2-ovmf-fedora-bin
+- > If the secure boot is not auto enabled in your machine, go to xml and find for:
+```xml
+<os firmware="efi">
+    <type arch="x86_64" machine="pc-q35-10.1">hvm</type>
+    <firmware>
+      <feature enabled="no" name="enrolled-keys"/> <!-- ADD THIS -->
+      <feature enabled="yes" name="secure-boot"/> <!-- ADD THIS -->
+    </firmware>
+    <loader readonly="yes" secure="yes" type="pflash" format="raw">/usr/share/edk2/x64/OVMF_CODE.secboot.4m.fd</loader> <!-- ADD THIS -->
+    <nvram template="/usr/share/edk2/x64/OVMF_VARS.4m.fd" templateFormat="raw" format="raw">/var/lib/libvirt/qemu/nvram/VIRTUALMACHINENAME!!!!!!_VARS.fd</nvram> <!-- ADD THIS -->
+  </os>
+```
+- Don't forget to add the machine name in <nvram> !
 
 # GPU virtualization
 This methods creates a virtual GPU for the VM
