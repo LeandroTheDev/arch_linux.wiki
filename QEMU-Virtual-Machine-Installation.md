@@ -23,9 +23,18 @@
 - 
 <img width="686" height="643" alt="image" src="https://github.com/user-attachments/assets/2ab78f4f-06c6-45ea-89ff-94e344b43362" />
 
+# Secure Boot
+- > Download Fedora available secure boot for linux
+- auracle clone edk2-ovmf-fedora-bin
 
-# GPU In Virtual Machine
-Unfortunately to this works you will need a secondary gpu, integrated counts as gpu
+# GPU virtualization
+This methods creates a virtual GPU for the VM
+
+-
+
+# PCI GPU passthrough
+This methods completly remove your gpu from the main host machine, and put it on VM
+Unfortunately to this works you will need a secondary gpu
 
 - go to BIOS in your system
 - enable virtualization
