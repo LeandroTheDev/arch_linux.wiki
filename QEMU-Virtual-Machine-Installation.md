@@ -1,12 +1,18 @@
 # Downloading
 - sudo pacman -S qemu-full virt-manager virt-viewer dnsmasq vde2 bridge-utils openbsd-netcat ebtables iptables
-> Confirm overwrite
-- sudo pacman -S libguestfs
-# Enabling
+
+- > Enable libvirtd
 - sudo systemctl enable libvirtd
-- sudo systemctl start libvirtd
-- sudo usermod -a -G libvirt $(whoami)
-- sudo systemctl restart libvirtd
+- > Add you to the libvirt groups
+- sudo usermod -aG libvirt $USER
+- > Restart your system
+- sudo reboot now
+
+# Enable internet connection on VM
+- sudo virsh net-start default
+- sudo virsh net-autostart default
+
+# TPM (Trusted Platform Module emulation)
 
 # GPU In Virtual Machine
 Unfortunately to this works you will need a secondary gpu, integrated counts as gpu
