@@ -51,7 +51,7 @@ This methods creates a virtual GPU for the VM (slow performance also not support
 - Video
 - Model = Virtio
 - <img width="336" height="157" alt="image" src="https://github.com/user-attachments/assets/a40024d9-269c-4fcd-bf54-2aa3202d149f" />
-
+- If your VM uses Windows consider installing: [VirtIO Drivers](https://github.com/virtio-win/virtio-win-pkg-scripts/blob/master/README.md)
 
 
 # PCI GPU passthrough
