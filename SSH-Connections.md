@@ -96,7 +96,7 @@ You can forward a port by tunnelling in the ssh
 - P1 = the ports for acessing ssh
 - P2 = the ports for redirect in ``YOUR`` machine
 - P3 = the ports for access in ``SERVER``
-- IP1 = ``YOUR`` machine address
+- IP1 = ``YOUR`` desired machine address (for example: localhost, if you want to tunnel the own ssh server or: 192.168... if you want to remote connect to the other machine in the server lan context
 - IP2 = ``SERVER`` address
 - ssh -p 22 -L 6200:localhost:5900 -N admin@123.123.12.12
 - > If i try to connect into localhost:6200 i will receive the message from the server listening in 123.123.12.12:5900
