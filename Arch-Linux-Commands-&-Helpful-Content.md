@@ -30,8 +30,6 @@
 - sudo pacman -Rns $(pacman -Qdtq)
 > Clear Cache
 - sudo pacman -Scc
-> Remove package and all its dependencies if can
-- sudo pacman -Rns
 > Force remove package, without crying about dependencies
 - sudo pacman -Rdds
 > Remove package with configs and dependencies
