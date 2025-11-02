@@ -27,9 +27,11 @@
 > Reinstall all the packages of main repository
 - sudo pacman -Qqn
 > Remove all usseless dependencies
-- sudo pacman -Qtdq | sudo pacman -Rns -
+- sudo pacman -Rns $(pacman -Qdtq)
 > Clear Cache
 - sudo pacman -Scc
+> Remove package and all its dependencies if can
+- sudo pacman -Rns
 > Force remove package, without crying about dependencies
 - sudo pacman -Rdds
 > Remove package with configs and dependencies
