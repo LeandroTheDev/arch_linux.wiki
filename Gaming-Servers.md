@@ -65,14 +65,13 @@ docker run --name l4d2versus \
    -e STEAM_GROUP=123 \
    -e STEAM_GROUP_EXCLUSIVE=false \
    -e DEFAULT_MAP=c5m1_waterfront \
-   -e DEFAULT_MODE="versus" \
-   -e GAME_TYPES="versus" \
-left4devops/l4d2
+left4devops/l4d2 +sv_gametypes versus +mp_gamemode versus
 ```
 - You can put srcds parameters after ``left4devops/l4d2``, for example: ``left4devops/l4d2 -unsecure``
-- After creating the scripts you need to change the addons and cfg folder permissions
-- chmod 770 addons
-- chmod 770 cfg
+- After creating the script you need to change the addons and cfg folder permissions
+- chmod 770 -R addons
+- chmod 770 -R cfg
+- > You need to do that command every time you add something
 - Now the docker image can access the addons and cfg folders from the currently user
 - Run the script to automatically download the docker image and start the server
 - You can access the docker instance using: ``docker exec -it l4d2versus bash``
