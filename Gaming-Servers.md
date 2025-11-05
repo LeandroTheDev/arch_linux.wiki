@@ -53,18 +53,13 @@ L4D2 is a pretty old game and valve doens't care about it, trying to run it on l
 trap 'docker stop l4d2versus && docker rm l4d2versus' EXIT
 
 PORT=27015
-docker run --name l4d2versus \
+docker run --name l4d2versus it \
    --group-add $(id -g) \ # Add your currently user group to the docker image group
    --network host \ # Use your currently network system instead of the docker network
-   -e NET_CON_PORT=17017 \ # Telnet connection to access the server instance
-   -e PORT=$PORT \ # Ingame ports
    -v $(pwd)/addons:/addons/ \ # In the same folder of this script, create a folder called addons, put the sourcemod or steam workshop items inside this, and the server will automatically load it
    -v $(pwd)/cfg/server.cfg:/cfg/server.cfg \ # The same as above but for server configurations
-   -e HOSTNAME="Bla bla" \
-   -e REGION=-1 \
-   -e STEAM_GROUP=123 \
-   -e STEAM_GROUP_EXCLUSIVE=false \
-left4devops/l4d2 -secure +sv_gametypes versus +mp_gamemode versus +map "c5m1_waterfront versus"
+   -v $(pwd)/cfg/sourcemod:/cfg/sourcemod/ \ # If you have sourcemod installed
+left4devops/l4d2 -port 27015 -secure +sv_gametypes versus +mp_gamemode versus +map "c5m1_waterfront versus" +sv_steamgroup 123 +sv_steam_group_exclusive 0 +sv_region -1 +sv_allow_lobby_connect_only 0 +sv_lan 0
 ```
 - You can put srcds parameters after ``left4devops/l4d2``, for example: ``left4devops/l4d2 -unsecure``
 - After creating the script you need to change the addons and cfg folder permissions
