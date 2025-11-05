@@ -44,12 +44,12 @@ When you run the server put the new cfg to be executed when launching
 ```
 
 # Left 4 Dead 2
-L4D2 is a pretty old game, and valve doens't care about it, trying to run it on last kernel and libraries will have some problems, example: steamclient not working, steamclient not downloading, steamclient not connecting to the lobby, wrong ELF class, etc etc etc, so for that we unfurtunally need to use docker
+L4D2 is a pretty old game and valve doens't care about it, trying to run it on last kernel and libraries will have some problems, example: steamclient not working, steamclient not downloading, steamclient not connecting to the lobby, wrong ELF class, etc etc etc, so for that we unfurtunally we need to use docker
 
 - Download docker ``sudo pacman -S docker``
 - Base script to start
 ```
-#1/bin/sh
+#!/bin/sh
 PORT=27015
 docker run --name l4d2versus \
    --group-add $(id -g) \ # Add your currently user group to the docker image group
@@ -71,3 +71,5 @@ left4devops/l4d2
 - chmod 770 addons
 - chmod 770 cfg
 - Now the docker image can access the addons and cfg folders from the currently user
+- Run the script to automatically download the docker image and start the server
+- To close the server: ``docker stop l4d2versus && docker rm l4d2versus``
