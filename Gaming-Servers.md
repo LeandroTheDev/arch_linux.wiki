@@ -54,6 +54,7 @@ PORT=27015
 docker run --name l4d2versus \
    --group-add $(id -g) \ # Add your currently user group to the docker image group
    --network host \ # Use your currently network system instead of the docker network
+   -e NET_CON_PORT=17017 \ # Telnet connection to access the server instance
    -e PORT=$PORT \ # Ingame ports
    -v $(pwd)/addons:/addons/ \ # In the same folder of this script, create a folder called addons, put the sourcemod or steam workshop items inside this, and the server will automatically load it
    -v $(pwd)/cfg/server.cfg:/cfg/server.cfg \ # The same as above but for server configurations
@@ -73,5 +74,5 @@ left4devops/l4d2
 - Now the docker image can access the addons and cfg folders from the currently user
 - Run the script to automatically download the docker image and start the server
 - You can access the docker instance using: ``docker exec -it l4d2versus bash``
-- You can access the server rcon using: ``
+- You can access the server rcon using: ``docker exec -it l4d2versus telnet localhost 17015``
 - To close the server: ``docker stop l4d2versus && docker rm l4d2versus``
