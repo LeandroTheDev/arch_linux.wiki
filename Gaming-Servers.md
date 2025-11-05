@@ -68,5 +68,4 @@ left4devops/l4d2 -port 27015 -secure +sv_gametypes versus +mp_gamemode versus +m
 - Now the docker image can access the addons and cfg folders from the currently user
 - Run the script to automatically download the docker image and start the server
 - You can access the docker instance using: ``docker exec -it l4d2versus bash``
-- You can access the server rcon using: ``docker exec -it l4d2versus telnet localhost 17015``
 - To close the server: ``docker stop l4d2versus && docker rm l4d2versus``
