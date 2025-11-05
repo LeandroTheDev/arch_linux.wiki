@@ -44,7 +44,7 @@ When you run the server put the new cfg to be executed when launching
 ```
 
 # Left 4 Dead 2
-L4D2 is a pretty old game and valve doens't care about it, trying to run it on last kernel and libraries will have some problems, example: steamclient not working, steamclient not downloading, steamclient not connecting to the lobby, wrong ELF class, etc etc etc, so for that we unfurtunally we need to use docker
+L4D2 is a pretty old game and valve doens't care about it, trying to run it on last kernel and libraries will have some problems, example: steamclient not working, steamclient not downloading, steamclient not connecting to the lobby, wrong ELF class, etc etc etc, so because of that we unfurtunally need to use docker
 
 - Download docker ``sudo pacman -S docker``
 - Base script to start
@@ -65,7 +65,7 @@ docker run --name l4d2versus \
    -e STEAM_GROUP=123 \
    -e STEAM_GROUP_EXCLUSIVE=false \
    -e DEFAULT_MAP=c5m1_waterfront \
-   -e DEFAULT_MODE=versus \
+   -e DEFAULT_MODE="versus" \
    -e GAME_TYPES="versus" \
 left4devops/l4d2
 ```
