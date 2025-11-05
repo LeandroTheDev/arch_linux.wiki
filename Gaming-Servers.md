@@ -42,3 +42,32 @@ When you run the server put the new cfg to be executed when launching
 ```sh
 ./srcds_run +exec myconfig.cfg
 ```
+
+# Left 4 Dead 2
+L4D2 is a pretty old game, and valve doens't care about it, trying to run it on last kernel and libraries will have some problems, example: steamclient not working, steamclient not downloading, steamclient not connecting to the lobby, wrong ELF class, etc etc etc, so for that we unfurtunally need to use docker
+
+- Download docker ``sudo pacman -S docker``
+- Base script to start
+```
+#1/bin/sh
+PORT=27015
+docker run --name l4d2versus \
+   --group-add $(id -g) \ # Add your currently user group to the docker image group
+   --network host \ # Use your currently network system instead of the docker network
+   -e PORT=$PORT \ # Ingame ports
+   -v $(pwd)/addons:/addons/ \ # In the same folder of this script, create a folder called addons, put the sourcemod or steam workshop items inside this, and the server will automatically load it
+   -v $(pwd)/cfg/server.cfg:/cfg/server.cfg \ # The same as above but for server configurations
+   -e HOSTNAME="Bla bla" \
+   -e REGION=-1 \
+   -e STEAM_GROUP=123 \
+   -e STEAM_GROUP_EXCLUSIVE=false \
+   -e DEFAULT_MAP=c5m1_waterfront \
+   -e DEFAULT_MODE=versus \
+   -e GAME_TYPES="versus" \
+left4devops/l4d2
+```
+- You can put srcds parameters after ``left4devops/l4d2``, for example: ``left4devops/l4d2 -unsecure``
+- After creating the scripts you need to change the addons and cfg folder permissions
+- chmod 770 addons
+- chmod 770 cfg
+- Now the docker image can access the addons and cfg folders from the currently user
