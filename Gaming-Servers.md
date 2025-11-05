@@ -48,7 +48,7 @@ L4D2 is a pretty old game and valve doens't care about it, trying to run it on l
 
 - Download docker ``sudo pacman -S docker``
 - Base script to start
-```
+```sh
 #!/bin/sh
 trap 'docker stop l4d2versus && docker rm l4d2versus' EXIT
 
