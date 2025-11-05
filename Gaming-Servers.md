@@ -64,8 +64,7 @@ docker run --name l4d2versus \
    -e REGION=-1 \
    -e STEAM_GROUP=123 \
    -e STEAM_GROUP_EXCLUSIVE=false \
-   -e DEFAULT_MAP=c5m1_waterfront \
-left4devops/l4d2 +sv_gametypes versus +mp_gamemode versus
+left4devops/l4d2 -secure +sv_gametypes versus +mp_gamemode versus +map "c5m1_waterfront versus"
 ```
 - You can put srcds parameters after ``left4devops/l4d2``, for example: ``left4devops/l4d2 -unsecure``
 - After creating the script you need to change the addons and cfg folder permissions
