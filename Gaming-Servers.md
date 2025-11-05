@@ -52,7 +52,6 @@ L4D2 is a pretty old game and valve doens't care about it, trying to run it on l
 #!/bin/sh
 trap 'docker stop l4d2versus && docker rm l4d2versus' EXIT
 
-PORT=27015
 docker run --name l4d2versus it \
    --group-add $(id -g) \ # Add your currently user group to the docker image group
    --network host \ # Use your currently network system instead of the docker network
