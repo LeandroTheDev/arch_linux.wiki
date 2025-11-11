@@ -30,6 +30,8 @@
 
 [SSH Configuration & Installation](https://github.com/LeandroTheDev/arch_linux/wiki/SSH-Connections)
 
+[HTTPS Certficate](https://github.com/LeandroTheDev/arch_linux/wiki/HTTPS-Certificate)
+
 [QEMU Virtual Machine Installation](https://github.com/LeandroTheDev/arch_linux/wiki/QEMU-Virtual-Machine-Installation)
 
 [Google Fonts Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Google-Fonts-Installation)
