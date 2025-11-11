@@ -1,7 +1,6 @@
 - sudo pacman -S certbot
 - don't forget to open the ports 80 and 443!
-- sudo certbot --nginx -d your.server.domain
-- > If this not work, check your dns provider for txt manual insertion and use this command instead: ``sudo certbot -d playtoearn.duckdns.org --manual --preferred-challenges dns certonly``
+- sudo certbot -d your.server.domain --manual --preferred-challenges dns certonly
 - > for duckdns for example you can set by using the ``curl "https://www.duckdns.org/update?domains=YOURVALUE&token=YOURVALUE&txt=YOURVALUE"``
 - > Test if is working ``dig TXT _acme-challenge.your.server.domain +short``
 - now copy the certificates to your user
