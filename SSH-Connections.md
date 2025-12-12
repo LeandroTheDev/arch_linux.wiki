@@ -8,48 +8,16 @@
 ## Configuring
 > Open the configurations file
 - sudo vim /etc/ssh/sshd_config
-- Remove the # on necessary configurations lines.
-- ``Simple Setup:``
-```
-Port
-AddressFamily
-ListenAddress
-```
 
-### My honest configuration for using ssh with RSA plus port fowarding
-```
-Include /etc/ssh/sshd_config.d/*.conf
+# Security using ed25519
+- ssh-keygen -t ed25519 -a 100
+> This will create 2 keys the private ``CLIENT`` and the public (.pub) ``SERVER`` in your profile ``.ssh/id_ed25519``, send the public to the server if the server doesn't have any, you can send manually via pendrive or you can create a temporary login to share with ``scp`` command
+> If the server already have a pub key you should to add a new line to it
+- vim ~/.ssh/authorized_keys
+> otherwise just change the name of id_rsa.pub to authorized_keys
+- mv ~/.ssh/id_ed25519.pub ~/.ssh/authorized_keys
 
-Port 2920
-AddressFamily any
-ListenAddress 0.0.0.0
-ListenAddress ::
-
-LoginGraceTime 2m
-PermitRootLogin no
-MaxAuthTries 6
-MaxSessions 10
-PubkeyAuthentication yes
-AuthorizedKeysFile .ssh/authorized_keys
-HostbasedAuthentication no
-IgnoreUserKnownHosts no
-IgnoreRhosts yes
-PasswordAuthentication no
-PermitEmptyPasswords no
-ALlowAgentForwarding yes
-PermitTTY yes
-PrintMotd yes
-PermitTunnel yes
-GatewayPorts yes
-AllowTcpForwarding yes
-
-Subsystem	sftp	/usr/lib/ssh/sftp-server
-```
-- > Enable Login to a user only: ``AllowUsers username``
-
-![image](https://user-images.githubusercontent.com/106118473/209449004-ff9bd5a3-0080-43fe-8c53-f904212838f5.png)
-
-# Security using rsa keys
+# Security using rsa keys (Old)
 Increasing the security is very important so...
 
 > Create the keypair to share with ``SERVER``
