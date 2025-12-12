@@ -8,6 +8,8 @@
 
 [Arch Linux Installation LEGACY ext4](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-LEGACY)
 
+[Arch Linux Installation ARM](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-ARM)
+
 [NVIDIA Proprietary Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation)
 
 [Nouveau Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Nouveau-Drivers-Installation)
