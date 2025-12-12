@@ -13,6 +13,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 - mount /dev/mmcblk1p1 /mnt/boot
 - bsdtar -xpf ArchLinuxARM-rpi-aarch64-latest.tar.gz -C /mnt
 - genfstab -U /mnt >> /mnt/etc/fstab
+- > If you want to add some packages or change configurations before booting you can use arch-chroot /mnt
 - umount /mnt/boot
 - umount /mnt
-
+- Now add the sd card into device and start it
