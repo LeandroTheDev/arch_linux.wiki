@@ -25,5 +25,5 @@ pacman -Sy
 - umount /mnt
 - Now add the sd card into device and start it
 
-# Utils
+## Utils
 - Change hostname: ``hostnamectl set-hostname my-device-beautiful-name``
