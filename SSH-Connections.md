@@ -71,6 +71,11 @@ You can forward a port by tunnelling in the ssh
 
 If everthing works no messages will prompt, the port will be forwarded and now you can access freely what you want
 
+### Key to only tunnel a specific port
+On authorized_keys put:
+- command="",no-X11-forwarding,no-agent-forwarding,no-pty,permitopen="127.0.0.1:3306",permitopen="localhost:3306" ssh-ed25519 AAAAC3... user
+- > This will make the key just tunnel the localhost:3306
+
 # Bypass DNS Block using ssh
 - Connects to your ssh: ``ssh -p 22 -D 1080 admin@your-server-address``
 - Go to your firefox, and type: ``about:config``
