@@ -1,13 +1,25 @@
 # Update and restart system
 - sudo vim /usr/local/bin/update_and_reboot.sh
-```
+```sh
 #!/bin/sh
-pacman -Syu --noconfirm
+updates=$(pacman -Qu | awk '{print $1}')
+if [ -z "$updates" ]; then
+    echo "No available updates, reboot cancelled"
+    exit 0
+fi
+
+sudo pacman -Syu --noconfirm
+if [ $? -ne 0 ]; then
+    echo "Failed to update the system."
+    exit 1
+fi
+
+echo "Update sucess, rebotting..."
 systemctl reboot
 ```
 - sudo chmod +x /usr/local/bin/update_and_reboot.sh
 - sudo vim /etc/systemd/system/update_and_reboot.service
-```
+```sh
 [Unit]
 Description=Update Arch Linux and Reboot
 
