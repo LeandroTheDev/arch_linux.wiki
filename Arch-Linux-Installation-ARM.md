@@ -27,3 +27,28 @@ pacman -Sy
 
 ## Utils
 - Change hostname: ``hostnamectl set-hostname my-device-beautiful-name``
+
+# Weekly update
+- vim /usr/local/bin/update_and_reboot.sh
+- Put everthing from [update_and_reboot.sh](https://github.com/LeandroTheDev/arch_linux/blob/main/Scripts/update_and_reboot.sh) inside it
+- vim /etc/systemd/system/update_and_reboot.service
+```sh
+[Unit]
+Description=Update Arch Linux and Reboot
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/update_and_reboot.sh
+```
+- vim /etc/systemd/system/update_and_reboot.timer
+```sh
+[Unit]
+Description=Timer for weekly Arch Linux update and reboot
+
+[Timer]
+OnCalendar=Tue 20:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+```
