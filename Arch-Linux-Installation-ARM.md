@@ -52,3 +52,5 @@ Persistent=true
 [Install]
 WantedBy=timers.target
 ```
+- sudo systemctl enable --now update_and_reboot.timer
+- Now you device will update on Tuesday 8 pm
