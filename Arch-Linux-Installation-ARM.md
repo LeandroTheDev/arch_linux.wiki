@@ -3,7 +3,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 
 - wget "http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-aarch64-latest.tar.gz"
 - cfdisk /dev/mmcblk1
-- > Creates one partition 512MB as FAT32
+- > Creates one partition 512MB as FAT16
 - > Creates another with ext4 (Linux Partition)
 - mkfs.vfat /dev/mmcblk1p1
 - mkfs.ext4 /dev/mmcblk1p2
