@@ -55,3 +55,12 @@ WantedBy=timers.target
 ```
 - sudo systemctl enable --now update_and_reboot.timer
 - Now you device will update on Tuesday 8 pm
+
+# Corrupted Files
+If you have a bad micro sd card, some files can be corrupted sometimes, especially if you turned off the device while a file still writing or due to power outages.
+
+- use a recovery boot pen-drive (or just insert the sd card in your home device)
+- ``do not mount it``
+- execute this command to check remove and clean corrupted files: ``fsck.ext4 -f /dev/sde2``
+- > Accept everything, and pray for important files to not be deleted (probably was just tmp files or logs)
+- now you can insert it again on your raspberry pi and test if everthing is working again
