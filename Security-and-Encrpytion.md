@@ -1,6 +1,3 @@
-# Genereta rsa keys
-- ssh-keygen -t ed25519 -a 100
-
 # Git Deploy Keys
 > Genereta the keys
 - ssh-keygen -t ed25519 -a 100
