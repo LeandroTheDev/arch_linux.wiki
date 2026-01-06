@@ -1,12 +1,12 @@
 # Genereta rsa keys
-- ssh-keygen -t rsa -b 4096
+- ssh-keygen -t ed25519 -a 100
 
 # Git Deploy Keys
 > Genereta the keys
-- ssh-keygen -t rsa -b 4096
-- Copy the keys generated in /home/user/.ssh/id_rsa... to a location that you prefer
+- ssh-keygen -t ed25519 -a 100
+- Copy the keys generated in /home/user/.ssh/id_ed25519... to a location that you prefer
 - Go to the git website that you are hosting your repository and find for deploy keys
-- Use the id_rsa.pub contents in the website, and allow write access
+- Use the id_ed25519.pub contents in the website, and allow write access
 - Now go to the repository and open your terminal and type:
 ```sh
 git remote -v
@@ -16,10 +16,16 @@ git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```sh
 git remote -v
 git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
+OR for enterprises
+git remote set-url origin git@github.com:EnterpriseName/repository.git
 ```
 
-### Custom location for deploy keys
-- move the keys generated to your desired location
+### Project only
+- move the key to the repository ``.git`` folder: ``.git/repository_key``
+- git config core.sshCommand "ssh -i .git/repository_key -F /dev/null"
+- git pull
+
+### (Global) Custom location for deploy keys
 ```sh
 eval $(ssh-agent -s)
 ssh-add /path/to/desired/location/id_rsa
