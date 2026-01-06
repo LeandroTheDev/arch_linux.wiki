@@ -59,8 +59,14 @@ WantedBy=timers.target
 # Corrupted Files
 If you have a bad micro sd card, some files can be corrupted sometimes, especially if you turned off the device while a file still writing or due to power outages.
 
+### Removing corrupted files
 - use a recovery boot pen-drive (or just insert the sd card in your home device)
 - ``do not mount it``
 - execute this command to check remove and clean corrupted files: ``fsck.ext4 -f /dev/sde2``
 - > Accept everything, and pray for important files to not be deleted (probably was just tmp files or logs)
 - now you can insert it again on your raspberry pi and test if everthing is working again
+### Reinstalling all packages
+- pacman -Qq > /tmp/pkglist.txt
+- pacman -S --needed --overwrite '*' $(cat /tmp/pkglist.txt)
+- sync
+- reboot
