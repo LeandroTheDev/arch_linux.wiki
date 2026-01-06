@@ -12,7 +12,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 - mkdir /mnt/boot
 - mount /dev/mmcblk1p1 /mnt/boot
 - bsdtar -xpf ArchLinuxARM-rpi-aarch64-latest.tar.gz -C /mnt
-- sync (truly necessary, if you pen-drive or sd card is slow, my brother this is take some time)
+- sync (truly necessary, if you pen-drive or sd card is slow, my brother this will take some time)
 - genfstab -U /mnt >> /mnt/etc/fstab
 - > If you want to add some packages or change configurations before booting you can use ``arch-chroot /mnt``
 - ``Pacman Init``
