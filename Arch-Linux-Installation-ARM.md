@@ -24,6 +24,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 
 ...root=UUID=
 ```
+> Now compile the boot ``cd /mnt/boot`` ``./mkscr``
 - > Check if there is extra partition created by default: ``cat /mnt/etc/fstab``
 - > If you want to add some packages or change configurations before booting you can use ``arch-chroot /mnt``
 - ``Pacman Init``
