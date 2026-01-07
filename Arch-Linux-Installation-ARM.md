@@ -2,7 +2,8 @@
 This example is using sd card, feel free to change ``mmcblk`` to whatever partition you are using
 
 - wget "http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-aarch64-latest.tar.gz"
-- cfdisk /dev/mmcblk1
+- fdisk /dev/mmcblk1
+- > With GPT label
 - > Creates one partition 512MB (W95 FAST32) -> (Do not confuse with the Hidden one, that will not work personal experience...)
 - > Creates another with ext4 (Linux Partition)
 - mkfs.vfat /dev/mmcblk1p1
