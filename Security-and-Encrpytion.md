@@ -8,7 +8,7 @@
 ```sh
 git init
 git remote -v
-git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
+git remote add origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```
 ``EXAMPLE:``
 ```sh
