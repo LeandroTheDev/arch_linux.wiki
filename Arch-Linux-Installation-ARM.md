@@ -15,6 +15,15 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 - bsdtar -xpf ArchLinuxARM-rpi-aarch64-latest.tar.gz -C /mnt
 - sync (truly necessary, if your pen-drive or sd card is slow, my brother this will take some time)
 - genfstab -U /mnt >> /mnt/etc/fstab
+> If you created your boot partition as MBR, you need to change /mnt/boot/boot.txt file, you can get the UUID with the command ``blkid /dev/sdxy``
+``MBR``
+```
+...root=PARTUUID=${uuid}
+
+->
+
+...root=UUID=
+```
 - > Check if there is extra partition created by default: ``cat /mnt/etc/fstab``
 - > If you want to add some packages or change configurations before booting you can use ``arch-chroot /mnt``
 - ``Pacman Init``
