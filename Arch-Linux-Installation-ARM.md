@@ -14,6 +14,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 - bsdtar -xpf ArchLinuxARM-rpi-aarch64-latest.tar.gz -C /mnt
 - sync (truly necessary, if your pen-drive or sd card is slow, my brother this will take some time)
 - genfstab -U /mnt >> /mnt/etc/fstab
+- > Check if there is extra partition created by default: ``cat /mnt/etc/fstab``
 - > If you want to add some packages or change configurations before booting you can use ``arch-chroot /mnt``
 - ``Pacman Init``
 ```sh
@@ -38,6 +39,12 @@ pacman -Sy
 - station wlan0 get-networks
 - station wlan0 coinnect "Wifi Name"
 - exit
+- vim /etc/iwd/main.conf
+```
+[General]
+EnableNetworkConfiguration=true
+```
+- systemctl restart iwd
 
 # Weekly update
 - vim /usr/local/bin/update_and_reboot.sh
