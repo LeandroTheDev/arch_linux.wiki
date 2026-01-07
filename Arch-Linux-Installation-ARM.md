@@ -22,7 +22,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 
 ->
 
-...root=UUID=
+...root=UUID=...
 ```
 > Now compile the boot ``cd /mnt/boot`` ``./mkscr``
 - > Check if there is extra partition created by default: ``cat /mnt/etc/fstab``
