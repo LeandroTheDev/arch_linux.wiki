@@ -102,4 +102,6 @@ Generally you want to make a backup of your system to prevent corruptions
 - tar -cvpzf /path/to/backup/home-backup-$(date +%F).tar.gz /home
 
 ## MariaDB backup
+> If you are trying to make a backup from a different drive, take a look at [External Backup From a USB Drive](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation#external-backup-from-a-usb-drive)
+
 - mysqldump -u root -p --all-databases --single-transaction --routines --triggers --events > "/path/to/backup/mariadb-backup-$(date +%F).sql"
