@@ -30,6 +30,15 @@ pacman -Sy
 - Change hostname: ``hostnamectl set-hostname my-device-beautiful-name``
 - Use rapsberry-pi commands: ``sudo pacman -S raspberrypi-utils``
 
+## Wifi Connect
+- pacman -S iwd
+- systemctl enable --now iwd
+- iwctl
+- station wlan0 scan
+- station wlan0 get-networks
+- station wlan0 coinnect "Wifi Name"
+- exit
+
 # Weekly update
 - vim /usr/local/bin/update_and_reboot.sh
 - Put everthing from [update_and_reboot.sh](https://github.com/LeandroTheDev/arch_linux/blob/main/Scripts/update_and_reboot.sh) inside it
