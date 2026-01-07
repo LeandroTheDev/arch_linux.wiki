@@ -30,7 +30,7 @@
 > If is ok just ``exit`` the database \
 > Now dump the entire database
 ```sh
-mysqldump \
+mariadb-dump \
   --all-databases \
   --single-transaction \
   --routines \
@@ -38,5 +38,5 @@ mysqldump \
   --triggers \
   --socket=/tmp/mysql.sock \
   -u root \
-  > /root/mariadb_backup.sql
+  > /path/to/backup/mariadb_backup.sql
 ```
