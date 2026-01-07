@@ -46,6 +46,13 @@ EnableNetworkConfiguration=true
 ```
 - systemctl restart iwd
 
+## Make users with wheel do "su" without password
+- vim /etc/pam.d/su
+- ``Uncomment``
+```sh
+#auth            sufficient      pam_wheel.so trust use_uid
+```
+
 # Weekly update
 - vim /usr/local/bin/update_and_reboot.sh
 - Put everthing from [update_and_reboot.sh](https://github.com/LeandroTheDev/arch_linux/blob/main/Scripts/update_and_reboot.sh) inside it
