@@ -40,3 +40,6 @@ mariadb-dump \
   -u root \
   > /path/to/backup/mariadb_backup.sql
 ```
+
+> To restore from dump just use:
+- mariadb < mariadb-backup.sql
