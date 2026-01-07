@@ -94,3 +94,12 @@ If you have a bad micro sd card, some files can be corrupted sometimes, especial
 - pacman -S --needed --overwrite '*' $(cat /tmp/pkglist.txt)
 - sync
 - reboot
+
+# System Backup
+Generally you want to make a backup of your system to prevent corruptions
+
+## Home backup
+- tar -cvpzf /path/to/backup/home-backup-$(date +%F).tar.gz /home
+
+## MariaDB backup
+- mysqldump -u root -p --all-databases --single-transaction --routines --triggers --events > "/path/to/backup/mariadb-backup-$(date +%F).sql"
