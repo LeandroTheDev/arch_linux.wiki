@@ -1,25 +1,11 @@
-# Update the System
-sudo pacman -Syu
+# Installation
 
-# Install the MySQL
-sudo pacman -S mysql
-> Use the MariaDB
+- sudo pacman -S mariadb
+- sudo mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
+- sudo systemctl enable --now mariadb
 
-# Verify
-mariadbd --version
-
-# Install configurations
-sudo mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
-
-# Configure the system to start, and start on boot
-sudo systemctl start mysqld
-
-systemctl enable mysqld
-
-# Configure users
-> First
-- sudo mysql
-
+> Enter in the database
+- sudo mariadb
 > Create a user
 - CREATE USER 'username'@'%' IDENTIFIED BY 'password';
 - > "%" means that all ip's is allowed to login with this credentials
@@ -29,3 +15,28 @@ systemctl enable mysqld
 - GRANT ALL PRIVILEGES ON yourDB.* TO 'username'@'%' IDENTIFIED BY 'password' WITH GRANT OPTION;
 > To a specific ip
 - "GRANT ALL PRIVILEGES ON *.* TO 'username'@'127.0.0.1' IDENTIFIED BY 'password' WITH GRANT OPTION;"
+
+# Backup
+## External backup from a usb drive
+> Mount the devices
+- mount /dev/sdxy /mnt
+> Use the same datadir as configurated before
+- mariadbd-safe \
+  --datadir=/mnt/var/lib/mysql \
+  --socket=/tmp/mysql.sock \
+  --skip-networking
+> The daemon database should be running now, open another tty, enter the database to check if everthing is ok
+- mariadb -u root --socket=/tmp/mysql.sock
+> If is ok just ``exit`` the database \
+> Now dump the entire database
+```sh
+mysqldump \
+  --all-databases \
+  --single-transaction \
+  --routines \
+  --events \
+  --triggers \
+  --socket=/tmp/mysql.sock \
+  -u root \
+  > /root/mariadb_backup.sql
+```
