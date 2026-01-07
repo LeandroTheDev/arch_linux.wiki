@@ -6,15 +6,19 @@
 - Use the id_ed25519.pub contents in the website, and allow write access
 - Now go to the repository and open your terminal and type:
 ```sh
+git init
 git remote -v
 git remote set-url origin WEBSITEADDRESS:USERNAME/REPOSITORYNAME.git
 ```
 ``EXAMPLE:``
 ```sh
 git remote -v
-git remote set-url origin git@github.com:LeandroTheDev/arch_linux.git
+
+git remote add origin git@github.com:LeandroTheDev/arch_linux.git
 OR for enterprises
-git remote set-url origin git@github.com:EnterpriseName/repository.git
+git remote add origin git@github.com:EnterpriseName/repository.git
+
+# Change ``add`` to ``set-url`` if the repository already exists
 ```
 
 ### Project only
