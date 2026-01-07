@@ -44,3 +44,4 @@ mariadb-dump \
 > To restore from dump just use:
 - mariadb < mariadb-backup.sql
 - > If is a fresh mariadb install you need to install mariadb system tables: ``mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql``
+- > Unfurtunnally this dump from previous command does not save users passwords correctly, you will need to setup users again
