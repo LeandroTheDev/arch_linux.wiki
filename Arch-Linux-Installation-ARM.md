@@ -41,6 +41,7 @@ pacman -Sy
 ## Utils
 - Change hostname: ``hostnamectl set-hostname my-device-beautiful-name``
 - Use rapsberry-pi commands: ``sudo pacman -S raspberrypi-utils``
+- Update system datetime: ``ln -sf /usr/share/zoneinfo/Country/City /etc/localtime``
 
 ## Wifi Connect
 - pacman -S iwd
