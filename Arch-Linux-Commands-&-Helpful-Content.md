@@ -41,6 +41,10 @@
 > Updating system
 - sudo pacman -Syu --ignore=nvidia,nvidia-utils,lib32-nvidia-utils
 
+# Remove password requirement for "su" in whell group users
+- sudo vim /etc/pam.d/su
+- > Remove comment: ``auth           sufficient      pam_wheel.so trust use_uid``
+
 # Run program after boot
 - sudo vim /etc/systemd/system/myscript.service/
 ```
