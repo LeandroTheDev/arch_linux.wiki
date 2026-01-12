@@ -130,3 +130,36 @@ do
    sleep 3600
 done
 ```
+
+# User variables on login (the good way)
+- mkdir -p ~/.local/bin
+- vim ~/.local/bin/env.sh
+```sh
+#!/bin/sh
+
+username="$(whoami)"
+
+systemctl --user set-environment \
+   PATH="/path/to/software/bin:$PATH" \
+   CHROME_EXECUTABLE=/usr/bin/chromium
+...
+```
+```
+- chmod +x ~/.local/bin/env.sh
+- mkdir -p ~/.config/systemd/user
+- vim ~/.config/systemd/user/env.service
+```
+[Unit]
+Description=User environment variables
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bash -c 'source ~/.local/bin/env.sh'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=default.target
+```
+- Start now: ``systemctl --user daemon-reexec`` && ``systemctl --user daemon-reload``
+- systemctl --user enable --now env.service
