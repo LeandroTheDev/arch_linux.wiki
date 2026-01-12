@@ -144,14 +144,13 @@ systemctl --user set-environment \
    CHROME_EXECUTABLE=/usr/bin/chromium
 ...
 ```
-```
 - chmod +x ~/.local/bin/env.sh
 - mkdir -p ~/.config/systemd/user
 - vim ~/.config/systemd/user/env.service
 ```
 [Unit]
 Description=User environment variables
-After=graphical-session.target
+Before=graphical-session.target
 
 [Service]
 Type=oneshot
