@@ -150,7 +150,7 @@ systemctl --user set-environment \
 ```
 [Unit]
 Description=User environment variables
-Before=graphical-session.target
+Before=default.target
 
 [Service]
 Type=oneshot
