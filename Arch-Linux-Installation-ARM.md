@@ -93,7 +93,8 @@ WantedBy=timers.target
 - Now you device will update on Tuesday 8 pm
 
 # Prevent Corrupted Files
-The best way to prevent corrupted file is just... not write anything, so lest disable somethings:
+The best way to prevent corrupted file is just... not write anything, check some useful tips:
+
 > Journactl only in RAM
 - sudo vim /etc/systemd/journald.conf
 ```
@@ -120,6 +121,15 @@ tmpfs   /path/to/dist   tmpfs   rw,noatime,nosuid,nodev,noexec,size=2G   0  0
 # Ultra simple script to copy
 cp -r /path/to/dist_disk/* /path/to/dist
 ```
+
+> Don't use cp anymore, this is more disk consuming than anything, use rsync instead, lets create a alias for it
+- sudo vim /etc/profile.d/rsync-alias.sh
+```
+#!/bin/sh
+alias cpr='rsync -av --progress --partial --inplace'
+alias cprr='rsync -av --progress --partial --inplace --ignore-errors'
+```
+- Now you can use ``cpr`` for copying files and ``cprr`` if you wan't to copy even with error
 
 # Corrupted Files
 If you have a bad micro sd card, some files can be corrupted sometimes, especially if you turned off the device while a file still writing or due to power outages.
