@@ -92,6 +92,35 @@ WantedBy=timers.target
 - sudo systemctl enable --now update_and_reboot.timer
 - Now you device will update on Tuesday 8 pm
 
+# Prevent Corrupted Files
+The best way to prevent corrupted file is just... not write anything, so lest disable somethings:
+> Journactl only in RAM
+- sudo vim /etc/systemd/journald.conf
+```
+Storage=volatile
+RuntimeMaxUse=100M
+RuntimeKeepFree=50M
+RuntimeMaxFileSize=20M
+```
+
+> HTTP Server? make the dist from the server inside the ram:
+- mkdir -p /path/to/dist
+- > Create the folder that you will store your dist in ram
+- sudo vim /etc/fstab
+```
+# This will mount the folder on boot
+# 2G,1G,128MB, you choose depends on the size of your dist
+tmpfs   /path/to/dist   tmpfs   rw,noatime,nosuid,nodev,noexec,size=2G   0  0
+```
+- sudo mount -a
+- > Mount the folder now, everthing inside that will be on RAM
+- Now copy your dist files inside /path/to/dist, will be lost on reboot so make a script to copy when opening the http server
+```
+#!/bin/sh
+# Ultra simple script to copy
+cp -r /path/to/dist_disk/* /path/to/dist
+```
+
 # Corrupted Files
 If you have a bad micro sd card, some files can be corrupted sometimes, especially if you turned off the device while a file still writing or due to power outages.
 
@@ -102,8 +131,7 @@ If you have a bad micro sd card, some files can be corrupted sometimes, especial
 - > Accept everything, and pray for important files to not be deleted (probably was just tmp files or logs)
 - now you can insert it again on your raspberry pi and test if everthing is working again
 ### Reinstalling all packages
-- pacman -Qq > /tmp/pkglist.txt
-- pacman -S --needed --overwrite '*' $(cat /tmp/pkglist.txt)
+- sudo pacman -Qqn | sudo pacman -S --overwrite='*' -
 - sync
 - reboot
 
@@ -117,3 +145,7 @@ Generally you want to make a backup of your system to prevent corruptions
 > If you are trying to make a backup from a different drive, take a look at [External Backup From a USB Drive](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation#external-backup-from-a-usb-drive)
 
 - mariadb-dump -u root -p --all-databases --single-transaction --routines --triggers --events > "/path/to/backup/mariadb-backup-$(date +%F).sql"
+
+## System Resintallation
+- sudo pacman -Syy
+- sudo pacman -Qqn | sudo pacman -S --overwrite='*' -
