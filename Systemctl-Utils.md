@@ -3,7 +3,7 @@
 - After=network.target
 - > Executes after the internet drivers
 - Type=simple
-- > Execution type, simple -> no fork te service is considerated as running after execution, oneshot -> the service is only finished when the program/script is finished
+- > Execution type, simple -> no fork the service is considerated as running after execution use for infinite program execution, oneshot -> the service is only finished when the program/script is finished
 
 ## Services
 - User=myuser
