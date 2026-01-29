@@ -1,3 +1,20 @@
+# Variables
+## Unit
+- After=network.target
+- > Executes after the internet drivers
+- Type=simple
+- > Execution type, simple -> no fork te service is considerated as running after execution, oneshot -> the service is only finished when the program/script is finished
+
+## Services
+- User=myuser
+- > Will be executed by the user
+- WorkingDirectory=/path/to/directory
+- > Directroy that will be executed
+- Restart=always/on-failure
+- > Restart policy (always/on-failure)
+- RestartSec=5s
+- > Time to restart
+
 # Run program after boot
 - sudo vim /etc/systemd/system/myscript.service/
 ```
