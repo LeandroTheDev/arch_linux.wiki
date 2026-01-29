@@ -41,6 +41,22 @@ Type=oneshot
 ExecStart=/usr/local/bin/custom_script.sh
 ```
 - sudo vim /etc/systemd/system/mytimer.timer
+
+``Periodic``
+```
+[Unit]
+Description=My custom timer that will exec every 1 hour
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+```
+
+``Calendar``
 ```
 [Unit]
 Description=My custom timer that will exec all tuesday 8 pm
