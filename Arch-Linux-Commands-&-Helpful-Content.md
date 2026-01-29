@@ -45,21 +45,6 @@
 - sudo vim /etc/pam.d/su
 - > Remove comment: ``auth           sufficient      pam_wheel.so trust use_uid``
 
-# Run program after boot
-- sudo vim /etc/systemd/system/myscript.service/
-```
-[Unit]
-Description=This will run after Boot
-
-[Service]
-Type=simple
-ExecStart=program/location
-
-[Install]
-WantedBy=multi-user.target
-```
-- systemctl enable myscript.service
-
 # Permissions
 - > Permissions to all in currently directory
 - chmod +x+r+w -R *
@@ -77,18 +62,6 @@ WantedBy=multi-user.target
 - sudo vim /etc/default/grub
 - #GRUB_DISABLE_OS_PROBER=false
 - update-grub
-
-# Updating discord
-> Download the update
-- [Official Site](https://www.discord.com/api/download?platform=linux&format=tar.gz)
-> Uncompress
-- tar -xvf discord.tar.gz
-> Manually installing
-- sudo cp -r Discord/* /opt/discord/
-> Giving access to you
-- sudo chmod +rwx /opt/discord/discord.desktop
-> Creating a link to default discord shortcuts access
-- sudo ln -s /opt/discord/ /usr/share/
 
 # Formating a disk
 > List the disks
