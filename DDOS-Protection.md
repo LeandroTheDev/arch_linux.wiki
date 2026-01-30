@@ -8,12 +8,6 @@ iptables -N UDP_FLOOD 2>/dev/null
 # Redirects traffic from each port to the UDP_FLOOD chain
 iptables -A INPUT -p udp --dport 27015 -j UDP_FLOOD
 iptables -A INPUT -p udp --dport 27016 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27017 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27018 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27019 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27020 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27021 -j UDP_FLOOD
-iptables -A INPUT -p udp --dport 27022 -j UDP_FLOOD
 
 # Anti UDP Bandwidth Flood
 iptables -A UDP_FLOOD -p udp -m length --length 1200:65535 -j DROP
