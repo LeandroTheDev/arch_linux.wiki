@@ -1,4 +1,4 @@
-- Basic UDP
+``Game Basic UDP``
 ```sh
 #!/bin/sh
 
@@ -27,4 +27,33 @@ iptables -A UDP_FLOOD -m limit --limit 5/second --limit-burst 250 -j RETURN
 
 # Blocks everything that goes through and is not accepted
 iptables -A UDP_FLOOD -j DROP
+```
+
+``Game Basic TCP``
+```
+#!/bin/sh
+
+# Create a custom chain only once (if it doesn't already exist
+iptables -N TCP_FLOOD 2>/dev/null
+
+# Redirects traffic from each port to the TCP_FLOOD chain
+iptables -A INPUT -p tcp --dport 27015 -j TCP_FLOOD
+iptables -A INPUT -p tcp --dport 27016 -j TCP_FLOOD
+
+# Filters within the TCP_FLOOD chain
+# Server 1
+iptables -A TCP_FLOOD -p tcp --dport 27015 -m connbytes --connbytes 1000000: --connbytes-mode bytes --connbytes-dir both -j DROP
+iptables -A TCP_FLOOD -p tcp --dport 27015 -m recent --name server1ddos_tcp --rcheck --seconds 5 --hitcount 15 -j DROP
+iptables -A TCP_FLOOD -p tcp --dport 27015 -m recent --name server1ddos_tcp --set -j RETURN
+
+# Server 2
+iptables -A TCP_FLOOD -p tcp --dport 27016 -m connbytes --connbytes 1000000: --connbytes-mode bytes --connbytes-dir both -j DROP
+iptables -A TCP_FLOOD -p tcp --dport 27016 -m recent --name server2ddos_tcp --rcheck --seconds 5 --hitcount 15 -j DROP
+iptables -A TCP_FLOOD -p tcp --dport 27016 -m recent --name server2ddos_tcp --set -j RETURN
+
+# General throttling (all other UDP packets pass here)
+iptables -A TCP_FLOOD -m limit --limit 5/second --limit-burst 30 -j RETURN
+
+# Blocks everything that goes through and is not accepted
+iptables -A TCP_FLOOD -j DROP
 ```
