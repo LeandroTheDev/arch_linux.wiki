@@ -19,8 +19,8 @@ iptables -A UDP_FLOOD -p udp --dport 27015 -m recent --name server1ddos --rcheck
 iptables -A UDP_FLOOD -p udp --dport 27015 -m recent --name server1ddos --set -j RETURN
 
 # Server 2
-iptables -A UDP_FLOOD -p udp --dport 27015 -m recent --name server2ddos --rcheck --seconds 5 --hitcount 150 -j DROP
-iptables -A UDP_FLOOD -p udp --dport 27015 -m recent --name server2ddos --set -j RETURN
+iptables -A UDP_FLOOD -p udp --dport 27016 -m recent --name server2ddos --rcheck --seconds 5 --hitcount 150 -j DROP
+iptables -A UDP_FLOOD -p udp --dport 27016 -m recent --name server2ddos --set -j RETURN
 
 # General throttling (all other UDP packets pass here)
 iptables -A UDP_FLOOD -m limit --limit 5/second --limit-burst 250 -j RETURN
