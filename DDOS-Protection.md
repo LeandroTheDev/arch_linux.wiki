@@ -1,3 +1,6 @@
+# Source Games
+Configurated source games tcp and udp ddos protections
+
 ``Game Basic UDP``
 ```sh
 #!/bin/sh
@@ -30,7 +33,7 @@ iptables -A UDP_FLOOD -j DROP
 ```
 
 ``Game Basic TCP``
-```
+```sh
 #!/bin/sh
 
 # Create a custom chain only once (if it doesn't already exist
