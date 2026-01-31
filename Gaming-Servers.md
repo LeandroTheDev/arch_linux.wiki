@@ -10,6 +10,8 @@
 - fontconfig
 - gcc-libs
 - glibc
+## TF2 Classified
+- libcurl3-gnutls ``auracle``
 
 # FastDL Source Games
 FastDL is a way to server host additional mods and files for players
