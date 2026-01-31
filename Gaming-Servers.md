@@ -1,3 +1,6 @@
+# Source Games Dependencies
+- libcurl-gnutls
+
 # FastDL Source Games
 FastDL is a way to server host additional mods and files for players
 
