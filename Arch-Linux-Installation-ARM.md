@@ -129,6 +129,8 @@ cp -r /path/to/dist_disk/* /path/to/dist
 alias cpr='rsync -av --progress --partial --inplace'
 alias cprr='rsync -av --progress --partial --inplace --ignore-errors'
 ```
+- Edit .bashrc ``vim ~/.bashrc``
+- Put a new line: ``source /etc/profile.d/rsync-alias.sh``
 - Now you can use ``cpr`` for copying files and ``cprr`` if you wan't to copy even with error
 
 # Corrupted Files
