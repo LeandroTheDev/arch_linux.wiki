@@ -1,5 +1,15 @@
 # Source Games Dependencies
 - libcurl-gnutls
+- openssl
+- lib32-openssl
+- libxml2
+- libxslt
+- libvpx
+- sdl2
+- freetype2
+- fontconfig
+- gcc-libs
+- glibc
 
 # FastDL Source Games
 FastDL is a way to server host additional mods and files for players
