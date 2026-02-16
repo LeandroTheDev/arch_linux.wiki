@@ -159,5 +159,6 @@ Generally you want to make a backup of your system to prevent corruptions
 - mariadb-dump -u root -p --all-databases --single-transaction --routines --triggers --events > "/path/to/backup/mariadb-backup-$(date +%F).sql"
 
 ## System Resintallation
-- sudo pacman -Syy
-- sudo pacman -Qqn | sudo pacman -S --overwrite='*' -
+- pacman -Scc
+- pacman -Syy
+- pacman -Qq | pacman -S --overwrite="*" --noconfirm -
