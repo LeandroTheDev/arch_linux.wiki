@@ -156,7 +156,11 @@ Generally you want to make a backup of your system to prevent corruptions
 ## MariaDB backup
 > If you are trying to make a backup from a different drive, take a look at [External Backup From a USB Drive](https://github.com/LeandroTheDev/arch_linux/wiki/MariaDB-Installation#external-backup-from-a-usb-drive)
 
+> Backup if the database is up
 - mariadb-dump -u root -p --all-databases --single-transaction --routines --triggers --events > "/path/to/backup/mariadb-backup-$(date +%F).sql"
+
+> Backup if the database is not up
+- tar -czvf /path/to/backup/mysql-backup-$(date +%F).tar.gz -C /mnt var/lib/mysql
 
 ## System Resintallation
 - pacman -Scc
