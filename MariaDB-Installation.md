@@ -26,6 +26,7 @@
   --socket=/tmp/mysql.sock \
   --skip-networking
 > The daemon database should be running now, open another tty, enter the database to check if everthing is ok
+> If for some reason the mysql file is not from the user mysql then: ``chown -R mysql:mysql /mnt/var/lib/mysql``
 - mariadb -u root --socket=/tmp/mysql.sock
 > If is ok just ``exit`` the database \
 > Now dump the entire database
