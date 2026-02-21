@@ -33,7 +33,7 @@
 > Force remove package, without crying about dependencies
 - sudo pacman -Rdds
 > Remove package with configs and dependencies
-- sudo pacman -Rns
+- sudo pacman -Rcns
 
 > Force Installing
 - ``sudo pacman -S package --overwrite \*``
