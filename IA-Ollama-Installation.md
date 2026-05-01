@@ -16,6 +16,7 @@ runroot = "/tmp/containers-user-1000"
 - sudo nvidia-ctk cdi list
 - Check if gpu is correctly in usage: ``watch -n 1 podman exec ollama-temp ollama ps``
 - Check if the folder is correctly setup: ``podman exec ollama-temp ls /workspace``
+- Cleanup ``podman rm -f ollama-temp-pull``
 
 - Full script to run claude code
 ```
