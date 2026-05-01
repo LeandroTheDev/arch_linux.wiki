@@ -27,3 +27,6 @@ rpc: files
 
 netgroup: files
 ```
+
+- sudo systemctl enable --now avahi-daemon
+
