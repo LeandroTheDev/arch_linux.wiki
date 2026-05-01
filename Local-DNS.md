@@ -2,7 +2,7 @@
 For example instead of: ``192.168.15.255`` you use: ``mydevice``, good if your device changes the local address 
 
 - sudo pacman -S avahi nss-mdns
-- vim /etc/nsswitch.conf
+- sudo vim /etc/nsswitch.conf
 ```
 # Name Service Switch configuration file.
 # See nsswitch.conf(5) for details.
