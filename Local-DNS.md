@@ -9,3 +9,4 @@ For example instead of: ``192.168.15.255`` you use: ``mydevice``, good if your d
 connection.mdns=2
 ```
 
+- sudo systemctl restart NetworkManager
