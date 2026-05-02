@@ -3,4 +3,4 @@
 - > Nvidia users
 - claude-code ``auracle``
 - ollama serve
-- ``Another Terminal`` ollama launch claude --model qwen2.5-coder:7b
+- ``Another Terminal`` ollama launch claude --model devstral-small-2
