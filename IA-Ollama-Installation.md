@@ -26,5 +26,7 @@ else
       docker.io/ollama/ollama
 fi
 
-podman logs -f ollama
+if ! podman exec ollama ollama list | grep -q "qwen3.5:9b"; then
+    podman exec -it ollama ollama pull qwen3.5:9b
+fi
 ```
