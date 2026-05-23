@@ -32,6 +32,12 @@ fi
 if ! podman exec ollama ollama list | grep -q "qwen3.5:9b"; then
     podman exec -it ollama ollama pull qwen3.5:9b
 fi
+
+if ! podman exec ollama ollama list | grep -q "nomic-embed-text"; then
+    podman exec -it ollama ollama pull nomic-embed-text
+fi
+
+podman exec -it ollama ollama run qwen3.5:9b
 ```
 - chmod +x /home/user/path/to/run-ollama.sh
 - Now exec the run.sh for running the ollama and model
@@ -116,3 +122,5 @@ fi
 
 podman logs --tail 999 rag-api && podman exec -it rag-api sh
 ```
+- > (Ensure ollama is running) 
+- podman exec -it ollama ollama pull nomic-embed-text
