@@ -65,7 +65,7 @@ COPY app.py .
 CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
 EOF
 ```
-```
+```sh
 cat > /home/user/path/to/rag-api/app.py <<EOF
 from fastapi import FastAPI
 from fastapi.responses import StreamingResponse
