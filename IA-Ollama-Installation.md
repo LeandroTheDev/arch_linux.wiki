@@ -8,7 +8,8 @@ driver = "overlay"
 graphroot = "/home/user/path/to/podman-storage"
 runroot = "/tmp/podman-run-1000"
 ```
-- mkdir -p /home/user/path/to
+- mkdir -p /home/user/path/to/podman-storage
+- mkdir -p /home/user/path/to/ollama
 - vim /home/user/path/to/run.sh
 ```
 #!/bin/sh
