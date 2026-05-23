@@ -14,6 +14,9 @@ runroot = "/tmp/podman-run-1000"
 ```sh
 #!/bin/sh
 
+APP_DIR="/home/user/path/to/ollama"
+mkdir -p $APP_DIR
+
 if podman container exists ollama; then
     podman start ollama
 else
