@@ -34,6 +34,7 @@ fi
 
 # RAG (IA with documentation to read)
 - mkdir -p /home/user/path/to/rag-api
+- mkdir -p /home/user/path/to/documents
 ```sh
 cat > /home/user/path/to/rag-api/Containerfile <<EOF
 FROM python:3.12
