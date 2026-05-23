@@ -2,7 +2,7 @@
 - sudo pacman -S podman
 - systemctl --user enable podman.socket --now
 - vim ~/.config/containers/storage.conf
-```
+```sh
 [storage]
 driver = "overlay"
 graphroot = "/home/user/path/to/podman-storage"
@@ -11,7 +11,7 @@ runroot = "/tmp/podman-run-1000"
 - mkdir -p /home/user/path/to/podman-storage
 - mkdir -p /home/user/path/to/ollama
 - vim /home/user/path/to/run.sh
-```
+```sh
 #!/bin/sh
 
 if podman container exists ollama; then
