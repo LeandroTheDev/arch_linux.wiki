@@ -2,7 +2,7 @@
 This example is using sd card, feel free to change ``mmcblk`` to whatever partition you are using
 
 - wget "http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-aarch64-latest.tar.gz"
-- fdisk /dev/mmcblk1
+- cfdisk /dev/mmcblk1
 - > With GPT label
 - > Creates one partition 512MB (W95 FAST32) -> (Do not confuse with the Hidden one, that will not work personal experience...)
 - > Creates another with ext4 (Linux Partition)
@@ -15,7 +15,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 - bsdtar -xpf ArchLinuxARM-rpi-aarch64-latest.tar.gz -C /mnt
 - sync (truly necessary, if your pen-drive or sd card is slow, my brother this will take some time)
 - genfstab -U /mnt >> /mnt/etc/fstab
-> If you created your boot partition as MBR, you need to change /mnt/boot/boot.txt file, you can get the UUID with the command ``blkid /dev/sdxy``
+> If you created your boot partition as MBR, you need to change /mnt/boot/boot.txt file, you can get the UUID with the command ``blkid /dev/sdxy`` (2 partition)
 ``MBR``
 ```
 ...root=PARTUUID=${uuid}
