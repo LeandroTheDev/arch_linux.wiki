@@ -10,6 +10,8 @@
 
 [Arch Linux Installation ARM](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Installation-ARM)
 
+[Local DNS](https://github.com/LeandroTheDev/arch_linux/wiki/Local-DNS)
+
 [NVIDIA Proprietary Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/NVIDIA-Driver-Installation)
 
 [Nouveau Drivers Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Nouveau-Drivers-Installation)
