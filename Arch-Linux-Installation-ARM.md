@@ -26,6 +26,7 @@ This example is using sd card, feel free to change ``mmcblk`` to whatever partit
 ```
 > Now compile the boot ``cd /mnt/boot`` ``./mkscr``
 - > Check if there is extra partition created by default: ``cat /mnt/etc/fstab``
+- > If there is you need to remove the ``/dev/mmcblk0p1  /boot   vfat    defaults        0       0`` this comes by default from the .tar
 - > If you want to add some packages or change configurations before booting you can use ``arch-chroot /mnt``
 - ``Pacman Init``
 ```sh
