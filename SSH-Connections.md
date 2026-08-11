@@ -17,6 +17,9 @@
 > otherwise just change the name of id_rsa.pub to authorized_keys
 - mv ~/.ssh/id_ed25519.pub ~/.ssh/authorized_keys
 
+> Use it on git deploy keys
+- git config core.sshCommand 'ssh -i /path/to/.git/key -o IdentitiesOnly=yes'
+
 # Security using rsa keys (Old)
 Increasing the security is very important so...
 
