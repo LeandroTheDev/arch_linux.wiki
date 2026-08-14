@@ -19,6 +19,8 @@
 
 > Use it on git deploy keys
 - git config core.sshCommand 'ssh -i /path/to/.git/key -o IdentitiesOnly=yes'
+- git remote set-url origin git@github.com:EnterpriseNameOrUserName/repository-name.git
+- > Change ``set-url`` to ``add`` if is any empty repository
 
 # Security using rsa keys (Old)
 Increasing the security is very important so...
