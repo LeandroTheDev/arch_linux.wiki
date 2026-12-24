@@ -20,3 +20,9 @@ sudo mkdir -p /mnt/files
 sudo mount /dev/mapper/files /mnt/files
 sudo chown "$USER":"$(id -gn)" /mnt/files
 ```
+
+- Umount
+```
+sudo umount /mnt/files
+sudo cryptsetup close files
+```
