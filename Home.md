@@ -60,6 +60,9 @@
 
 [Flatpak Installation](https://github.com/LeandroTheDev/arch_linux/wiki/Flatpak-Installation)
 
+# Security
+[Encrypt Partition (Pendrive)[https://github.com/LeansBoboDev/arch_linux/wiki/Encrypt-Partition-(Pendrive)]
+
 # Utils
 [Arch Linux Commands & Helpful Content](https://github.com/LeandroTheDev/arch_linux/wiki/Arch-Linux-Commands-&-Helpful-Content)
 
