@@ -29,6 +29,7 @@ sudo cryptsetup close files
 
 - Mount
 ```
+sudo cryptsetup open /dev/sd?1 files
 sudo mkdir -p /mnt/files
 sudo mount /dev/mapper/files /mnt/files
 ```
