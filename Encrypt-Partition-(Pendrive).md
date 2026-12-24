@@ -26,3 +26,9 @@ sudo chown "$USER":"$(id -gn)" /mnt/files
 sudo umount /mnt/files
 sudo cryptsetup close files
 ```
+
+- Mount
+```
+sudo mkdir -p /mnt/files
+sudo mount /dev/mapper/files /mnt/files
+```
